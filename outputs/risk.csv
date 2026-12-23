@@ -48,7 +48,7 @@ Chikkaballapura,2023-03-01,total_grain,High,0.989,Random Forest
 Chikkaballapura,2023-04-01,total_grain,Low,0.0,Random Forest
 Chikkaballapura,2023-05-01,total_grain,Low,0.003,Random Forest
 Chikkamagaluru,2022-12-01,total_grain,High,0.985,Random Forest
-Chikkamagaluru,2023-01-01,total_grain,High,0.992,Random Forest
+Chikkamagaluru,2023-01-01,total_grain,High,0.993,Random Forest
 Chikkamagaluru,2023-02-01,total_grain,High,0.989,Random Forest
 Chikkamagaluru,2023-03-01,total_grain,High,0.983,Random Forest
 Chikkamagaluru,2023-04-01,total_grain,Medium,0.007,Random Forest
@@ -183,7 +183,7 @@ Bagalkote,2023-06-01,total_grain,Low,0.0,Random Forest
 Ballari,2023-06-01,total_grain,Low,0.0,Random Forest
 Belagavi,2023-06-01,total_grain,Medium,0.002,Random Forest
 Bengaluru Rural,2023-06-01,total_grain,Medium,0.004,Random Forest
-Bengaluru Urban,2023-06-01,total_grain,Medium,0.003,Random Forest
+Bengaluru Urban,2023-06-01,total_grain,Medium,0.004,Random Forest
 Bidar,2023-06-01,total_grain,Medium,0.001,Random Forest
 Chamarajanagara,2023-06-01,total_grain,Medium,0.052,Random Forest
 Chikkaballapura,2023-06-01,total_grain,High,0.755,Random Forest

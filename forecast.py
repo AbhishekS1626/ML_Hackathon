@@ -15,7 +15,8 @@ import pandas as pd
 import plotly.express as px
 from sklearn.ensemble import GradientBoostingRegressor, RandomForestRegressor
 from sklearn.linear_model import HuberRegressor
-from sklearn.metrics import mean_absolute_error, r2_score, root_mean_squared_error
+from sklearn.metrics import (mean_absolute_error, mean_absolute_percentage_error, median_absolute_error, r2_score,
+                             root_mean_squared_error)
 from sklearn.pipeline import make_pipeline
 from sklearn.preprocessing import StandardScaler
 
@@ -49,6 +50,8 @@ def forecast(name, model, rows):
 def score(name, exam, actual, guess):
     return {"model": name, "exam": exam,
             "MAE": mean_absolute_error(actual, guess),
+            "median_error": median_absolute_error(actual, guess),
+            "error_pct": 100 * mean_absolute_percentage_error(actual, guess),
             "RMSE": root_mean_squared_error(actual, guess),
             "R2": r2_score(actual, guess)}
 
@@ -70,11 +73,22 @@ if __name__ == "__main__":
     best = min(val_scores, key=lambda s: s["MAE"])["model"]
 
     # 2. Final exam (test): only the winner
-    test_guess = forecast(best, fit(best, pd.concat([train, val])), test)
+    model = fit(best, pd.concat([train, val]))
+    test_guess = forecast(best, model, test)
+
+    # Two harder looks at the same test:
+    # a) without the single biggest jump, to see if one row creates the win
+    calm = test.index != (test["distributed"] - test["lag_1"]).abs().idxmax()
+    # b) allocation held flat, as in the real next-month forecast, where the new allocation is not known yet
+    flat = test.assign(alloc_change=1.0)
     metrics = pd.DataFrame([
         *simple_scores("val", val), *val_scores,
         *simple_scores("test", test),
-        score(best, "test", test["distributed"], test_guess)])
+        score(best, "test", test["distributed"], test_guess),
+        *simple_scores("test without biggest jump", test[calm]),
+        score(best, "test without biggest jump", test["distributed"][calm], test_guess[calm]),
+        score(BASELINE, "test, allocation held flat", test["distributed"], test["lag_1"]),
+        score(best, "test, allocation held flat", test["distributed"], forecast(best, model, flat))])
     metrics.to_csv("outputs/forecast_metrics.csv", index=False)
 
     # 3. Learn from all known months, save, and forecast next month
@@ -95,5 +109,7 @@ if __name__ == "__main__":
     fig.write_html("outputs/forecast_plot.html")
 
     print(metrics.round(3).to_string(index=False))
-    print("\nChosen model:", best)
+    jump = test[~calm].iloc[0]
+    print(f"\nBiggest jump in the test: {jump['district']}, {jump['month']:%b %Y}")
+    print("Chosen model:", best)
     print(f"Saved outputs/forecast.csv: {len(test)} test rows, {len(future)} forecasts for {future['month'].iloc[0]:%b %Y}")

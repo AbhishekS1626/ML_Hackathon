@@ -1,47 +1,80 @@
-# PDS food distribution intelligence: team starter
+# AnnaSuraksha: food shortage prediction and smart distribution
+
+Forecasts how much ration grain each Karnataka district will give out next month, flags shortage risk,
+groups similar districts, and shows who to help first.
 
 ## Run
     pip install -r requirements.txt
-    python make_sample_data.py
-    python prepare_data.py data/sample_raw.csv --sample
-    python make_mock_outputs.py
-With real data: put it at data/raw.csv, then `python prepare_data.py data/raw.csv --state Karnataka`.
-Do not run the mock script after real model outputs exist: it overwrites them.
+    python prepare_data.py data/raw.csv --state Karnataka
+    python member1_eda.py
+    python member1_preprocess.py
+    python forecast.py
+    python risk.py
+    python cluster.py
+    python -m streamlit run app.py
 
-## Targets
-- Forecast: `distributed` quantity (consumption, not true demand), per district, commodity, month, one month ahead
-- Risk: class for month t = risk_label(available_stock, distributed) in contract.py
-- Clusters: one row per district, built from train + validation months only
+Run them in this order. `data/raw.csv` is "Monthly Food Distribution Data" from India Data Portal
+(source: Annavitran, Government of India; Open Data Commons Attribution License).
 
 ## Contract
-| Owner | Script | Input | Output | Saved model |
-|---|---|---|---|---|
-| Member 1 | forecast.py | data/processed.csv | outputs/forecast.csv | models/forecast.joblib |
-| Member 2 | risk.py | data/processed.csv | outputs/risk.csv | models/risk.joblib |
-| Member 3 | cluster.py | data/processed.csv | outputs/clusters.csv | models/cluster.joblib |
-| Member 4 | app.py | the three output files + processed.csv | dashboard | none |
+| Owner | Script | Output | Saved model |
+|---|---|---|---|
+| Shared | prepare_data.py | data/processed.csv, data/next_month_stock.csv | none |
+| Member 1 | member1_eda.py, member1_preprocess.py, forecast.py | outputs/forecast.csv | models/forecast.joblib |
+| Member 2 | risk.py | outputs/risk.csv | models/risk.joblib |
+| Member 3 | cluster.py | outputs/clusters.csv, outputs/cluster_profile.csv | models/cluster.joblib |
+| Member 4 | app.py | dashboard | none, it never trains |
 
-Columns are listed in contract.py. Call `validate()` before saving. Member 4 reads outputs and never retrains.
-Each owner adds 5 lines below: how to run, input columns, output, metric, limitation.
+Columns are listed in `contract.py`. Every file is checked with `validate()`. Quantities are in tonnes.
 
-## Rules
-- Split with `split_by_time`; never randomly.
-- Features for month t may use only month t-1 and earlier, plus `allocated` and `available_stock` for t
-  (assumed known at the start of the month).
-- Member 2 must not use `distributed` of month t as a feature: it defines the label.
-- Member 2 builds its own lag features and does not depend on Member 1's model.
+## Members
+**Member 1: demand forecast.** Predicts the change from last month, then multiplies by last month.
+Model: Huber regression on the change in allocation, learned from the latest 12 months.
 
-## Six hours
-| Hour | Everyone delivers |
-|---|---|
-| 1 | Data downloaded and inspected; contract agreed |
-| 2 | Cleaning, EDA, features; M4 dashboard on mock files |
-| 3 | Baselines: M1 last month, M2 majority class and logistic regression, M3 k-means k=3 |
-| 4 | Compare models on validation; final test once; save artifacts |
-| 5 | Replace mock files; end-to-end test |
-| 6 | Fix, freeze, rehearse; each member presents their part |
+| Test (Dec 2022 to May 2023) | Same as last month | Allocation rule | Our model |
+|---|---|---|---|
+| Average error (MAE) | 69 t | 42 t | 44 t |
+| Median error | 26 t | 30 t | 28 t |
+| Error, % of demand | 1.17% | 0.63% | 0.69% |
+| MAE without the biggest jump (Ballari, March 2023) | 39 t | 42 t | 42 t |
+| MAE with allocation held flat, as in the June 2023 forecast | 69 t | same as last month | 69 t |
 
-## Assumptions and limitations
-- Stock is SIMULATED; shortage results demonstrate the method and are not real shortages.
-- Thresholds (High < 1.0, Medium 1.0-1.2, Low > 1.2) are assumed.
-- Distribution is capped by entitlement and supply. COVID-era schemes may distort 2020-22.
+What this means: demand is so steady that "same as last month" is hard to beat. The model helps only when an
+allocation changes and we know it before the month. One row creates the whole gain in MAE.
+For June 2023 the new allocation is not known, so the forecast is almost the same as May 2023.
+
+**Member 2: shortage risk.** Classifies High, Medium or Low from facts known at the start of the month.
+Model: Random Forest. Test macro F1 0.98, against 0.96 for a simple stock / last demand rule.
+Limit: stock is SIMULATED, so this shows the method, not real shortages.
+
+**Member 3: district groups.** K-Means on demand and share of allocation given out (real records only).
+3 groups, silhouette 0.48. Match with groups made from 24 months: 0.78.
+Limit: no delivery data, so the share given out stands in for it.
+
+**Member 4: dashboard.** Priority rule: risk level first, then the "Least food given out" group, then the most extra
+food needed to reach 1.2 times the forecast. It also applies the risk rule to Member 1's forecast and marks districts
+where that disagrees with the risk model.
+
+## Data cleaning
+- A district can have several rows in one month (shops with and without e-PoS, or city zones). Food given out is added.
+  Allocation is taken from the e-PoS rows only, because the other row repeats it.
+- Rice, wheat, fortified rice and coarse grain are added into `total_grain`, because some districts swap one for another.
+- 2017 is left out: its numbers are on a different scale.
+- 86 district-months are removed because their records are broken. Most fall in Nov-Dec 2018, Aug-Oct 2019 and May 2020,
+  when most e-PoS records are missing.
+
+## Assumptions and limits
+- **Stock is simulated.** No public stock data for these districts was found.
+- The June 2023 risk counts (4 High, 22 Medium, 4 Low) come from one random draw. The average of 200 draws is about
+  7, 13 and 10. The seed was fixed before we saw the counts, and we did not change it to get a nicer picture.
+- Risk limits (below 1.0 High, 1.0 to 1.2 Medium, above 1.2 Low) were chosen by the team.
+- Demand means food given out. If a shop ran out, the real need was higher.
+- The allocation of a month is assumed to be known before the month starts. For June 2023 it is assumed equal to May 2023.
+- Splits are by time: validation June to Nov 2022, test Dec 2022 to May 2023. The test scores of Member 1 were seen once
+  before the final model was made, so that test is not fully fresh.
+- Data ends in May 2023, so "next month" means June 2023.
+
+## Responsible use
+- The tool suggests where to look first. A person must check before food is moved.
+- A low share given out does not prove that people went hungry.
+- Only district totals are used. There is no personal data.

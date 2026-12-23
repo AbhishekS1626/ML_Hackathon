@@ -8,12 +8,11 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from contract import RISK_LEVELS, load
+from contract import RISK_LEVELS, load, risk_label
 from risk import build_features
 
 KEYS = ["district", "month", "commodity"]
 SAFE_COVER = 1.2                                    # above this, contract.py calls the risk Low
-RISK_POINTS = {"High": 2, "Medium": 1, "Low": 0}
 LOW_GROUP = "Least food given out"
 
 st.set_page_config(page_title="AnnaSuraksha", page_icon=":material/grain:", layout="wide")
@@ -53,13 +52,18 @@ def read_files():
     if len(table) != len(forecast):
         raise ValueError("The output files do not match each other. Run all the scripts again, in order.")
 
-    # Priority rule. Every step is visible in the table.
+    # Second opinion: the same risk rule, but on Member 1's forecast instead of last month's demand
+    table["forecast_risk"] = [risk_label(s, d) for s, d in zip(table["available_stock"], table["forecast_qty"])]
+    table["check"] = (table["risk_level"] != table["forecast_risk"]).map({True: "Disagree", False: "Agree"})
+
+    # Priority rule: risk level first, then the low-share group, then extra grain needed
     table["cover"] = table["available_stock"] / table["forecast_qty"]
     table["extra_needed"] = (SAFE_COVER * table["forecast_qty"] - table["available_stock"]).clip(lower=0)
-    table["points"] = table["risk_level"].map(RISK_POINTS) + (table["cluster_name"] == LOW_GROUP)
+    table["risk_order"] = table["risk_level"].map(RISK_LEVELS.index)
+    table["low_group"] = table["cluster_name"] == LOW_GROUP
     table["why"] = table["risk_level"] + " risk"
-    table.loc[table["cluster_name"] == LOW_GROUP, "why"] += ", low share given out"
-    table = table.sort_values(["month", "points", "extra_needed"], ascending=[True, False, False])
+    table.loc[table["low_group"], "why"] += ", low share given out"
+    table = table.sort_values(["month", "risk_order", "low_group", "extra_needed"], ascending=[True, True, False, False])
     table["priority"] = table.groupby("month").cumcount() + 1
     return processed, table, profile
 
@@ -162,16 +166,23 @@ def overview():
 
     with right.container(border=True):
         st.subheader("Priority rule")
-        st.markdown(f"High risk gives 2 points, Medium 1, Low 0. A district in the group *{LOW_GROUP}* gets 1 more. "
-                    "Most points come first. Ties go to the district that needs the most extra grain.")
+        st.markdown(f"1. Risk level: High, then Medium, then Low\n2. Inside a level, the group *{LOW_GROUP}* first\n"
+                    "3. Then the district that needs the most extra grain")
 
     st.subheader("Priority list")
-    columns = ["priority", "district", "risk_level", "forecast_qty", "available_stock", "cover", "extra_needed",
+    clash = now[now["check"] == "Disagree"]
+    if clash.empty:
+        st.caption("Risk model and forecast agree for every district shown.")
+    else:
+        st.warning(f"Risk model and forecast disagree for {len(clash)}: {', '.join(clash['district'])}. Check these by hand.")
+    if month == MONTHS[0]:
+        st.caption("The new allocation is not known yet, so this forecast is almost the same as last month's demand.")
+    columns = ["priority", "district", "risk_level", "forecast_risk", "check", "forecast_qty", "available_stock", "cover", "extra_needed",
                "share_given", "why"]
     shown = now[columns].round({"forecast_qty": 0, "available_stock": 0, "extra_needed": 0})
-    st.dataframe(shown.style.map(risk_style, subset=["risk_level"]), hide_index=True, height=420, column_config={
+    st.dataframe(shown.style.map(risk_style, subset=["risk_level", "forecast_risk"]), hide_index=True, height=420, column_config={
         "priority": st.column_config.NumberColumn("Priority", width="small"),
-        "district": "District", "risk_level": "Risk", "why": "Reason",
+        "district": "District", "risk_level": "Risk (model)", "forecast_risk": "Risk (forecast)", "check": "Check", "why": "Reason",
         "forecast_qty": st.column_config.NumberColumn("Forecast demand (t)", format="localized", step=1),
         "available_stock": st.column_config.NumberColumn("Stock, simulated (t)", format="localized", step=1),
         "cover": st.column_config.NumberColumn("Stock / demand", format="%.2f"),
@@ -286,9 +297,10 @@ def scenario():
         except (FileNotFoundError, KeyError):
             st.error("A saved model is missing or does not fit. Run forecast.py and risk.py again.")
             return
-        x, y, z = st.columns(3)
+        x, y, w, z = st.columns(4)
         x.metric("Forecast demand", f"{demand:,.0f} t")
-        y.metric("Risk", level)
+        y.metric("Risk (model)", level)
+        w.metric("Risk (forecast)", risk_label(stock, demand))
         z.metric("Stock / demand", f"{stock / demand:.2f}")
         fig = go.Figure(go.Bar(x=[stock, demand], y=["Stock", "Forecast demand"], orientation="h", width=0.5,
                                marker_color=[GREEN, OCHRE], hovertemplate="%{y}: %{x:,.0f} t<extra></extra>"))
@@ -296,8 +308,9 @@ def scenario():
                       annotation_text=f"Safe level ({SAFE_COVER:g} x demand)", annotation_position="top")
         fig.update_xaxes(title="Tonnes", tickformat=",", rangemode="tozero")
         show(fig, 230, "scenario")
-        st.caption("The risk model compares stock with last month's demand and past trends, not with this forecast. "
-                   "So the two can disagree after a big allocation change.")
+        if level != risk_label(stock, demand):
+            st.warning("The two risk levels disagree. Check this district by hand.")
+        st.caption("Risk (model) uses last month's demand and past trends. Risk (forecast) uses stock / forecast demand.")
 
 
 def quality():
@@ -312,15 +325,21 @@ def quality():
 
     left, right = st.columns(2)
     with left.container(border=True):
-        st.subheader("Demand forecast: average error in the test")
-        test = demand[demand["exam"] == "test"].iloc[::-1]
-        fig = go.Figure(go.Bar(x=test["MAE"], y=test["model"], orientation="h", width=0.5,
-                               marker_color=[GREEN, MUTED, MUTED], text=test["MAE"].round(0), textposition="outside",
-                               texttemplate="%{x:.0f} t", hovertemplate="%{y}<br>%{x:.1f} t<extra></extra>"))
-        fig.update_xaxes(title="Tonnes (lower is better)", range=[0, test["MAE"].max() * 1.2])
+        st.subheader("Demand forecast: error in the test")
+        p, q = st.columns(2)
+        exam = p.selectbox("Test", demand["exam"][demand["exam"].str.startswith("test")].unique(), format_func=str.capitalize)
+        kind = q.selectbox("Measure", ["MAE", "median_error", "error_pct"], format_func={
+            "MAE": "Average error (t)", "median_error": "Median error (t)", "error_pct": "Error, % of demand"}.get)
+        unit, digits = ("%", 2) if kind == "error_pct" else (" t", 0)
+        test = demand[demand["exam"] == exam].iloc[::-1]            # our model is the last row of each test
+        fig = go.Figure(go.Bar(x=test[kind], y=test["model"], orientation="h", width=0.5,
+                               marker_color=[GREEN] + [MUTED] * (len(test) - 1), textposition="outside",
+                               texttemplate="%{x:." + str(digits) + "f}" + unit,
+                               hovertemplate="%{y}<br>%{x:.2f}" + unit + "<extra></extra>"))
+        fig.update_xaxes(title="Lower is better", range=[0, test[kind].max() * 1.25])
         show(fig, 260, "mae")
-        st.caption("Green is our model. Most of the gain over 'same as last month' comes from one event: "
-                   "Ballari, March 2023. The simple rule does as well as the model.")
+        st.caption("Green is our model. Its lower average error comes from one event: Ballari, March 2023. Without that row, "
+                   "or when the new allocation is not known, it is no better than 'same as last month'.")
     with right.container(border=True):
         st.subheader("Shortage risk: test results")
         fig = go.Figure(go.Heatmap(z=confusion.values, x=confusion.columns, y=confusion.index, showscale=False,
