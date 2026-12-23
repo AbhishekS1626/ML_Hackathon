@@ -8,12 +8,12 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from contract import RISK_LEVELS, load, risk_label
-from risk import build_features
+from contract import RISK_LEVELS, load, risk_label, split_by_time
+from member1_preprocess import build_series
+from priority import LOW_GROUP, SAFE_COVER, add_priority
+from risk import RULE, build_features
 
 KEYS = ["district", "month", "commodity"]
-SAFE_COVER = 1.2                                    # above this, contract.py calls the risk Low
-LOW_GROUP = "Least food given out"
 
 st.set_page_config(page_title="AnnaSuraksha", page_icon=":material/grain:", layout="wide")
 
@@ -57,15 +57,7 @@ def read_files():
     table["forecast_risk"] = [risk_label(s, d) for s, d in zip(table["available_stock"], table["forecast_qty"])]
     table["check"] = (table["risk_level"] != table["forecast_risk"]).map({True: "Disagree", False: "Agree"})
 
-    # Priority rule: risk level first, then the low-share group, then extra grain needed
-    table["cover"] = table["available_stock"] / table["forecast_qty"]
-    table["extra_needed"] = (SAFE_COVER * table["forecast_qty"] - table["available_stock"]).clip(lower=0)
-    table["risk_order"] = table["risk_level"].map(RISK_LEVELS.index)
-    table["low_group"] = table["cluster_name"] == LOW_GROUP
-    table["why"] = table["risk_level"] + " risk"
-    table.loc[table["low_group"], "why"] += ", low share given out"
-    table = table.sort_values(["month", "risk_order", "low_group", "extra_needed"], ascending=[True, True, False, False])
-    table["priority"] = table.groupby("month").cumcount() + 1
+    table = add_priority(table)
 
     # Next month only: in how many of the simulated stock draws is this district High?
     high_share = 100 * (draws["risk_level"] == "High").groupby(draws["district"]).mean()
@@ -78,12 +70,18 @@ try:
 except FileNotFoundError as error:
     st.error(f"File not found: {error.filename}. Run the scripts in the README first.")
     st.stop()
+except KeyError as error:
+    st.error(f"A file is missing the column {error}. Run the scripts in the README again.")
+    st.stop()
 except ValueError as error:
     st.error(f"A file has a problem. {error}")
     st.stop()
 
 MONTHS = sorted(table["month"].unique(), reverse=True)
 DISTRICTS = sorted(table["district"].unique())
+FIRST, LAST = processed["month"].min(), processed["month"].max()
+_, VAL, TEST = split_by_time(processed)
+CHOSEN = table["model"].iloc[0]                     # the forecast model that forecast.py picked
 
 
 # ---------- Shared parts ----------
@@ -104,6 +102,23 @@ def header(title, text):
     st.caption(text)
 
 
+def period(rows):
+    return f"{rows['month'].min():%B %Y} to {rows['month'].max():%B %Y}"
+
+
+def missing_months():
+    """Months where at least 5 districts have no record."""
+    found = processed.groupby("month").size().reindex(pd.date_range(FIRST, LAST, freq="MS"), fill_value=0)
+    return ", ".join(f"{m:%b %Y}" for m in found.index[found <= len(DISTRICTS) - 5])
+
+
+def biggest_jump():
+    """The district and month with the biggest change in the test months."""
+    change = processed.sort_values("month").groupby("district")["distributed"].diff().abs()
+    row = processed.loc[change[processed["month"] >= TEST["month"].min()].idxmax()]
+    return f"{row['district']}, {row['month']:%B %Y}"
+
+
 def month_name(m):
     return f"{m:%B %Y}" + (" (forecast)" if m == MONTHS[0] else " (test month)")
 
@@ -117,7 +132,7 @@ def risk_style(value):
 def overview():
     header("AnnaSuraksha: district overview", "Which districts to check first, and how much extra grain they may need.")
     st.info("**Stock is simulated**, so risk levels show how the tool works and are not real shortages. "
-            "Grain given out and allocation are real records, up to May 2023. A person should check before acting.",
+            f"Grain given out and allocation are real records, up to {LAST:%B %Y}. A person should check before acting.",
             icon=":material/info:")
 
     a, b, c = st.columns([1, 1, 1])
@@ -215,7 +230,7 @@ def district():
     b.metric("Risk, on simulated stock", latest["risk_level"], border=True)
     c.metric("Priority", f"{latest['priority']} of {len(DISTRICTS)}", border=True)
     d.metric("Share of allocation given out", f"{latest['share_given']:.1f}%", border=True,
-             help="Real records, December 2021 to November 2022.")
+             help=f"Real records, {VAL['month'].max() - pd.DateOffset(months=11):%B %Y} to {VAL['month'].max():%B %Y}.")
 
     with st.container(border=True):
         st.subheader("Allocation and grain given out")
@@ -290,11 +305,20 @@ def scenario():
         name = st.selectbox("District", DISTRICTS)
         past = processed[processed["district"] == name].sort_values("month")
         planned = table[(table["district"] == name) & (table["month"] == MONTHS[0])].iloc[0]
-        alloc = st.number_input("Allocation (tonnes)", min_value=1.0, step=100.0, format="%.0f",
+        alloc = st.number_input("Allocation (tonnes)", step=100.0, format="%.0f",
                                 value=float(round(past["allocated"].iloc[-1])), key=f"alloc_{name}")
-        stock = st.number_input("Stock at the start of the month (tonnes)", min_value=0.0, step=100.0, format="%.0f",
+        stock = st.number_input("Stock at the start of the month (tonnes)", step=100.0, format="%.0f",
                                 value=float(round(planned["available_stock"])), key=f"stock_{name}")
+        if alloc <= 0:
+            st.error("Allocation must be more than 0 tonnes.")
+            return
+        if stock < 0:
+            st.error("Stock cannot be negative. Use 0 if there is none.")
+            return
         usual = past["allocated"].tail(12).median()
+        if stock > usual * 3:
+            st.warning(f"This stock is far above a normal month's allocation for {name} (about {usual:,.0f} t). "
+                       "Check that it is in tonnes.")
         if not usual / 3 < alloc < usual * 3:
             st.warning(f"This allocation is far from normal for {name} (about {usual:,.0f} t). Do not trust the result.")
 
@@ -302,12 +326,17 @@ def scenario():
         st.subheader("Result")
         try:
             forecaster, classifier = joblib.load("models/forecast.joblib"), joblib.load("models/risk.joblib")
+            # Each model gets features from the code it was trained with
+            ahead = build_series(past, next_alloc=alloc).tail(1)
+            demand = ahead["lag_1"].iloc[0] * forecaster["model"].predict(ahead[forecaster["features"]])[0]
             new = pd.DataFrame({"month": [MONTHS[0]], "allocated": [alloc], "available_stock": [stock]})
             features = build_features(pd.concat([past, new])).tail(1)
-            demand = features["last_demand"].iloc[0] * forecaster["model"].predict(features[forecaster["features"]])[0]
             level = classifier["model"].predict(features[classifier["features"]])[0]
-        except (FileNotFoundError, KeyError):
+        except Exception:            # a damaged or outdated model file can fail in many ways
             st.error("A saved model is missing or does not fit. Run forecast.py and risk.py again.")
+            return
+        if demand <= 0:
+            st.error("The model predicts no demand for these inputs, so the result cannot be trusted. Try a larger allocation.")
             return
         x, y, w, z = st.columns(4)
         x.metric("Forecast demand", f"{demand:,.0f} t")
@@ -326,33 +355,40 @@ def scenario():
 
 
 def quality():
-    header("Model quality", "Models were picked on June to November 2022, then tested on December 2022 to May 2023.")
+    header("Model quality", f"Models were picked on {period(VAL)}, then tested on {period(TEST)}.")
     try:
         demand, risk = pd.read_csv("outputs/forecast_metrics.csv"), pd.read_csv("outputs/risk_metrics.csv")
         confusion = pd.read_csv("outputs/risk_confusion.csv", index_col="truth")
         silhouette = pd.read_csv("outputs/cluster_metrics.csv")
-        repeats = pd.read_csv("outputs/risk_draws_metrics.csv")
+        repeats = pd.read_csv("outputs/risk_draws_metrics.csv").set_index(["model", "measure"])["mean"]
+        exams = demand["exam"][demand["exam"].str.startswith("test")].unique()
+    except KeyError as error:
+        st.error(f"A file is missing the column {error}. Run the scripts in the README again.")
+        return
     except FileNotFoundError as error:
         st.error(f"File not found: {error.filename}. Run the scripts in the README again.")
+        return
+    except ValueError as error:
+        st.error(f"A file has a problem. {error}")
         return
 
     left, right = st.columns(2)
     with left.container(border=True):
         st.subheader("Demand forecast: error in the test")
         p, q = st.columns(2)
-        exam = p.selectbox("Test", demand["exam"][demand["exam"].str.startswith("test")].unique(), format_func=str.capitalize)
+        exam = p.selectbox("Test", exams, format_func=str.capitalize)
         kind = q.selectbox("Measure", ["MAE", "median_error", "error_pct"], format_func={
             "MAE": "Average error (t)", "median_error": "Median error (t)", "error_pct": "Error, % of demand"}.get)
         unit, digits = ("%", 2) if kind == "error_pct" else (" t", 0)
-        test = demand[demand["exam"] == exam].iloc[::-1]            # our model is the last row of each test
+        test = demand[demand["exam"] == exam].iloc[::-1]
         fig = go.Figure(go.Bar(x=test[kind], y=test["model"], orientation="h", width=0.5,
-                               marker_color=[GREEN] + [MUTED] * (len(test) - 1), textposition="outside",
+                               marker_color=[GREEN if m == CHOSEN else MUTED for m in test["model"]], textposition="outside",
                                texttemplate="%{x:." + str(digits) + "f}" + unit,
                                hovertemplate="%{y}<br>%{x:.2f}" + unit + "<extra></extra>"))
         fig.update_xaxes(title="Lower is better", range=[0, test[kind].max() * 1.25])
         show(fig, 260, "mae")
         st.caption("Green is our model. It does not beat the allocation rule, which uses no machine learning. Both have a lower "
-                   "average error than 'same as last month' because of one event: Ballari, March 2023. Without that row, or when "
+                   f"average error than 'same as last month' because of one event: {biggest_jump()}. Without that row, or when "
                    "the new allocation is not known, our model is no better than 'same as last month'.")
     with right.container(border=True):
         st.subheader("Shortage risk: test results")
@@ -363,8 +399,8 @@ def quality():
         fig.update_yaxes(autorange="reversed")
         show(fig, 260, "confusion")
         st.caption("Correct answers are on the diagonal. Scores are high because stock is simulated and demand is steady. "
-                   f"Over {len(repeats)} stock draws, the average macro F1 is {repeats['model_F1'].mean():.2f} for the model and "
-                   f"{repeats['rule_F1'].mean():.2f} for a simple stock / last demand rule, so the model adds nothing.")
+                   f"Over {draws['draw'].nunique()} stock draws, the average macro F1 is {repeats['Random Forest', 'macro_F1']:.2f} for the "
+                   f"model and {repeats[RULE, 'macro_F1']:.2f} for a simple stock / last demand rule, so the model adds almost nothing.")
 
     with st.expander("All scores"):
         st.markdown("**Demand forecast** (tonnes)")
@@ -380,7 +416,7 @@ def quality():
 - **Risk levels:** stock / demand below 1.0 is High, 1.0 to 1.2 is Medium, above 1.2 is Low. The team chose these limits.
 - **Demand** means grain given out. If a shop ran out, the real need was higher.
 - **Next month's allocation** is assumed to be the same as the last known month.
-- **Months with missing records** (late 2018, August to October 2019, May 2020) are left out.
+- **Months with missing records** in 5 or more districts: """ + missing_months() + """. The missing records are left out.
 """)
 
 
@@ -394,5 +430,5 @@ page = st.navigation([
     st.Page(quality, title="Model quality", icon=":material/fact_check:")])
 with st.sidebar:
     st.markdown("**AnnaSuraksha**  \nFood shortage prediction for Karnataka")
-    st.caption("Source: Annavitran, Government of India, through India Data Portal. January 2018 to May 2023.")
+    st.caption("Source: Annavitran, Government of India, through India Data Portal. " + period(processed) + ".")
 page.run()

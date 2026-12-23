@@ -14,7 +14,7 @@ groups similar districts, and shows who to help first.
     python cluster.py
     python -m streamlit run app.py
 
-Run them in this order. `data/raw.csv` is "Monthly Food Distribution Data" from India Data Portal
+Run them in this order. Tests: `python -m unittest tests.test_project`. `data/raw.csv` is "Monthly Food Distribution Data" from India Data Portal
 (source: Annavitran, Government of India; Open Data Commons Attribution License).
 
 ## Contract
@@ -25,7 +25,8 @@ Run them in this order. `data/raw.csv` is "Monthly Food Distribution Data" from 
 | Member 2 | risk.py | outputs/risk.csv | models/risk.joblib |
 | Member 2 | risk_draws.py | outputs/risk_draws.csv, outputs/risk_draws_metrics.csv | none |
 | Member 3 | cluster.py | outputs/clusters.csv, outputs/cluster_profile.csv | models/cluster.joblib |
-| Member 4 | app.py | dashboard | none, it never trains |
+| Member 3 | cluster_compare.py | outputs/cluster_comparison.csv (a check, the dashboard does not use it) | none |
+| Member 4 | app.py, priority.py | dashboard | none, it never trains |
 
 Columns are listed in `contract.py`. Every file is checked with `validate()`. Quantities are in tonnes.
 
@@ -48,7 +49,16 @@ For June 2023 the new allocation is not known, so the forecast is almost the sam
 
 **Member 2: shortage risk.** Classifies High, Medium or Low from facts known at the start of the month.
 Model: Random Forest. With the saved stock draw, test macro F1 is 0.98, against 0.96 for a simple stock / last demand rule.
-That gap is luck: over 40 stock draws both average 0.97 (`risk_draws.py`), so the model adds nothing over the rule.
+That gap is mostly luck. `risk_draws.py` repeats the stock simulation with 200 seeds (mean ± standard deviation):
+
+| Test score, 200 stock draws | Random Forest | Stock / last demand rule |
+|---|---|---|
+| Macro F1 | 0.972 ± 0.013 | 0.972 ± 0.012 |
+| Accuracy | 0.972 ± 0.013 | 0.971 ± 0.012 |
+| Precision for High | 0.961 ± 0.035 | 0.969 ± 0.027 |
+| Recall for High | 0.989 ± 0.018 | 0.982 ± 0.019 |
+
+The model scores higher in 106 draws, the same in 16 and lower in 78, so it adds almost nothing over the rule.
 Limit: stock is SIMULATED, so this shows the method, not real shortages.
 
 **Member 3: district groups.** K-Means on demand and share of allocation given out (real records only).
@@ -66,11 +76,17 @@ where that disagrees with the risk model.
 - 2017 is left out: its numbers are on a different scale.
 - 86 district-months are removed because their records are broken. Most fall in Nov-Dec 2018, Aug-Oct 2019 and May 2020,
   when most e-PoS records are missing.
+- 78 of the 1,822 district-months left show more food given out than allocated (69 of them in 2020, 27 in April 2020 alone).
+  The typical excess is 4%, the largest 33%. They are kept as they are. Their cause is not confirmed.
+- 4 rows with no district name are dropped (Feb 2018 and Mar to May 2023; 31,730 of 12.8 million tonnes given out).
+  Why the name is missing is not confirmed.
 
 ## Assumptions and limits
 - **Stock is simulated.** No public stock data for these districts was found.
 - The June 2023 risk counts (4 High, 22 Medium, 4 Low) come from one random draw. The average of 200 draws is about
-  7, 13 and 10, and High ranges from 2 to 15 (`risk_draws.py`). The dashboard shows how often each district is High. The seed was fixed before we saw the counts, and we did not change it to get a nicer picture.
+  7, 13 and 10, and High ranges from 2 to 15 (`risk_draws.py`). The dashboard shows how often each district is High.
+  We checked for a bug and found none: all 30 levels match stock / last month's demand. But 22 or more Medium is rare,
+  about 1 in 2,000 draws. The seed was fixed before we saw the counts, and we did not change it to get a nicer picture.
 - Risk limits (below 1.0 High, 1.0 to 1.2 Medium, above 1.2 Low) were chosen by the team.
 - Demand means food given out. If a shop ran out, the real need was higher.
 - The allocation of a month is assumed to be known before the month starts. For June 2023 it is assumed equal to May 2023.

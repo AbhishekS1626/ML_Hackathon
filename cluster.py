@@ -41,9 +41,9 @@ def profile(rows, months):
         "not_given_out": (g["allocated"].sum() - g["distributed"].sum()) / g.size()})
 
 
-def scale_and_group(table, k):
-    scaler = StandardScaler().fit(table[FEATURES])      # so tonnes do not drown out percentages
-    scaled = scaler.transform(table[FEATURES])
+def scale_and_group(table, k, features=FEATURES):
+    scaler = StandardScaler().fit(table[features])      # so tonnes do not drown out percentages
+    scaled = scaler.transform(table[features])
     return scaler, scaled, KMeans(k, n_init=20, random_state=42).fit(scaled)
 
 
