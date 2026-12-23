@@ -10,6 +10,7 @@ groups similar districts, and shows who to help first.
     python member1_preprocess.py
     python forecast.py
     python risk.py
+    python risk_draws.py
     python cluster.py
     python -m streamlit run app.py
 
@@ -22,6 +23,7 @@ Run them in this order. `data/raw.csv` is "Monthly Food Distribution Data" from 
 | Shared | prepare_data.py | data/processed.csv, data/next_month_stock.csv | none |
 | Member 1 | member1_eda.py, member1_preprocess.py, forecast.py | outputs/forecast.csv | models/forecast.joblib |
 | Member 2 | risk.py | outputs/risk.csv | models/risk.joblib |
+| Member 2 | risk_draws.py | outputs/risk_draws.csv, outputs/risk_draws_metrics.csv | none |
 | Member 3 | cluster.py | outputs/clusters.csv, outputs/cluster_profile.csv | models/cluster.joblib |
 | Member 4 | app.py | dashboard | none, it never trains |
 
@@ -39,12 +41,14 @@ Model: Huber regression on the change in allocation, learned from the latest 12 
 | MAE without the biggest jump (Ballari, March 2023) | 39 t | 42 t | 42 t |
 | MAE with allocation held flat, as in the June 2023 forecast | 69 t | same as last month | 69 t |
 
-What this means: demand is so steady that "same as last month" is hard to beat. The model helps only when an
-allocation changes and we know it before the month. One row creates the whole gain in MAE.
+What this means: the model does not beat the allocation rule, which uses no machine learning. Demand is so steady that
+"same as last month" is hard to beat too. The model beats that only when an allocation changes and we know it before the
+month. One row creates the whole gain in MAE.
 For June 2023 the new allocation is not known, so the forecast is almost the same as May 2023.
 
 **Member 2: shortage risk.** Classifies High, Medium or Low from facts known at the start of the month.
-Model: Random Forest. Test macro F1 0.98, against 0.96 for a simple stock / last demand rule.
+Model: Random Forest. With the saved stock draw, test macro F1 is 0.98, against 0.96 for a simple stock / last demand rule.
+That gap is luck: over 40 stock draws both average 0.97 (`risk_draws.py`), so the model adds nothing over the rule.
 Limit: stock is SIMULATED, so this shows the method, not real shortages.
 
 **Member 3: district groups.** K-Means on demand and share of allocation given out (real records only).
@@ -66,7 +70,7 @@ where that disagrees with the risk model.
 ## Assumptions and limits
 - **Stock is simulated.** No public stock data for these districts was found.
 - The June 2023 risk counts (4 High, 22 Medium, 4 Low) come from one random draw. The average of 200 draws is about
-  7, 13 and 10. The seed was fixed before we saw the counts, and we did not change it to get a nicer picture.
+  7, 13 and 10, and High ranges from 2 to 15 (`risk_draws.py`). The dashboard shows how often each district is High. The seed was fixed before we saw the counts, and we did not change it to get a nicer picture.
 - Risk limits (below 1.0 High, 1.0 to 1.2 Medium, above 1.2 Low) were chosen by the team.
 - Demand means food given out. If a shop ran out, the real need was higher.
 - The allocation of a month is assumed to be known before the month starts. For June 2023 it is assumed equal to May 2023.

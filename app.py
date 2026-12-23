@@ -43,6 +43,7 @@ def read_files():
     clusters = load("outputs/clusters.csv", "clusters")
     profile = pd.read_csv("outputs/cluster_profile.csv")
     next_stock = pd.read_csv("data/next_month_stock.csv", parse_dates=["month"])
+    draws = pd.read_csv("outputs/risk_draws.csv")
 
     stock = pd.concat([processed[KEYS + ["available_stock"]], next_stock[KEYS + ["available_stock"]]])
     table = (forecast.merge(risk.drop(columns="model"), on=KEYS)
@@ -65,11 +66,15 @@ def read_files():
     table.loc[table["low_group"], "why"] += ", low share given out"
     table = table.sort_values(["month", "risk_order", "low_group", "extra_needed"], ascending=[True, True, False, False])
     table["priority"] = table.groupby("month").cumcount() + 1
-    return processed, table, profile
+
+    # Next month only: in how many of the simulated stock draws is this district High?
+    high_share = 100 * (draws["risk_level"] == "High").groupby(draws["district"]).mean()
+    table["high_share"] = table["district"].map(high_share).where(table["month"] == table["month"].max())
+    return processed, table, profile, draws
 
 
 try:
-    processed, table, profile = read_files()
+    processed, table, profile, draws = read_files()
 except FileNotFoundError as error:
     st.error(f"File not found: {error.filename}. Run the scripts in the README first.")
     st.stop()
@@ -177,12 +182,19 @@ def overview():
         st.warning(f"Risk model and forecast disagree for {len(clash)}: {', '.join(clash['district'])}. Check these by hand.")
     if month == MONTHS[0]:
         st.caption("The new allocation is not known yet, so this forecast is almost the same as last month's demand.")
+        high = (draws["risk_level"] == "High").groupby(draws["draw"]).sum()
+        st.caption(f"The risk levels come from one random stock draw. Over {len(high)} draws, the number of High districts in the "
+                   f"whole state was {high.mean():.0f} on average, and between {high.min()} and {high.max()}. "
+                   "'High in draws' shows how often each district was High.")
     columns = ["priority", "district", "risk_level", "forecast_risk", "check", "forecast_qty", "available_stock", "cover", "extra_needed",
                "share_given", "why"]
+    if month == MONTHS[0]:
+        columns.insert(3, "high_share")
     shown = now[columns].round({"forecast_qty": 0, "available_stock": 0, "extra_needed": 0})
     st.dataframe(shown.style.map(risk_style, subset=["risk_level", "forecast_risk"]), hide_index=True, height=420, column_config={
         "priority": st.column_config.NumberColumn("Priority", width="small"),
         "district": "District", "risk_level": "Risk (model)", "forecast_risk": "Risk (forecast)", "check": "Check", "why": "Reason",
+        "high_share": st.column_config.NumberColumn("High in draws", format="%.0f%%"),
         "forecast_qty": st.column_config.NumberColumn("Forecast demand (t)", format="localized", step=1),
         "available_stock": st.column_config.NumberColumn("Stock, simulated (t)", format="localized", step=1),
         "cover": st.column_config.NumberColumn("Stock / demand", format="%.2f"),
@@ -319,6 +331,7 @@ def quality():
         demand, risk = pd.read_csv("outputs/forecast_metrics.csv"), pd.read_csv("outputs/risk_metrics.csv")
         confusion = pd.read_csv("outputs/risk_confusion.csv", index_col="truth")
         silhouette = pd.read_csv("outputs/cluster_metrics.csv")
+        repeats = pd.read_csv("outputs/risk_draws_metrics.csv")
     except FileNotFoundError as error:
         st.error(f"File not found: {error.filename}. Run the scripts in the README again.")
         return
@@ -338,8 +351,9 @@ def quality():
                                hovertemplate="%{y}<br>%{x:.2f}" + unit + "<extra></extra>"))
         fig.update_xaxes(title="Lower is better", range=[0, test[kind].max() * 1.25])
         show(fig, 260, "mae")
-        st.caption("Green is our model. Its lower average error comes from one event: Ballari, March 2023. Without that row, "
-                   "or when the new allocation is not known, it is no better than 'same as last month'.")
+        st.caption("Green is our model. It does not beat the allocation rule, which uses no machine learning. Both have a lower "
+                   "average error than 'same as last month' because of one event: Ballari, March 2023. Without that row, or when "
+                   "the new allocation is not known, our model is no better than 'same as last month'.")
     with right.container(border=True):
         st.subheader("Shortage risk: test results")
         fig = go.Figure(go.Heatmap(z=confusion.values, x=confusion.columns, y=confusion.index, showscale=False,
@@ -349,7 +363,8 @@ def quality():
         fig.update_yaxes(autorange="reversed")
         show(fig, 260, "confusion")
         st.caption("Correct answers are on the diagonal. Scores are high because stock is simulated and demand is steady. "
-                   "A simple stock / last demand rule does almost as well.")
+                   f"Over {len(repeats)} stock draws, the average macro F1 is {repeats['model_F1'].mean():.2f} for the model and "
+                   f"{repeats['rule_F1'].mean():.2f} for a simple stock / last demand rule, so the model adds nothing.")
 
     with st.expander("All scores"):
         st.markdown("**Demand forecast** (tonnes)")

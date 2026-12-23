@@ -49,6 +49,18 @@ def build_features(g):
     return g.reset_index()
 
 
+def build_table(processed, next_month):
+    """Return the known months with their true risk level, and the next month to classify."""
+    rows = pd.concat([processed, next_month])
+    data = pd.concat([build_features(g).assign(district=d, commodity=c)
+                      for (d, c), g in rows.groupby(["district", "commodity"])], ignore_index=True)
+    data = data.dropna(subset=FEATURES)
+    future = data[data["month"] > processed["month"].max()]
+    known = data.dropna(subset=["distributed"]).copy()
+    known["risk"] = [risk_label(s, d) for s, d in zip(known["available_stock"], known["distributed"])]
+    return known, future
+
+
 def score(name, exam, true, guess):
     return {"model": name, "exam": exam,
             "accuracy": accuracy_score(true, guess),
@@ -67,14 +79,7 @@ if __name__ == "__main__":
     os.makedirs("models", exist_ok=True)
     processed = load("data/processed.csv", "processed")
     next_month = pd.read_csv("data/next_month_stock.csv", parse_dates=["month"])
-    rows = pd.concat([processed, next_month])
-    data = pd.concat([build_features(g).assign(district=d, commodity=c)
-                      for (d, c), g in rows.groupby(["district", "commodity"])], ignore_index=True)
-    data = data.dropna(subset=FEATURES)
-
-    future = data[data["month"] > processed["month"].max()]
-    known = data.dropna(subset=["distributed"]).copy()
-    known["risk"] = [risk_label(s, d) for s, d in zip(known["available_stock"], known["distributed"])]
+    known, future = build_table(processed, next_month)
     train, val, test = split_by_time(known)
     print("How common is each level (%):",
           (100 * known["risk"].value_counts(normalize=True)).round(0).astype(int).to_dict())
