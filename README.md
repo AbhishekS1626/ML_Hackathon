@@ -23,7 +23,7 @@ Run them in this order. Tests: `python -m unittest tests.test_project`. `data/ra
 | Shared | prepare_data.py | data/processed.csv, data/next_month_stock.csv | none |
 | Member 1 | member1_eda.py, member1_preprocess.py, forecast.py | outputs/forecast.csv | models/forecast.joblib |
 | Member 2 | risk.py | outputs/risk.csv | models/risk.joblib |
-| Member 2 | risk_draws.py | outputs/risk_draws.csv, outputs/risk_draws_metrics.csv | none |
+| Member 2 | risk_draws.py | outputs/risk_draws.csv, outputs/risk_draws_metrics.csv, outputs/risk_plot.html | none |
 | Member 3 | cluster.py | outputs/clusters.csv, outputs/cluster_profile.csv | models/cluster.joblib |
 | Member 3 | cluster_compare.py | outputs/cluster_comparison.csv (a check, the dashboard does not use it) | none |
 | Member 4 | app.py, priority.py | dashboard | none, it never trains |
