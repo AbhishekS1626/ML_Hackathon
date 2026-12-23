@@ -1,0 +1,1823 @@
+district,month,commodity,allocated,distributed,available_stock,data_source,stock_source
+Bagalkote,2018-01-01,total_grain,9157.55,7195.83,10758.74,India Data Portal (Annavitran),simulated
+Bagalkote,2018-02-01,total_grain,9232.59,7870.62,6712.29,India Data Portal (Annavitran),simulated
+Bagalkote,2018-03-01,total_grain,9275.04,8388.38,9878.27,India Data Portal (Annavitran),simulated
+Bagalkote,2018-04-01,total_grain,9453.46,8281.119999999999,10815.15,India Data Portal (Annavitran),simulated
+Bagalkote,2018-05-01,total_grain,7185.42,6319.51,6366.64,India Data Portal (Annavitran),simulated
+Bagalkote,2018-06-01,total_grain,7183.17,6461.45,5596.61,India Data Portal (Annavitran),simulated
+Bagalkote,2018-07-01,total_grain,7182.94,6544.55,7385.51,India Data Portal (Annavitran),simulated
+Bagalkote,2018-08-01,total_grain,7384.06,6682.49,6957.36,India Data Portal (Annavitran),simulated
+Bagalkote,2018-09-01,total_grain,7186.25,6438.0,7464.18,India Data Portal (Annavitran),simulated
+Bagalkote,2018-10-01,total_grain,7203.61,6474.41,6222.02,India Data Portal (Annavitran),simulated
+Bagalkote,2019-01-01,total_grain,7289.38,5979.2,8276.18,India Data Portal (Annavitran),simulated
+Bagalkote,2019-02-01,total_grain,7321.3,6407.33,7533.81,India Data Portal (Annavitran),simulated
+Bagalkote,2019-03-01,total_grain,7342.38,6425.77,7252.36,India Data Portal (Annavitran),simulated
+Bagalkote,2019-04-01,total_grain,7391.64,6440.759999999999,8500.67,India Data Portal (Annavitran),simulated
+Bagalkote,2019-05-01,total_grain,7390.49,6449.86,7755.65,India Data Portal (Annavitran),simulated
+Bagalkote,2019-06-01,total_grain,7391.27,6484.49,6226.23,India Data Portal (Annavitran),simulated
+Bagalkote,2019-07-01,total_grain,7401.84,6468.31,7693.04,India Data Portal (Annavitran),simulated
+Bagalkote,2019-11-01,total_grain,7551.2,6484.26,6128.08,India Data Portal (Annavitran),simulated
+Bagalkote,2019-12-01,total_grain,7565.63,6509.48,8287.67,India Data Portal (Annavitran),simulated
+Bagalkote,2020-01-01,total_grain,7683.95,4841.94,7232.12,India Data Portal (Annavitran),simulated
+Bagalkote,2020-02-01,total_grain,7683.6,6523.33,5261.86,India Data Portal (Annavitran),simulated
+Bagalkote,2020-03-01,total_grain,7735.56,6581.9,6506.58,India Data Portal (Annavitran),simulated
+Bagalkote,2020-04-01,total_grain,9216.06,9626.11,8820.12,India Data Portal (Annavitran),simulated
+Bagalkote,2020-06-01,total_grain,8516.85,7336.73,10513.49,India Data Portal (Annavitran),simulated
+Bagalkote,2020-07-01,total_grain,8520.07,8240.37,7651.48,India Data Portal (Annavitran),simulated
+Bagalkote,2020-08-01,total_grain,8536.53,8279.44,8706.91,India Data Portal (Annavitran),simulated
+Bagalkote,2020-09-01,total_grain,8547.53,8305.42,10066.27,India Data Portal (Annavitran),simulated
+Bagalkote,2020-10-01,total_grain,8563.78,8286.41,9848.4,India Data Portal (Annavitran),simulated
+Bagalkote,2020-11-01,total_grain,7276.79,6142.93,9896.39,India Data Portal (Annavitran),simulated
+Bagalkote,2020-12-01,total_grain,7254.11,6574.73,7356.45,India Data Portal (Annavitran),simulated
+Bagalkote,2021-01-01,total_grain,7252.93,6607.95,9898.23,India Data Portal (Annavitran),simulated
+Bagalkote,2021-02-01,total_grain,7255.66,5832.03,6917.5,India Data Portal (Annavitran),simulated
+Bagalkote,2021-03-01,total_grain,7251.76,6101.27,5994.14,India Data Portal (Annavitran),simulated
+Bagalkote,2021-04-01,total_grain,7257.05,6724.53,5939.71,India Data Portal (Annavitran),simulated
+Bagalkote,2021-05-01,total_grain,7256.18,6869.4,8277.06,India Data Portal (Annavitran),simulated
+Bagalkote,2021-06-01,total_grain,7226.51,6965.13,9089.69,India Data Portal (Annavitran),simulated
+Bagalkote,2021-07-01,total_grain,7244.06,6982.27,7658.09,India Data Portal (Annavitran),simulated
+Bagalkote,2021-08-01,total_grain,7255.83,6940.59,6764.23,India Data Portal (Annavitran),simulated
+Bagalkote,2021-09-01,total_grain,7212.72,6868.37,6743.43,India Data Portal (Annavitran),simulated
+Bagalkote,2021-10-01,total_grain,7132.62,6803.42,8496.91,India Data Portal (Annavitran),simulated
+Bagalkote,2021-11-01,total_grain,7089.22,6768.84,8530.03,India Data Portal (Annavitran),simulated
+Bagalkote,2021-12-01,total_grain,7446.72,7126.37,8242.88,India Data Portal (Annavitran),simulated
+Bagalkote,2022-01-01,total_grain,7454.84,7150.5,7127.85,India Data Portal (Annavitran),simulated
+Bagalkote,2022-02-01,total_grain,7473.99,7101.71,8307.37,India Data Portal (Annavitran),simulated
+Bagalkote,2022-03-01,total_grain,7517.16,7216.04,8103.08,India Data Portal (Annavitran),simulated
+Bagalkote,2022-04-01,total_grain,7564.82,7156.17,8366.02,India Data Portal (Annavitran),simulated
+Bagalkote,2022-05-01,total_grain,7561.54,7207.31,9137.41,India Data Portal (Annavitran),simulated
+Bagalkote,2022-06-01,total_grain,7566.72,7239.51,8362.26,India Data Portal (Annavitran),simulated
+Bagalkote,2022-07-01,total_grain,7561.16,7268.95,8992.95,India Data Portal (Annavitran),simulated
+Bagalkote,2022-08-01,total_grain,7543.34,7220.41,8229.65,India Data Portal (Annavitran),simulated
+Bagalkote,2022-09-01,total_grain,7499.08,7148.49,8462.62,India Data Portal (Annavitran),simulated
+Bagalkote,2022-10-01,total_grain,7533.85,7156.62,8818.61,India Data Portal (Annavitran),simulated
+Bagalkote,2022-11-01,total_grain,7554.11,7246.72,6138.32,India Data Portal (Annavitran),simulated
+Bagalkote,2022-12-01,total_grain,7571.95,7266.53,7699.34,India Data Portal (Annavitran),simulated
+Bagalkote,2023-01-01,total_grain,7590.96,7198.24,7523.28,India Data Portal (Annavitran),simulated
+Bagalkote,2023-02-01,total_grain,7595.7,7224.84,7234.25,India Data Portal (Annavitran),simulated
+Bagalkote,2023-03-01,total_grain,7599.36,7229.05,7734.01,India Data Portal (Annavitran),simulated
+Bagalkote,2023-04-01,total_grain,7631.94,7249.13,10041.8,India Data Portal (Annavitran),simulated
+Bagalkote,2023-05-01,total_grain,7638.18,7253.08,6989.25,India Data Portal (Annavitran),simulated
+Ballari,2018-01-01,total_grain,11695.29,9074.7,9556.03,India Data Portal (Annavitran),simulated
+Ballari,2018-02-01,total_grain,11812.68,10889.25,9616.65,India Data Portal (Annavitran),simulated
+Ballari,2018-03-01,total_grain,12019.13,11268.57,12514.97,India Data Portal (Annavitran),simulated
+Ballari,2018-04-01,total_grain,12428.51,11284.970000000001,13809.86,India Data Portal (Annavitran),simulated
+Ballari,2018-05-01,total_grain,9527.91,8598.32,14083.88,India Data Portal (Annavitran),simulated
+Ballari,2018-06-01,total_grain,9529.33,8765.75,10857.98,India Data Portal (Annavitran),simulated
+Ballari,2018-07-01,total_grain,9531.13,8839.4,9267.41,India Data Portal (Annavitran),simulated
+Ballari,2018-08-01,total_grain,9733.59,8922.619999999999,9164.48,India Data Portal (Annavitran),simulated
+Ballari,2018-09-01,total_grain,12599.92,11496.42,11371.31,India Data Portal (Annavitran),simulated
+Ballari,2018-10-01,total_grain,9589.21,8862.93,12480.11,India Data Portal (Annavitran),simulated
+Ballari,2018-11-01,total_grain,9610.36,8729.64,7891.34,India Data Portal (Annavitran),simulated
+Ballari,2018-12-01,total_grain,9627.32,8378.23,7996.42,India Data Portal (Annavitran),simulated
+Ballari,2019-01-01,total_grain,9733.93,8799.14,7997.01,India Data Portal (Annavitran),simulated
+Ballari,2019-02-01,total_grain,9793.91,8954.49,10642.46,India Data Portal (Annavitran),simulated
+Ballari,2019-03-01,total_grain,9834.51,9048.04,10258.59,India Data Portal (Annavitran),simulated
+Ballari,2019-04-01,total_grain,9868.79,8960.49,11258.36,India Data Portal (Annavitran),simulated
+Ballari,2019-05-01,total_grain,9865.97,8945.11,9346.64,India Data Portal (Annavitran),simulated
+Ballari,2019-06-01,total_grain,9864.0,8887.14,10273.79,India Data Portal (Annavitran),simulated
+Ballari,2019-07-01,total_grain,11276.73,10427.8,10954.34,India Data Portal (Annavitran),simulated
+Ballari,2019-08-01,total_grain,11365.71,10412.0,11098.49,India Data Portal (Annavitran),simulated
+Ballari,2019-09-01,total_grain,11424.24,9747.369999999999,12517.51,India Data Portal (Annavitran),simulated
+Ballari,2019-10-01,total_grain,11450.99,10330.19,9755.69,India Data Portal (Annavitran),simulated
+Ballari,2019-11-01,total_grain,11452.72,10327.460000000001,10894.74,India Data Portal (Annavitran),simulated
+Ballari,2019-12-01,total_grain,11470.66,10360.119999999999,10857.13,India Data Portal (Annavitran),simulated
+Ballari,2020-01-01,total_grain,11568.92,10165.29,9373.31,India Data Portal (Annavitran),simulated
+Ballari,2020-02-01,total_grain,11605.4,10320.06,12276.16,India Data Portal (Annavitran),simulated
+Ballari,2020-03-01,total_grain,11639.27,10356.730000000001,10686.5,India Data Portal (Annavitran),simulated
+Ballari,2020-04-01,total_grain,13796.19,15280.34,11622.83,India Data Portal (Annavitran),simulated
+Ballari,2020-06-01,total_grain,12756.22,10217.58,18436.26,India Data Portal (Annavitran),simulated
+Ballari,2020-07-01,total_grain,12760.67,12476.019999999999,12264.93,India Data Portal (Annavitran),simulated
+Ballari,2020-08-01,total_grain,12773.13,12117.859999999999,15467.39,India Data Portal (Annavitran),simulated
+Ballari,2020-09-01,total_grain,12785.48,13023.58,13357.19,India Data Portal (Annavitran),simulated
+Ballari,2020-10-01,total_grain,12816.25,13056.31,13594.09,India Data Portal (Annavitran),simulated
+Ballari,2020-11-01,total_grain,11009.91,10045.7,14435.72,India Data Portal (Annavitran),simulated
+Ballari,2020-12-01,total_grain,10964.84,10566.529999999999,8200.1,India Data Portal (Annavitran),simulated
+Ballari,2021-01-01,total_grain,10972.62,10536.42,9082.14,India Data Portal (Annavitran),simulated
+Ballari,2021-02-01,total_grain,10971.17,9399.92,9292.22,India Data Portal (Annavitran),simulated
+Ballari,2021-03-01,total_grain,10970.23,9865.59,8840.58,India Data Portal (Annavitran),simulated
+Ballari,2021-04-01,total_grain,10988.57,10296.06,11759.38,India Data Portal (Annavitran),simulated
+Ballari,2021-05-01,total_grain,11010.97,10519.03,9853.47,India Data Portal (Annavitran),simulated
+Ballari,2021-06-01,total_grain,11043.31,10617.44,11065.29,India Data Portal (Annavitran),simulated
+Ballari,2021-07-01,total_grain,11029.77,10553.84,14374.54,India Data Portal (Annavitran),simulated
+Ballari,2021-08-01,total_grain,10982.06,10415.98,11143.51,India Data Portal (Annavitran),simulated
+Ballari,2021-09-01,total_grain,10962.88,10418.51,13048.65,India Data Portal (Annavitran),simulated
+Ballari,2021-10-01,total_grain,10890.29,10293.89,9917.89,India Data Portal (Annavitran),simulated
+Ballari,2021-11-01,total_grain,10835.72,10116.400000000001,11148.5,India Data Portal (Annavitran),simulated
+Ballari,2021-12-01,total_grain,11100.42,10538.48,9600.42,India Data Portal (Annavitran),simulated
+Ballari,2022-01-01,total_grain,11166.1,10654.92,11159.98,India Data Portal (Annavitran),simulated
+Ballari,2022-02-01,total_grain,11219.78,10593.77,13545.13,India Data Portal (Annavitran),simulated
+Ballari,2022-03-01,total_grain,11262.16,10744.269999999999,8571.23,India Data Portal (Annavitran),simulated
+Ballari,2022-04-01,total_grain,11330.08,10696.710000000001,12873.74,India Data Portal (Annavitran),simulated
+Ballari,2022-05-01,total_grain,11315.31,10779.64,12438.05,India Data Portal (Annavitran),simulated
+Ballari,2022-06-01,total_grain,11347.06,10800.03,10920.35,India Data Portal (Annavitran),simulated
+Ballari,2022-07-01,total_grain,11328.97,10783.95,9284.89,India Data Portal (Annavitran),simulated
+Ballari,2022-08-01,total_grain,11362.25,10781.449999999999,12218.04,India Data Portal (Annavitran),simulated
+Ballari,2022-09-01,total_grain,11369.9,10756.73,11047.66,India Data Portal (Annavitran),simulated
+Ballari,2022-10-01,total_grain,11434.49,10686.72,12498.05,India Data Portal (Annavitran),simulated
+Ballari,2022-11-01,total_grain,11463.69,10791.8,12011.16,India Data Portal (Annavitran),simulated
+Ballari,2022-12-01,total_grain,11494.22,10806.25,15198.31,India Data Portal (Annavitran),simulated
+Ballari,2023-01-01,total_grain,11498.9,10675.210000000001,11637.42,India Data Portal (Annavitran),simulated
+Ballari,2023-02-01,total_grain,11484.02,10719.470000000001,9989.55,India Data Portal (Annavitran),simulated
+Ballari,2023-03-01,total_grain,5624.78,5278.12,12351.72,India Data Portal (Annavitran),simulated
+Ballari,2023-04-01,total_grain,5644.78,5251.04,7073.6,India Data Portal (Annavitran),simulated
+Ballari,2023-05-01,total_grain,5634.14,5309.83,7165.85,India Data Portal (Annavitran),simulated
+Belagavi,2018-01-01,total_grain,22289.36,16233.2,26395.88,India Data Portal (Annavitran),simulated
+Belagavi,2018-02-01,total_grain,22617.2,19788.58,22456.92,India Data Portal (Annavitran),simulated
+Belagavi,2018-03-01,total_grain,22948.27,21927.46,17928.9,India Data Portal (Annavitran),simulated
+Belagavi,2018-04-01,total_grain,23464.11,21459.28,22033.69,India Data Portal (Annavitran),simulated
+Belagavi,2018-05-01,total_grain,17384.91,15677.13,20455.34,India Data Portal (Annavitran),simulated
+Belagavi,2018-06-01,total_grain,17394.56,16119.35,16458.39,India Data Portal (Annavitran),simulated
+Belagavi,2018-07-01,total_grain,17380.27,16615.81,14059.24,India Data Portal (Annavitran),simulated
+Belagavi,2018-08-01,total_grain,17476.61,16588.16,20509.35,India Data Portal (Annavitran),simulated
+Belagavi,2018-09-01,total_grain,17415.24,15911.650000000001,17915.21,India Data Portal (Annavitran),simulated
+Belagavi,2018-10-01,total_grain,17463.56,15145.220000000001,13608.52,India Data Portal (Annavitran),simulated
+Belagavi,2018-11-01,total_grain,17539.74,16058.23,14194.04,India Data Portal (Annavitran),simulated
+Belagavi,2018-12-01,total_grain,17678.9,15620.18,18891.42,India Data Portal (Annavitran),simulated
+Belagavi,2019-01-01,total_grain,17885.27,15573.509999999998,19851.11,India Data Portal (Annavitran),simulated
+Belagavi,2019-02-01,total_grain,18032.63,16574.05,23039.63,India Data Portal (Annavitran),simulated
+Belagavi,2019-03-01,total_grain,18150.36,16883.96,27255.95,India Data Portal (Annavitran),simulated
+Belagavi,2019-04-01,total_grain,18240.44,16753.68,20169.47,India Data Portal (Annavitran),simulated
+Belagavi,2019-05-01,total_grain,18221.96,16888.41,15780.01,India Data Portal (Annavitran),simulated
+Belagavi,2019-06-01,total_grain,18215.64,16577.55,12433.78,India Data Portal (Annavitran),simulated
+Belagavi,2019-07-01,total_grain,18225.59,16662.26,19365.7,India Data Portal (Annavitran),simulated
+Belagavi,2019-11-01,total_grain,18556.38,16974.48,16223.55,India Data Portal (Annavitran),simulated
+Belagavi,2019-12-01,total_grain,18701.03,17107.86,17742.33,India Data Portal (Annavitran),simulated
+Belagavi,2020-01-01,total_grain,18999.65,14397.199999999999,17275.9,India Data Portal (Annavitran),simulated
+Belagavi,2020-02-01,total_grain,19037.93,17015.539999999997,15760.0,India Data Portal (Annavitran),simulated
+Belagavi,2020-03-01,total_grain,19140.05,16952.0,22322.29,India Data Portal (Annavitran),simulated
+Belagavi,2020-04-01,total_grain,23534.59,24317.56,19465.45,India Data Portal (Annavitran),simulated
+Belagavi,2020-06-01,total_grain,21437.77,19520.31,26541.3,India Data Portal (Annavitran),simulated
+Belagavi,2020-07-01,total_grain,21398.15,20755.13,18223.82,India Data Portal (Annavitran),simulated
+Belagavi,2020-08-01,total_grain,21416.15,20893.87,16989.26,India Data Portal (Annavitran),simulated
+Belagavi,2020-09-01,total_grain,21457.77,20754.1,21572.18,India Data Portal (Annavitran),simulated
+Belagavi,2020-10-01,total_grain,21481.01,20992.61,23043.67,India Data Portal (Annavitran),simulated
+Belagavi,2020-11-01,total_grain,17948.76,15958.41,30192.15,India Data Portal (Annavitran),simulated
+Belagavi,2020-12-01,total_grain,17934.98,17319.35,18247.63,India Data Portal (Annavitran),simulated
+Belagavi,2021-01-01,total_grain,17954.69,17439.6,22461.35,India Data Portal (Annavitran),simulated
+Belagavi,2021-02-01,total_grain,17959.97,14602.949999999999,17965.0,India Data Portal (Annavitran),simulated
+Belagavi,2021-03-01,total_grain,17974.75,15990.5,13240.64,India Data Portal (Annavitran),simulated
+Belagavi,2021-04-01,total_grain,17994.95,16502.05,15131.47,India Data Portal (Annavitran),simulated
+Belagavi,2021-05-01,total_grain,17978.0,16627.77,16328.11,India Data Portal (Annavitran),simulated
+Belagavi,2021-06-01,total_grain,17905.64,17147.85,24993.61,India Data Portal (Annavitran),simulated
+Belagavi,2021-07-01,total_grain,17905.61,17215.690000000002,16670.29,India Data Portal (Annavitran),simulated
+Belagavi,2021-08-01,total_grain,17884.03,17140.44,21879.9,India Data Portal (Annavitran),simulated
+Belagavi,2021-09-01,total_grain,17873.56,17057.68,16411.51,India Data Portal (Annavitran),simulated
+Belagavi,2021-10-01,total_grain,17850.27,16954.73,21964.89,India Data Portal (Annavitran),simulated
+Belagavi,2021-11-01,total_grain,17692.86,16858.170000000002,20164.11,India Data Portal (Annavitran),simulated
+Belagavi,2021-12-01,total_grain,18737.76,17951.81,18405.84,India Data Portal (Annavitran),simulated
+Belagavi,2022-01-01,total_grain,18778.87,18010.969999999998,19974.31,India Data Portal (Annavitran),simulated
+Belagavi,2022-02-01,total_grain,18809.6,17888.64,18049.48,India Data Portal (Annavitran),simulated
+Belagavi,2022-03-01,total_grain,18969.06,18189.91,21471.61,India Data Portal (Annavitran),simulated
+Belagavi,2022-04-01,total_grain,18916.62,18085.89,18883.0,India Data Portal (Annavitran),simulated
+Belagavi,2022-05-01,total_grain,18907.88,18167.05,16266.29,India Data Portal (Annavitran),simulated
+Belagavi,2022-06-01,total_grain,18993.13,18225.53,16168.15,India Data Portal (Annavitran),simulated
+Belagavi,2022-07-01,total_grain,19024.45,18318.75,20978.78,India Data Portal (Annavitran),simulated
+Belagavi,2022-08-01,total_grain,18745.18,18011.43,25723.86,India Data Portal (Annavitran),simulated
+Belagavi,2022-09-01,total_grain,18655.66,17957.780000000002,20691.5,India Data Portal (Annavitran),simulated
+Belagavi,2022-10-01,total_grain,18653.71,17860.239999999998,19729.23,India Data Portal (Annavitran),simulated
+Belagavi,2022-11-01,total_grain,18778.42,18043.67,20922.36,India Data Portal (Annavitran),simulated
+Belagavi,2022-12-01,total_grain,18836.01,18125.5,24450.62,India Data Portal (Annavitran),simulated
+Belagavi,2023-01-01,total_grain,18917.32,17962.14,21016.32,India Data Portal (Annavitran),simulated
+Belagavi,2023-02-01,total_grain,18889.58,17955.19,18788.99,India Data Portal (Annavitran),simulated
+Belagavi,2023-03-01,total_grain,18845.47,18010.89,23685.27,India Data Portal (Annavitran),simulated
+Belagavi,2023-04-01,total_grain,19010.2,18103.28,21562.21,India Data Portal (Annavitran),simulated
+Belagavi,2023-05-01,total_grain,19054.48,18188.22,25280.07,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2018-01-01,total_grain,5118.67,4629.09,4604.73,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2018-02-01,total_grain,5172.85,4686.8,4044.58,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2018-03-01,total_grain,5215.91,4898.389999999999,6641.98,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2018-04-01,total_grain,5312.58,4919.26,7005.97,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2018-05-01,total_grain,3894.69,3600.5,5350.61,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2018-06-01,total_grain,3894.62,3186.6,3784.22,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2018-07-01,total_grain,3939.58,3616.15,4407.26,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2018-08-01,total_grain,3909.93,3587.03,3329.5,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2018-09-01,total_grain,3908.46,3597.23,3439.78,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2018-10-01,total_grain,3907.63,3611.3900000000003,4445.45,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2018-12-01,total_grain,3919.29,3625.48,3788.24,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2019-01-01,total_grain,3935.1,3645.91,4057.2,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2019-02-01,total_grain,3944.81,3624.59,3976.16,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2019-03-01,total_grain,3950.48,3654.16,4279.78,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2019-04-01,total_grain,3929.77,3602.24,5018.43,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2019-05-01,total_grain,3927.21,3608.09,4093.24,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2019-06-01,total_grain,3925.55,3648.25,4459.27,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2019-07-01,total_grain,3933.3,3663.6,2739.72,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2019-08-01,total_grain,3962.04,3670.05,4071.1,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2019-09-01,total_grain,3972.99,3577.72,3553.41,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2019-10-01,total_grain,3985.35,3628.62,3222.14,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2019-11-01,total_grain,4000.83,3648.94,3490.49,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2019-12-01,total_grain,4004.31,3668.8,3867.36,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2020-01-01,total_grain,4088.86,3663.09,4713.9,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2020-02-01,total_grain,4098.1,3732.18,3228.1,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2020-03-01,total_grain,4109.9,3743.37,4200.62,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2020-04-01,total_grain,4993.02,5213.88,3866.34,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2020-06-01,total_grain,4561.21,4535.51,5532.02,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2020-07-01,total_grain,4563.35,4078.39,5898.41,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2020-08-01,total_grain,4567.44,4202.31,4962.83,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2020-09-01,total_grain,4570.0,4513.7,5718.22,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2020-10-01,total_grain,4577.44,4542.89,4929.81,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2020-11-01,total_grain,3895.37,3807.93,4518.95,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2020-12-01,total_grain,3892.21,3770.22,4111.44,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2021-01-01,total_grain,3893.54,3784.34,4387.21,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2021-02-01,total_grain,3898.82,3511.25,4358.74,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2021-03-01,total_grain,3900.44,3508.13,3247.24,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2021-04-01,total_grain,3903.21,3627.0,3986.25,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2021-05-01,total_grain,3905.4,3722.59,4211.24,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2021-06-01,total_grain,3837.06,3744.84,5856.18,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2021-07-01,total_grain,3832.59,3735.14,5459.35,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2021-08-01,total_grain,3823.33,3717.16,3609.7,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2021-09-01,total_grain,3818.73,3713.47,3970.93,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2021-10-01,total_grain,3816.75,3704.56,3180.89,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2021-11-01,total_grain,3811.05,3665.33,3755.21,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2021-12-01,total_grain,3980.99,3886.67,4313.39,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2022-01-01,total_grain,3989.38,3892.34,5196.69,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2022-02-01,total_grain,4007.08,3890.85,3848.61,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2022-03-01,total_grain,4026.92,3920.38,3899.62,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2022-04-01,total_grain,4028.04,3893.08,2875.55,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2022-05-01,total_grain,4033.73,3909.22,4246.26,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2022-06-01,total_grain,4053.08,3917.39,3630.75,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2022-07-01,total_grain,4047.4,3922.39,4014.15,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2022-08-01,total_grain,4071.05,3920.1,3773.99,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2022-09-01,total_grain,4067.79,3943.91,4324.0,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2022-10-01,total_grain,4062.4,3877.34,3169.36,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2022-11-01,total_grain,4047.94,3919.05,3318.74,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2022-12-01,total_grain,4057.44,3938.68,5891.37,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2023-01-01,total_grain,4055.6,3899.6,3498.59,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2023-02-01,total_grain,4059.41,3920.51,3597.69,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2023-03-01,total_grain,4071.18,3919.61,5687.27,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2023-04-01,total_grain,4067.22,3882.7,6439.57,India Data Portal (Annavitran),simulated
+Bengaluru Rural,2023-05-01,total_grain,4068.82,3888.88,3529.83,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2018-01-01,total_grain,19069.83,16490.65,22530.62,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2018-02-01,total_grain,19649.670000000002,16982.010000000002,23600.85,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2018-03-01,total_grain,20608.07,17811.010000000002,16003.26,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2018-04-01,total_grain,21831.84,18446.04,19161.97,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2018-05-01,total_grain,16204.74,13447.63,23240.55,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2018-06-01,total_grain,16315.14,13373.970000000001,16113.73,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2018-07-01,total_grain,16251.27,13628.31,14073.32,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2018-08-01,total_grain,16261.759999999998,13327.43,14935.43,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2018-09-01,total_grain,16228.119999999999,13318.03,11628.43,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2018-10-01,total_grain,16279.210000000001,13395.03,14345.23,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2018-11-01,total_grain,7972.5599999999995,6490.610000000001,14360.15,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2018-12-01,total_grain,16422.41,13479.26,7869.54,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2019-01-01,total_grain,16561.77,13615.98,13749.4,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2019-02-01,total_grain,16778.22,13631.730000000001,16405.58,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2019-03-01,total_grain,16854.03,13680.41,17752.45,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2019-04-01,total_grain,16816.780000000002,13387.09,15704.8,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2019-05-01,total_grain,16768.97,13344.43,15841.16,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2019-06-01,total_grain,16677.82,13711.63,15073.44,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2019-07-01,total_grain,16697.2,13640.25,15357.23,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2019-08-01,total_grain,16776.95,13521.060000000001,13505.48,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2019-09-01,total_grain,16824.41,13600.25,15913.87,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2019-10-01,total_grain,16906.28,13585.4,14994.12,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2019-11-01,total_grain,17048.620000000003,13612.59,20334.22,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2019-12-01,total_grain,17237.99,13868.5,19101.24,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2020-01-01,total_grain,17467.87,13683.45,16495.92,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2020-02-01,total_grain,17537.739999999998,14066.16,13446.04,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2020-03-01,total_grain,17606.789999999997,13978.71,12937.57,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2020-04-01,total_grain,21552.38,18096.09,18653.27,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2020-06-01,total_grain,19716.370000000003,15847.08,21123.47,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2020-07-01,total_grain,19734.77,14697.380000000001,19118.33,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2020-08-01,total_grain,19771.22,15055.47,11845.71,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2020-09-01,total_grain,19776.379999999997,15575.2,19375.47,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2020-10-01,total_grain,19810.37,15462.130000000001,18718.21,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2020-11-01,total_grain,16375.91,13565.07,14227.05,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2020-12-01,total_grain,16352.24,13376.61,14041.55,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2021-01-01,total_grain,16366.32,13363.62,15616.78,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2021-02-01,total_grain,16368.47,12146.130000000001,15093.46,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2021-03-01,total_grain,16377.650000000001,12203.34,12964.89,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2021-04-01,total_grain,16348.81,15038.33,13440.42,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2021-05-01,total_grain,16370.27,15195.46,16160.85,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2021-06-01,total_grain,15997.24,15711.41,17436.2,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2021-07-01,total_grain,15995.84,15728.32,21758.24,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2021-08-01,total_grain,15953.64,15671.279999999999,10349.26,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2021-09-01,total_grain,15946.75,15680.29,16883.72,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2021-10-01,total_grain,15920.59,15534.53,18060.12,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2021-11-01,total_grain,15895.07,15473.11,18226.34,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2021-12-01,total_grain,16671.46,16344.060000000001,16294.04,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2022-01-01,total_grain,16979.48,16638.620000000003,13137.19,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2022-02-01,total_grain,16936.1,16540.83,19617.58,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2022-03-01,total_grain,17045.25,16644.87,23668.65,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2022-04-01,total_grain,16874.06,16325.029999999999,14046.69,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2022-05-01,total_grain,16699.78,16340.3,20822.4,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2022-06-01,total_grain,16699.65,16432.75,17334.86,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2022-07-01,total_grain,16624.4,16418.92,18223.29,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2022-08-01,total_grain,16741.08,16515.8,15277.45,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2022-09-01,total_grain,16701.09,16525.9,17503.41,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2022-10-01,total_grain,16773.24,16503.45,22376.2,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2022-11-01,total_grain,16768.92,16673.670000000002,20214.71,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2022-12-01,total_grain,16782.780000000002,16614.28,23873.63,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2023-01-01,total_grain,16781.27,16543.47,22129.13,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2023-02-01,total_grain,16759.760000000002,16618.5,19836.21,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2023-03-01,total_grain,16635.66,16554.67,23829.4,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2023-04-01,total_grain,16631.3,16214.25,19849.36,India Data Portal (Annavitran),simulated
+Bengaluru Urban,2023-05-01,total_grain,16643.010000000002,16383.869999999999,20576.5,India Data Portal (Annavitran),simulated
+Bidar,2018-01-01,total_grain,7576.58,3677.93,8576.52,India Data Portal (Annavitran),simulated
+Bidar,2018-02-01,total_grain,7679.29,6470.89,4898.59,India Data Portal (Annavitran),simulated
+Bidar,2018-03-01,total_grain,7797.43,6923.780000000001,8400.02,India Data Portal (Annavitran),simulated
+Bidar,2018-04-01,total_grain,7964.92,6563.76,6286.14,India Data Portal (Annavitran),simulated
+Bidar,2018-05-01,total_grain,6109.02,5144.09,8275.74,India Data Portal (Annavitran),simulated
+Bidar,2018-06-01,total_grain,6107.53,5183.71,5584.85,India Data Portal (Annavitran),simulated
+Bidar,2018-07-01,total_grain,6102.99,5330.2,6898.61,India Data Portal (Annavitran),simulated
+Bidar,2018-08-01,total_grain,6385.18,5622.7,6690.23,India Data Portal (Annavitran),simulated
+Bidar,2018-09-01,total_grain,8066.85,7042.38,8140.07,India Data Portal (Annavitran),simulated
+Bidar,2018-10-01,total_grain,6138.96,5452.44,8813.82,India Data Portal (Annavitran),simulated
+Bidar,2018-11-01,total_grain,6166.0,5361.639999999999,4563.87,India Data Portal (Annavitran),simulated
+Bidar,2018-12-01,total_grain,6212.78,5325.51,5940.42,India Data Portal (Annavitran),simulated
+Bidar,2019-01-01,total_grain,6273.61,5373.17,4841.09,India Data Portal (Annavitran),simulated
+Bidar,2019-02-01,total_grain,6310.01,5527.05,5516.69,India Data Portal (Annavitran),simulated
+Bidar,2019-03-01,total_grain,6335.27,5455.23,7693.77,India Data Portal (Annavitran),simulated
+Bidar,2019-04-01,total_grain,6350.97,5384.61,6735.88,India Data Portal (Annavitran),simulated
+Bidar,2019-05-01,total_grain,6350.76,5445.5,5353.34,India Data Portal (Annavitran),simulated
+Bidar,2019-06-01,total_grain,6351.7,5396.45,5105.32,India Data Portal (Annavitran),simulated
+Bidar,2019-07-01,total_grain,6354.49,5536.96,6075.87,India Data Portal (Annavitran),simulated
+Bidar,2019-08-01,total_grain,6382.75,5608.21,4988.91,India Data Portal (Annavitran),simulated
+Bidar,2019-09-01,total_grain,6400.9,5624.41,5603.69,India Data Portal (Annavitran),simulated
+Bidar,2019-10-01,total_grain,6421.09,5568.91,6615.22,India Data Portal (Annavitran),simulated
+Bidar,2019-11-01,total_grain,6429.18,5597.5,7395.27,India Data Portal (Annavitran),simulated
+Bidar,2019-12-01,total_grain,6450.67,5664.55,6882.56,India Data Portal (Annavitran),simulated
+Bidar,2020-01-01,total_grain,6573.13,5467.36,4008.05,India Data Portal (Annavitran),simulated
+Bidar,2020-02-01,total_grain,6613.89,5672.36,6422.98,India Data Portal (Annavitran),simulated
+Bidar,2020-03-01,total_grain,6650.36,5688.78,6426.59,India Data Portal (Annavitran),simulated
+Bidar,2020-04-01,total_grain,7927.12,8526.08,6795.25,India Data Portal (Annavitran),simulated
+Bidar,2020-06-01,total_grain,7328.5,6635.65,12029.6,India Data Portal (Annavitran),simulated
+Bidar,2020-07-01,total_grain,7338.46,7458.59,5393.95,India Data Portal (Annavitran),simulated
+Bidar,2020-08-01,total_grain,7361.54,7481.8,7560.04,India Data Portal (Annavitran),simulated
+Bidar,2020-09-01,total_grain,7378.88,7411.41,9175.4,India Data Portal (Annavitran),simulated
+Bidar,2020-10-01,total_grain,7409.15,7542.26,6190.85,India Data Portal (Annavitran),simulated
+Bidar,2020-11-01,total_grain,6288.42,5654.76,10451.09,India Data Portal (Annavitran),simulated
+Bidar,2020-12-01,total_grain,6255.33,5987.08,6708.27,India Data Portal (Annavitran),simulated
+Bidar,2021-01-01,total_grain,6263.95,5999.49,7617.87,India Data Portal (Annavitran),simulated
+Bidar,2021-02-01,total_grain,6268.24,5067.13,6102.86,India Data Portal (Annavitran),simulated
+Bidar,2021-03-01,total_grain,6269.94,5542.3,6417.41,India Data Portal (Annavitran),simulated
+Bidar,2021-04-01,total_grain,6278.64,5753.21,7273.3,India Data Portal (Annavitran),simulated
+Bidar,2021-05-01,total_grain,6268.23,5935.72,6684.76,India Data Portal (Annavitran),simulated
+Bidar,2021-06-01,total_grain,6244.42,5938.14,6898.45,India Data Portal (Annavitran),simulated
+Bidar,2021-07-01,total_grain,6247.34,5905.78,6939.68,India Data Portal (Annavitran),simulated
+Bidar,2021-08-01,total_grain,6206.34,5884.61,5696.7,India Data Portal (Annavitran),simulated
+Bidar,2021-09-01,total_grain,6191.75,5849.31,6434.5,India Data Portal (Annavitran),simulated
+Bidar,2021-10-01,total_grain,6175.01,5801.3,6390.64,India Data Portal (Annavitran),simulated
+Bidar,2021-11-01,total_grain,6095.07,5715.02,6897.81,India Data Portal (Annavitran),simulated
+Bidar,2021-12-01,total_grain,6205.41,5886.85,7429.35,India Data Portal (Annavitran),simulated
+Bidar,2022-01-01,total_grain,6114.64,5832.91,5471.61,India Data Portal (Annavitran),simulated
+Bidar,2022-02-01,total_grain,6112.85,5797.55,6401.61,India Data Portal (Annavitran),simulated
+Bidar,2022-03-01,total_grain,6149.2,5873.16,8039.24,India Data Portal (Annavitran),simulated
+Bidar,2022-04-01,total_grain,6200.06,5864.15,5791.84,India Data Portal (Annavitran),simulated
+Bidar,2022-05-01,total_grain,6191.42,5883.65,5699.92,India Data Portal (Annavitran),simulated
+Bidar,2022-06-01,total_grain,6210.25,5937.93,6803.94,India Data Portal (Annavitran),simulated
+Bidar,2022-07-01,total_grain,6237.73,5972.09,7552.98,India Data Portal (Annavitran),simulated
+Bidar,2022-08-01,total_grain,6194.54,5940.83,6701.02,India Data Portal (Annavitran),simulated
+Bidar,2022-09-01,total_grain,6177.83,5906.15,8074.85,India Data Portal (Annavitran),simulated
+Bidar,2022-10-01,total_grain,6211.0,5846.49,7525.75,India Data Portal (Annavitran),simulated
+Bidar,2022-11-01,total_grain,6276.24,5938.01,7433.97,India Data Portal (Annavitran),simulated
+Bidar,2022-12-01,total_grain,6317.37,5958.79,7242.83,India Data Portal (Annavitran),simulated
+Bidar,2023-01-01,total_grain,6333.49,5905.13,9170.44,India Data Portal (Annavitran),simulated
+Bidar,2023-02-01,total_grain,6284.26,5900.86,6395.67,India Data Portal (Annavitran),simulated
+Bidar,2023-03-01,total_grain,6239.87,5915.71,4480.91,India Data Portal (Annavitran),simulated
+Bidar,2023-04-01,total_grain,6272.99,5882.07,8333.85,India Data Portal (Annavitran),simulated
+Bidar,2023-05-01,total_grain,6285.32,5914.66,6103.32,India Data Portal (Annavitran),simulated
+Chamarajanagara,2018-01-01,total_grain,5968.06,3363.34,8091.01,India Data Portal (Annavitran),simulated
+Chamarajanagara,2018-02-01,total_grain,6016.69,4851.82,4727.67,India Data Portal (Annavitran),simulated
+Chamarajanagara,2018-03-01,total_grain,6042.06,5388.65,4340.94,India Data Portal (Annavitran),simulated
+Chamarajanagara,2018-04-01,total_grain,6078.23,5354.93,4482.12,India Data Portal (Annavitran),simulated
+Chamarajanagara,2018-05-01,total_grain,4565.51,4018.5200000000004,5232.06,India Data Portal (Annavitran),simulated
+Chamarajanagara,2018-06-01,total_grain,4572.74,4075.2700000000004,4818.75,India Data Portal (Annavitran),simulated
+Chamarajanagara,2018-07-01,total_grain,4566.65,4225.59,4948.82,India Data Portal (Annavitran),simulated
+Chamarajanagara,2018-08-01,total_grain,4557.45,4144.56,4942.8,India Data Portal (Annavitran),simulated
+Chamarajanagara,2018-09-01,total_grain,4554.57,4132.18,3587.95,India Data Portal (Annavitran),simulated
+Chamarajanagara,2018-10-01,total_grain,4557.25,4356.22,2909.8,India Data Portal (Annavitran),simulated
+Chamarajanagara,2019-01-01,total_grain,4614.86,4177.58,4921.59,India Data Portal (Annavitran),simulated
+Chamarajanagara,2019-02-01,total_grain,4622.06,4369.04,4324.13,India Data Portal (Annavitran),simulated
+Chamarajanagara,2019-03-01,total_grain,4636.7,4449.1,5254.6,India Data Portal (Annavitran),simulated
+Chamarajanagara,2019-04-01,total_grain,4648.38,4434.22,5545.14,India Data Portal (Annavitran),simulated
+Chamarajanagara,2019-05-01,total_grain,4647.82,4407.0599999999995,5076.67,India Data Portal (Annavitran),simulated
+Chamarajanagara,2019-06-01,total_grain,4644.81,4262.08,5538.9,India Data Portal (Annavitran),simulated
+Chamarajanagara,2019-07-01,total_grain,4647.93,4333.1,4949.37,India Data Portal (Annavitran),simulated
+Chamarajanagara,2019-11-01,total_grain,4714.98,4305.29,5266.5,India Data Portal (Annavitran),simulated
+Chamarajanagara,2019-12-01,total_grain,4712.22,4236.91,4275.84,India Data Portal (Annavitran),simulated
+Chamarajanagara,2020-01-01,total_grain,4864.29,2934.63,4608.36,India Data Portal (Annavitran),simulated
+Chamarajanagara,2020-02-01,total_grain,4844.91,4253.07,3390.73,India Data Portal (Annavitran),simulated
+Chamarajanagara,2020-03-01,total_grain,4878.81,4291.7,5391.6,India Data Portal (Annavitran),simulated
+Chamarajanagara,2020-04-01,total_grain,5914.39,6487.3,4502.54,India Data Portal (Annavitran),simulated
+Chamarajanagara,2020-06-01,total_grain,5396.64,5085.76,7874.35,India Data Portal (Annavitran),simulated
+Chamarajanagara,2020-07-01,total_grain,5399.15,4855.31,5452.69,India Data Portal (Annavitran),simulated
+Chamarajanagara,2020-09-01,total_grain,5401.67,5500.42,5335.22,India Data Portal (Annavitran),simulated
+Chamarajanagara,2020-10-01,total_grain,5407.65,5586.26,6981.76,India Data Portal (Annavitran),simulated
+Chamarajanagara,2020-11-01,total_grain,4639.04,4047.7200000000003,4252.54,India Data Portal (Annavitran),simulated
+Chamarajanagara,2020-12-01,total_grain,4618.23,4400.84,3588.85,India Data Portal (Annavitran),simulated
+Chamarajanagara,2021-01-01,total_grain,4623.93,4165.24,3754.83,India Data Portal (Annavitran),simulated
+Chamarajanagara,2021-02-01,total_grain,4617.7,3859.0699999999997,2915.46,India Data Portal (Annavitran),simulated
+Chamarajanagara,2021-03-01,total_grain,4604.54,4155.52,3851.01,India Data Portal (Annavitran),simulated
+Chamarajanagara,2021-04-01,total_grain,4610.35,4311.22,5214.75,India Data Portal (Annavitran),simulated
+Chamarajanagara,2021-05-01,total_grain,4650.28,4356.41,4607.49,India Data Portal (Annavitran),simulated
+Chamarajanagara,2021-06-01,total_grain,4640.08,4411.89,5034.28,India Data Portal (Annavitran),simulated
+Chamarajanagara,2021-07-01,total_grain,4639.5,4403.43,5806.31,India Data Portal (Annavitran),simulated
+Chamarajanagara,2021-08-01,total_grain,4626.91,4357.96,5984.19,India Data Portal (Annavitran),simulated
+Chamarajanagara,2021-09-01,total_grain,4623.93,4346.03,4826.68,India Data Portal (Annavitran),simulated
+Chamarajanagara,2021-10-01,total_grain,4621.52,4337.849999999999,5926.44,India Data Portal (Annavitran),simulated
+Chamarajanagara,2021-11-01,total_grain,4620.04,4280.839999999999,4930.33,India Data Portal (Annavitran),simulated
+Chamarajanagara,2021-12-01,total_grain,4752.58,4544.8,4149.28,India Data Portal (Annavitran),simulated
+Chamarajanagara,2022-01-01,total_grain,4754.88,4524.46,4603.92,India Data Portal (Annavitran),simulated
+Chamarajanagara,2022-02-01,total_grain,4788.21,4510.79,3861.64,India Data Portal (Annavitran),simulated
+Chamarajanagara,2022-03-01,total_grain,4803.26,4557.4400000000005,4330.97,India Data Portal (Annavitran),simulated
+Chamarajanagara,2022-04-01,total_grain,4752.3,4450.31,4810.64,India Data Portal (Annavitran),simulated
+Chamarajanagara,2022-05-01,total_grain,4749.53,4479.87,5628.06,India Data Portal (Annavitran),simulated
+Chamarajanagara,2022-06-01,total_grain,4754.69,4468.96,6405.04,India Data Portal (Annavitran),simulated
+Chamarajanagara,2022-07-01,total_grain,4754.97,4481.740000000001,3893.39,India Data Portal (Annavitran),simulated
+Chamarajanagara,2022-08-01,total_grain,4743.82,4472.5199999999995,5336.45,India Data Portal (Annavitran),simulated
+Chamarajanagara,2022-09-01,total_grain,4743.68,4470.04,4171.53,India Data Portal (Annavitran),simulated
+Chamarajanagara,2022-10-01,total_grain,4755.44,4475.15,5388.39,India Data Portal (Annavitran),simulated
+Chamarajanagara,2022-11-01,total_grain,4759.48,4413.46,4906.57,India Data Portal (Annavitran),simulated
+Chamarajanagara,2022-12-01,total_grain,4762.33,4493.8,3488.56,India Data Portal (Annavitran),simulated
+Chamarajanagara,2023-01-01,total_grain,4768.5,4445.56,5783.94,India Data Portal (Annavitran),simulated
+Chamarajanagara,2023-02-01,total_grain,4770.62,4443.96,4494.91,India Data Portal (Annavitran),simulated
+Chamarajanagara,2023-03-01,total_grain,4764.06,4454.22,4550.16,India Data Portal (Annavitran),simulated
+Chamarajanagara,2023-04-01,total_grain,4740.59,4449.32,4131.04,India Data Portal (Annavitran),simulated
+Chamarajanagara,2023-05-01,total_grain,4741.57,4384.93,4459.24,India Data Portal (Annavitran),simulated
+Chikkaballapura,2018-01-01,total_grain,6761.43,6161.62,7342.48,India Data Portal (Annavitran),simulated
+Chikkaballapura,2018-02-01,total_grain,6812.46,6369.009999999999,7265.53,India Data Portal (Annavitran),simulated
+Chikkaballapura,2018-03-01,total_grain,6850.46,6484.21,7548.21,India Data Portal (Annavitran),simulated
+Chikkaballapura,2018-04-01,total_grain,6988.46,6524.360000000001,8803.74,India Data Portal (Annavitran),simulated
+Chikkaballapura,2018-05-01,total_grain,5165.24,4826.74,6904.72,India Data Portal (Annavitran),simulated
+Chikkaballapura,2018-06-01,total_grain,5164.98,4846.51,4122.84,India Data Portal (Annavitran),simulated
+Chikkaballapura,2018-07-01,total_grain,5161.97,4843.37,6359.11,India Data Portal (Annavitran),simulated
+Chikkaballapura,2018-08-01,total_grain,5174.19,4850.94,5135.58,India Data Portal (Annavitran),simulated
+Chikkaballapura,2018-09-01,total_grain,5172.88,4813.9,6406.28,India Data Portal (Annavitran),simulated
+Chikkaballapura,2018-10-01,total_grain,5178.56,4868.3,5723.77,India Data Portal (Annavitran),simulated
+Chikkaballapura,2019-01-01,total_grain,5189.95,4739.77,5337.58,India Data Portal (Annavitran),simulated
+Chikkaballapura,2019-02-01,total_grain,5209.71,4865.01,5606.1,India Data Portal (Annavitran),simulated
+Chikkaballapura,2019-03-01,total_grain,5236.32,4922.3,7157.32,India Data Portal (Annavitran),simulated
+Chikkaballapura,2019-04-01,total_grain,5253.87,4906.389999999999,7353.21,India Data Portal (Annavitran),simulated
+Chikkaballapura,2019-05-01,total_grain,5227.46,4880.84,5556.43,India Data Portal (Annavitran),simulated
+Chikkaballapura,2019-06-01,total_grain,5228.03,4828.79,5607.28,India Data Portal (Annavitran),simulated
+Chikkaballapura,2019-07-01,total_grain,5232.71,4922.41,6343.69,India Data Portal (Annavitran),simulated
+Chikkaballapura,2019-08-01,total_grain,5269.8,4939.92,4763.81,India Data Portal (Annavitran),simulated
+Chikkaballapura,2019-09-01,total_grain,5273.18,4775.58,5828.87,India Data Portal (Annavitran),simulated
+Chikkaballapura,2019-10-01,total_grain,5291.19,4914.43,5326.42,India Data Portal (Annavitran),simulated
+Chikkaballapura,2019-11-01,total_grain,5295.98,4915.44,5781.84,India Data Portal (Annavitran),simulated
+Chikkaballapura,2019-12-01,total_grain,5303.96,4906.02,4767.95,India Data Portal (Annavitran),simulated
+Chikkaballapura,2020-01-01,total_grain,5466.6,4815.38,4091.02,India Data Portal (Annavitran),simulated
+Chikkaballapura,2020-02-01,total_grain,5475.52,5009.73,3596.43,India Data Portal (Annavitran),simulated
+Chikkaballapura,2020-03-01,total_grain,5484.83,5032.6,4603.29,India Data Portal (Annavitran),simulated
+Chikkaballapura,2020-04-01,total_grain,6620.66,7230.37,5221.01,India Data Portal (Annavitran),simulated
+Chikkaballapura,2020-06-01,total_grain,6061.17,5581.9,7716.44,India Data Portal (Annavitran),simulated
+Chikkaballapura,2020-07-01,total_grain,6062.28,5882.7,8198.15,India Data Portal (Annavitran),simulated
+Chikkaballapura,2020-08-01,total_grain,6064.69,5722.8,7759.74,India Data Portal (Annavitran),simulated
+Chikkaballapura,2020-09-01,total_grain,6057.81,6273.86,5418.48,India Data Portal (Annavitran),simulated
+Chikkaballapura,2020-10-01,total_grain,6065.74,6316.46,7419.39,India Data Portal (Annavitran),simulated
+Chikkaballapura,2020-11-01,total_grain,5188.92,4873.46,6611.6,India Data Portal (Annavitran),simulated
+Chikkaballapura,2020-12-01,total_grain,5188.45,5083.2,5208.82,India Data Portal (Annavitran),simulated
+Chikkaballapura,2021-01-01,total_grain,5193.82,5066.05,5862.75,India Data Portal (Annavitran),simulated
+Chikkaballapura,2021-02-01,total_grain,5196.99,4629.07,6238.59,India Data Portal (Annavitran),simulated
+Chikkaballapura,2021-03-01,total_grain,5201.4,4733.31,4901.88,India Data Portal (Annavitran),simulated
+Chikkaballapura,2021-04-01,total_grain,5203.71,4801.9,6207.7,India Data Portal (Annavitran),simulated
+Chikkaballapura,2021-05-01,total_grain,5178.04,4923.48,4391.1,India Data Portal (Annavitran),simulated
+Chikkaballapura,2021-06-01,total_grain,5120.73,4931.68,5519.92,India Data Portal (Annavitran),simulated
+Chikkaballapura,2021-07-01,total_grain,5125.96,4927.78,7829.44,India Data Portal (Annavitran),simulated
+Chikkaballapura,2021-08-01,total_grain,5121.3,4915.71,5716.99,India Data Portal (Annavitran),simulated
+Chikkaballapura,2021-09-01,total_grain,5115.3,4907.09,6773.74,India Data Portal (Annavitran),simulated
+Chikkaballapura,2021-10-01,total_grain,5108.64,4876.92,5576.78,India Data Portal (Annavitran),simulated
+Chikkaballapura,2021-11-01,total_grain,5081.43,4787.55,5971.98,India Data Portal (Annavitran),simulated
+Chikkaballapura,2021-12-01,total_grain,4231.43,4180.66,5313.12,India Data Portal (Annavitran),simulated
+Chikkaballapura,2022-01-01,total_grain,4386.24,4254.72,4554.1,India Data Portal (Annavitran),simulated
+Chikkaballapura,2022-02-01,total_grain,4403.74,4248.7,4168.32,India Data Portal (Annavitran),simulated
+Chikkaballapura,2022-03-01,total_grain,4429.34,4280.5,5087.62,India Data Portal (Annavitran),simulated
+Chikkaballapura,2022-04-01,total_grain,4442.09,4254.15,4138.06,India Data Portal (Annavitran),simulated
+Chikkaballapura,2022-05-01,total_grain,4444.81,4268.59,5274.32,India Data Portal (Annavitran),simulated
+Chikkaballapura,2022-06-01,total_grain,4445.13,4262.56,5614.7,India Data Portal (Annavitran),simulated
+Chikkaballapura,2022-07-01,total_grain,4455.09,4272.83,5055.29,India Data Portal (Annavitran),simulated
+Chikkaballapura,2022-08-01,total_grain,4432.37,4258.34,4565.41,India Data Portal (Annavitran),simulated
+Chikkaballapura,2022-09-01,total_grain,4558.41,4382.57,5117.31,India Data Portal (Annavitran),simulated
+Chikkaballapura,2022-10-01,total_grain,4541.57,4359.75,4664.98,India Data Portal (Annavitran),simulated
+Chikkaballapura,2022-11-01,total_grain,4542.6,4379.84,5617.1,India Data Portal (Annavitran),simulated
+Chikkaballapura,2022-12-01,total_grain,4547.46,4373.21,3461.59,India Data Portal (Annavitran),simulated
+Chikkaballapura,2023-01-01,total_grain,4553.64,4332.46,4633.81,India Data Portal (Annavitran),simulated
+Chikkaballapura,2023-02-01,total_grain,4573.21,4341.83,3299.83,India Data Portal (Annavitran),simulated
+Chikkaballapura,2023-03-01,total_grain,4553.29,4353.89,3694.42,India Data Portal (Annavitran),simulated
+Chikkaballapura,2023-04-01,total_grain,4541.7,4306.99,5945.22,India Data Portal (Annavitran),simulated
+Chikkaballapura,2023-05-01,total_grain,4544.92,4343.52,5517.83,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2018-01-01,total_grain,5648.71,4269.99,4798.86,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2018-02-01,total_grain,5724.01,4249.74,2503.86,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2018-03-01,total_grain,5739.47,4457.86,4343.96,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2018-04-01,total_grain,5881.14,5496.57,6934.98,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2018-05-01,total_grain,4333.25,3985.94,6586.43,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2018-06-01,total_grain,4339.01,4006.8599999999997,4062.78,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2018-07-01,total_grain,4350.79,4033.33,4823.12,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2018-08-01,total_grain,4332.75,4216.51,3384.07,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2018-09-01,total_grain,4343.16,4186.65,4496.83,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2018-10-01,total_grain,4355.08,4230.43,4764.01,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2019-01-01,total_grain,4455.67,4144.549999999999,4672.52,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2019-02-01,total_grain,4469.27,4284.45,5231.85,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2019-03-01,total_grain,4476.78,4349.42,5064.37,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2019-04-01,total_grain,4485.3,4292.98,5394.58,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2019-05-01,total_grain,4455.73,4277.49,4276.21,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2019-06-01,total_grain,4454.18,4155.49,5482.06,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2019-07-01,total_grain,4458.42,4231.57,5872.57,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2019-11-01,total_grain,4551.34,4239.67,4000.41,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2019-12-01,total_grain,4561.63,4907.98,4070.99,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2020-01-01,total_grain,4683.96,2976.7999999999997,6677.02,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2020-02-01,total_grain,4649.34,4216.4800000000005,3700.22,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2020-03-01,total_grain,4688.04,4272.76,5787.91,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2020-04-01,total_grain,5671.15,6238.52,4445.14,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2020-06-01,total_grain,5187.13,4858.740000000001,8621.06,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2020-07-01,total_grain,5206.58,5023.64,5556.78,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2020-08-01,total_grain,5182.73,4934.55,5859.98,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2020-09-01,total_grain,5188.02,5027.8099999999995,6916.51,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2020-10-01,total_grain,5190.87,5063.5,5303.74,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2020-11-01,total_grain,4408.4,3997.1899999999996,4813.35,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2020-12-01,total_grain,4392.96,4272.46,4154.11,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2021-01-01,total_grain,4391.63,4293.71,5133.02,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2021-02-01,total_grain,4398.54,3540.43,3598.83,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2021-03-01,total_grain,4397.93,4025.08,4371.53,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2021-04-01,total_grain,4401.27,4116.72,4117.74,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2021-05-01,total_grain,4386.07,4199.88,5461.27,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2021-06-01,total_grain,4335.63,4214.28,2893.86,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2021-07-01,total_grain,4341.95,4202.42,4123.33,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2021-08-01,total_grain,4343.73,4177.099999999999,3431.01,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2021-09-01,total_grain,4340.14,4157.52,4057.13,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2021-10-01,total_grain,4336.9,4119.99,4841.76,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2021-11-01,total_grain,4294.77,4081.45,4481.47,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2021-12-01,total_grain,4525.14,4331.91,4385.08,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2022-01-01,total_grain,4509.1,4354.0,4727.62,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2022-02-01,total_grain,4527.05,4323.88,5035.88,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2022-03-01,total_grain,4538.86,4359.34,4057.8,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2022-04-01,total_grain,4517.24,4250.700000000001,5437.11,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2022-05-01,total_grain,4511.28,4287.54,5267.81,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2022-06-01,total_grain,4527.97,4282.76,5099.2,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2022-07-01,total_grain,4508.02,4312.19,5225.72,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2022-08-01,total_grain,4514.08,4249.61,5059.73,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2022-09-01,total_grain,4421.56,4194.34,6316.25,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2022-10-01,total_grain,4404.84,4166.95,4631.91,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2022-11-01,total_grain,4404.24,4210.94,4436.66,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2022-12-01,total_grain,4409.25,4215.84,4145.1,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2023-01-01,total_grain,4415.84,4158.5199999999995,3938.41,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2023-02-01,total_grain,4418.61,4163.81,3726.01,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2023-03-01,total_grain,4411.06,4181.16,3997.33,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2023-04-01,total_grain,4412.37,4125.42,4629.7,India Data Portal (Annavitran),simulated
+Chikkamagaluru,2023-05-01,total_grain,4399.07,4175.58,4868.71,India Data Portal (Annavitran),simulated
+Chitradurga,2018-01-01,total_grain,9328.1,8397.05,9162.09,India Data Portal (Annavitran),simulated
+Chitradurga,2018-02-01,total_grain,9385.12,8919.720000000001,10765.3,India Data Portal (Annavitran),simulated
+Chitradurga,2018-03-01,total_grain,9444.56,9163.83,11177.25,India Data Portal (Annavitran),simulated
+Chitradurga,2018-04-01,total_grain,9557.98,8864.57,10000.15,India Data Portal (Annavitran),simulated
+Chitradurga,2018-05-01,total_grain,7124.89,6655.83,8886.51,India Data Portal (Annavitran),simulated
+Chitradurga,2018-06-01,total_grain,7141.01,6546.25,8111.57,India Data Portal (Annavitran),simulated
+Chitradurga,2018-07-01,total_grain,7125.63,6681.78,7553.29,India Data Portal (Annavitran),simulated
+Chitradurga,2018-08-01,total_grain,7127.92,6702.51,5741.9,India Data Portal (Annavitran),simulated
+Chitradurga,2018-09-01,total_grain,7138.06,6643.009999999999,7424.8,India Data Portal (Annavitran),simulated
+Chitradurga,2018-10-01,total_grain,7163.87,6780.68,7753.5,India Data Portal (Annavitran),simulated
+Chitradurga,2019-01-01,total_grain,7242.26,6355.4400000000005,6496.26,India Data Portal (Annavitran),simulated
+Chitradurga,2019-02-01,total_grain,7266.19,6745.950000000001,7335.27,India Data Portal (Annavitran),simulated
+Chitradurga,2019-03-01,total_grain,7249.61,6818.96,5788.92,India Data Portal (Annavitran),simulated
+Chitradurga,2019-04-01,total_grain,7242.21,6761.1,9277.29,India Data Portal (Annavitran),simulated
+Chitradurga,2019-05-01,total_grain,7226.68,6753.31,9091.18,India Data Portal (Annavitran),simulated
+Chitradurga,2019-06-01,total_grain,7207.87,6651.46,7256.75,India Data Portal (Annavitran),simulated
+Chitradurga,2019-07-01,total_grain,7225.34,6780.8099999999995,7884.79,India Data Portal (Annavitran),simulated
+Chitradurga,2019-08-01,total_grain,7258.63,6796.61,4653.09,India Data Portal (Annavitran),simulated
+Chitradurga,2019-09-01,total_grain,7288.22,6569.14,6197.54,India Data Portal (Annavitran),simulated
+Chitradurga,2019-10-01,total_grain,7297.72,6431.35,7010.06,India Data Portal (Annavitran),simulated
+Chitradurga,2019-11-01,total_grain,7317.26,6324.46,5961.96,India Data Portal (Annavitran),simulated
+Chitradurga,2019-12-01,total_grain,7333.79,6797.870000000001,7896.67,India Data Portal (Annavitran),simulated
+Chitradurga,2020-01-01,total_grain,7532.45,6365.799999999999,10057.54,India Data Portal (Annavitran),simulated
+Chitradurga,2020-02-01,total_grain,7542.81,6799.91,5781.48,India Data Portal (Annavitran),simulated
+Chitradurga,2020-03-01,total_grain,7554.42,6882.490000000001,6590.86,India Data Portal (Annavitran),simulated
+Chitradurga,2020-04-01,total_grain,9026.69,10057.949999999999,8000.07,India Data Portal (Annavitran),simulated
+Chitradurga,2020-06-01,total_grain,8319.65,7790.1,14181.72,India Data Portal (Annavitran),simulated
+Chitradurga,2020-07-01,total_grain,8327.65,7994.87,7010.88,India Data Portal (Annavitran),simulated
+Chitradurga,2020-08-01,total_grain,8314.63,7840.98,9312.64,India Data Portal (Annavitran),simulated
+Chitradurga,2020-09-01,total_grain,8321.6,7868.42,11352.44,India Data Portal (Annavitran),simulated
+Chitradurga,2020-10-01,total_grain,8337.17,8651.11,6473.22,India Data Portal (Annavitran),simulated
+Chitradurga,2020-11-01,total_grain,7139.96,6698.54,7694.36,India Data Portal (Annavitran),simulated
+Chitradurga,2020-12-01,total_grain,7120.77,7009.02,6991.61,India Data Portal (Annavitran),simulated
+Chitradurga,2021-01-01,total_grain,7131.88,7030.1,7193.32,India Data Portal (Annavitran),simulated
+Chitradurga,2021-02-01,total_grain,7133.76,6096.64,8901.99,India Data Portal (Annavitran),simulated
+Chitradurga,2021-03-01,total_grain,7133.03,6516.650000000001,7093.43,India Data Portal (Annavitran),simulated
+Chitradurga,2021-04-01,total_grain,7136.35,6636.16,5216.62,India Data Portal (Annavitran),simulated
+Chitradurga,2021-05-01,total_grain,7158.09,6822.98,8048.16,India Data Portal (Annavitran),simulated
+Chitradurga,2021-06-01,total_grain,7096.42,6869.25,6932.44,India Data Portal (Annavitran),simulated
+Chitradurga,2021-07-01,total_grain,7093.74,6851.23,9269.37,India Data Portal (Annavitran),simulated
+Chitradurga,2021-08-01,total_grain,7082.86,6804.86,6899.42,India Data Portal (Annavitran),simulated
+Chitradurga,2021-09-01,total_grain,7085.76,6769.839999999999,6841.67,India Data Portal (Annavitran),simulated
+Chitradurga,2021-10-01,total_grain,7069.77,6588.1,8241.63,India Data Portal (Annavitran),simulated
+Chitradurga,2021-11-01,total_grain,6861.0,6410.599999999999,8283.39,India Data Portal (Annavitran),simulated
+Chitradurga,2021-12-01,total_grain,6272.22,6005.29,7696.94,India Data Portal (Annavitran),simulated
+Chitradurga,2022-01-01,total_grain,6255.44,6077.02,4903.87,India Data Portal (Annavitran),simulated
+Chitradurga,2022-02-01,total_grain,6311.85,6052.82,7394.8,India Data Portal (Annavitran),simulated
+Chitradurga,2022-03-01,total_grain,6345.42,6130.27,5652.27,India Data Portal (Annavitran),simulated
+Chitradurga,2022-04-01,total_grain,6364.47,6060.74,7125.52,India Data Portal (Annavitran),simulated
+Chitradurga,2022-05-01,total_grain,6360.83,6110.75,5234.83,India Data Portal (Annavitran),simulated
+Chitradurga,2022-06-01,total_grain,6366.5,6105.16,7334.97,India Data Portal (Annavitran),simulated
+Chitradurga,2022-07-01,total_grain,6408.61,6139.82,5951.38,India Data Portal (Annavitran),simulated
+Chitradurga,2022-08-01,total_grain,6386.41,6117.31,5459.07,India Data Portal (Annavitran),simulated
+Chitradurga,2022-09-01,total_grain,6353.94,6087.17,7637.39,India Data Portal (Annavitran),simulated
+Chitradurga,2022-10-01,total_grain,6358.52,6081.4,7082.4,India Data Portal (Annavitran),simulated
+Chitradurga,2022-11-01,total_grain,6353.29,6076.22,6139.08,India Data Portal (Annavitran),simulated
+Chitradurga,2022-12-01,total_grain,6364.05,6080.79,8392.55,India Data Portal (Annavitran),simulated
+Chitradurga,2023-01-01,total_grain,6368.77,6052.21,6328.17,India Data Portal (Annavitran),simulated
+Chitradurga,2023-02-01,total_grain,6371.73,6055.4,6813.45,India Data Portal (Annavitran),simulated
+Chitradurga,2023-03-01,total_grain,6386.0,6073.8,7075.16,India Data Portal (Annavitran),simulated
+Chitradurga,2023-04-01,total_grain,6351.74,5975.5,6125.19,India Data Portal (Annavitran),simulated
+Chitradurga,2023-05-01,total_grain,6352.24,6071.98,7199.31,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2018-01-01,total_grain,6519.33,5571.870000000001,6818.6,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2018-02-01,total_grain,6543.33,5584.92,7607.14,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2018-03-01,total_grain,6589.21,6106.69,5209.02,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2018-04-01,total_grain,6996.95,6338.87,4187.35,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2018-05-01,total_grain,5318.73,4606.7,8937.61,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2018-06-01,total_grain,5335.72,4742.23,7273.42,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2018-07-01,total_grain,5347.26,4816.7300000000005,4965.36,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2018-08-01,total_grain,5323.84,4825.96,3715.48,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2018-09-01,total_grain,5316.62,4834.610000000001,5135.37,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2018-10-01,total_grain,5337.41,4882.18,5165.68,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2019-01-01,total_grain,5510.17,4883.3099999999995,5301.14,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2019-02-01,total_grain,5549.42,5189.41,4490.64,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2019-03-01,total_grain,5618.02,5280.99,6353.5,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2019-04-01,total_grain,5696.22,5103.21,6413.29,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2019-05-01,total_grain,5633.95,5159.29,4342.87,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2019-06-01,total_grain,5640.94,5171.64,6427.73,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2019-07-01,total_grain,5650.02,5183.34,7703.07,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2019-11-01,total_grain,5804.47,5234.91,5965.78,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2019-12-01,total_grain,5734.12,5189.53,5545.24,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2020-01-01,total_grain,5728.76,4169.35,5679.63,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2020-02-01,total_grain,5735.01,5116.81,5131.41,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2020-03-01,total_grain,5751.2,5004.82,4136.83,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2020-04-01,total_grain,6788.29,6264.89,5753.49,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2020-06-01,total_grain,6291.58,5704.59,6576.36,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2020-07-01,total_grain,6297.82,6464.21,8286.54,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2020-08-01,total_grain,6290.33,6464.96,7037.26,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2020-09-01,total_grain,6293.99,6436.82,9181.66,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2020-10-01,total_grain,6313.73,6584.72,5930.41,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2020-11-01,total_grain,5378.45,5068.4,8070.94,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2020-12-01,total_grain,5374.08,5357.67,5968.0,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2021-01-01,total_grain,5367.64,5337.14,5162.5,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2021-02-01,total_grain,5367.71,4358.09,6148.02,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2021-03-01,total_grain,5364.1,4931.75,5832.23,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2021-04-01,total_grain,5379.57,4952.95,5236.13,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2021-05-01,total_grain,5346.48,5253.04,4038.87,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2021-06-01,total_grain,5333.02,5236.6,5866.8,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2021-07-01,total_grain,5318.83,5226.29,5014.38,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2021-08-01,total_grain,5309.06,5183.73,5531.39,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2021-09-01,total_grain,5294.08,5171.6,5729.65,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2021-10-01,total_grain,5294.01,5135.4,4204.42,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2021-11-01,total_grain,5281.1,5109.2,4258.18,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2021-12-01,total_grain,5570.43,5423.82,6165.64,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2022-01-01,total_grain,5610.59,5464.03,5564.35,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2022-02-01,total_grain,5606.22,5426.38,3597.22,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2022-03-01,total_grain,5633.84,5494.0,6844.14,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2022-04-01,total_grain,5664.83,5432.27,6422.63,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2022-05-01,total_grain,5659.97,5457.57,5386.11,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2022-06-01,total_grain,5646.76,5489.8,4818.87,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2022-07-01,total_grain,5655.28,5496.34,6974.49,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2022-08-01,total_grain,5655.01,5484.88,6501.53,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2022-09-01,total_grain,5613.57,5428.03,8495.36,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2022-10-01,total_grain,5654.39,5461.07,6489.94,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2022-11-01,total_grain,5658.31,5512.04,6497.51,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2022-12-01,total_grain,5668.6,5487.29,6007.86,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2023-01-01,total_grain,5678.39,5486.73,6952.5,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2023-02-01,total_grain,5691.85,5464.48,6762.48,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2023-03-01,total_grain,5668.87,5464.47,7351.42,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2023-04-01,total_grain,5658.55,5379.51,5607.43,India Data Portal (Annavitran),simulated
+Dakshina Kannada,2023-05-01,total_grain,5659.6,5419.3,5603.44,India Data Portal (Annavitran),simulated
+Davangere,2018-01-01,total_grain,10177.38,9519.8,12847.36,India Data Portal (Annavitran),simulated
+Davangere,2018-02-01,total_grain,10272.89,9628.85,13229.74,India Data Portal (Annavitran),simulated
+Davangere,2018-03-01,total_grain,10315.52,9773.15,9989.05,India Data Portal (Annavitran),simulated
+Davangere,2018-04-01,total_grain,10549.04,9696.01,10198.68,India Data Portal (Annavitran),simulated
+Davangere,2018-05-01,total_grain,7926.01,7338.32,11407.68,India Data Portal (Annavitran),simulated
+Davangere,2018-06-01,total_grain,7925.95,7316.72,7894.29,India Data Portal (Annavitran),simulated
+Davangere,2018-07-01,total_grain,8026.57,7378.51,9448.59,India Data Portal (Annavitran),simulated
+Davangere,2018-08-01,total_grain,7950.14,7366.03,5273.27,India Data Portal (Annavitran),simulated
+Davangere,2018-09-01,total_grain,7954.92,7370.360000000001,7153.84,India Data Portal (Annavitran),simulated
+Davangere,2018-10-01,total_grain,7988.29,7423.179999999999,7216.8,India Data Portal (Annavitran),simulated
+Davangere,2019-01-01,total_grain,8170.01,7417.0,5213.57,India Data Portal (Annavitran),simulated
+Davangere,2019-02-01,total_grain,8293.41,7335.25,7020.52,India Data Portal (Annavitran),simulated
+Davangere,2019-03-01,total_grain,8209.44,7459.66,7007.16,India Data Portal (Annavitran),simulated
+Davangere,2019-04-01,total_grain,8216.85,7452.84,8084.79,India Data Portal (Annavitran),simulated
+Davangere,2019-05-01,total_grain,8208.68,7403.08,9840.24,India Data Portal (Annavitran),simulated
+Davangere,2019-06-01,total_grain,8207.64,7456.27,7964.89,India Data Portal (Annavitran),simulated
+Davangere,2019-07-01,total_grain,6864.02,6193.83,6967.54,India Data Portal (Annavitran),simulated
+Davangere,2019-08-01,total_grain,6847.85,6187.68,6873.59,India Data Portal (Annavitran),simulated
+Davangere,2019-09-01,total_grain,6868.67,5959.75,8098.75,India Data Portal (Annavitran),simulated
+Davangere,2019-10-01,total_grain,6881.99,5956.17,5627.96,India Data Portal (Annavitran),simulated
+Davangere,2019-11-01,total_grain,6903.65,6175.68,5694.67,India Data Portal (Annavitran),simulated
+Davangere,2019-12-01,total_grain,6904.48,6229.28,7537.66,India Data Portal (Annavitran),simulated
+Davangere,2020-01-01,total_grain,7126.98,6301.82,6728.39,India Data Portal (Annavitran),simulated
+Davangere,2020-02-01,total_grain,7128.67,6361.28,7792.5,India Data Portal (Annavitran),simulated
+Davangere,2020-03-01,total_grain,7125.28,6339.11,7109.01,India Data Portal (Annavitran),simulated
+Davangere,2020-04-01,total_grain,8455.06,9395.46,7900.43,India Data Portal (Annavitran),simulated
+Davangere,2020-06-01,total_grain,7795.47,7087.09,8772.41,India Data Portal (Annavitran),simulated
+Davangere,2020-07-01,total_grain,7822.79,7430.11,7922.12,India Data Portal (Annavitran),simulated
+Davangere,2020-08-01,total_grain,7816.92,7206.6,8039.94,India Data Portal (Annavitran),simulated
+Davangere,2020-09-01,total_grain,7814.18,7440.16,6494.15,India Data Portal (Annavitran),simulated
+Davangere,2020-10-01,total_grain,7829.02,8162.22,6239.12,India Data Portal (Annavitran),simulated
+Davangere,2020-11-01,total_grain,6740.17,6297.37,10149.19,India Data Portal (Annavitran),simulated
+Davangere,2020-12-01,total_grain,6714.32,6475.64,6655.24,India Data Portal (Annavitran),simulated
+Davangere,2021-01-01,total_grain,6724.16,6389.21,6061.13,India Data Portal (Annavitran),simulated
+Davangere,2021-02-01,total_grain,6730.57,5811.44,7045.3,India Data Portal (Annavitran),simulated
+Davangere,2021-03-01,total_grain,6735.57,5990.17,7688.79,India Data Portal (Annavitran),simulated
+Davangere,2021-04-01,total_grain,6729.67,6169.25,4249.83,India Data Portal (Annavitran),simulated
+Davangere,2021-05-01,total_grain,6729.33,6250.74,5247.6,India Data Portal (Annavitran),simulated
+Davangere,2021-06-01,total_grain,6676.95,6425.12,5962.46,India Data Portal (Annavitran),simulated
+Davangere,2021-07-01,total_grain,6667.05,6406.25,8886.02,India Data Portal (Annavitran),simulated
+Davangere,2021-08-01,total_grain,6656.39,6347.91,7500.86,India Data Portal (Annavitran),simulated
+Davangere,2021-09-01,total_grain,6647.13,6327.07,7986.41,India Data Portal (Annavitran),simulated
+Davangere,2021-10-01,total_grain,6638.45,6272.97,5787.82,India Data Portal (Annavitran),simulated
+Davangere,2021-11-01,total_grain,6595.03,6175.98,5761.62,India Data Portal (Annavitran),simulated
+Davangere,2021-12-01,total_grain,6407.56,6093.22,7414.92,India Data Portal (Annavitran),simulated
+Davangere,2022-01-01,total_grain,6377.97,6138.1,6888.32,India Data Portal (Annavitran),simulated
+Davangere,2022-02-01,total_grain,6409.74,6104.65,7480.95,India Data Portal (Annavitran),simulated
+Davangere,2022-03-01,total_grain,6421.34,6168.73,6630.99,India Data Portal (Annavitran),simulated
+Davangere,2022-04-01,total_grain,6465.79,6126.45,7217.82,India Data Portal (Annavitran),simulated
+Davangere,2022-05-01,total_grain,6463.85,6169.86,7035.99,India Data Portal (Annavitran),simulated
+Davangere,2022-06-01,total_grain,6487.23,6188.1,7774.01,India Data Portal (Annavitran),simulated
+Davangere,2022-07-01,total_grain,6497.24,6236.48,7829.56,India Data Portal (Annavitran),simulated
+Davangere,2022-08-01,total_grain,6497.89,6203.19,5166.44,India Data Portal (Annavitran),simulated
+Davangere,2022-09-01,total_grain,6502.68,6205.35,4438.33,India Data Portal (Annavitran),simulated
+Davangere,2022-10-01,total_grain,6528.66,6171.66,8068.9,India Data Portal (Annavitran),simulated
+Davangere,2022-11-01,total_grain,6541.15,6237.96,8231.7,India Data Portal (Annavitran),simulated
+Davangere,2022-12-01,total_grain,6545.85,6248.01,5840.53,India Data Portal (Annavitran),simulated
+Davangere,2023-01-01,total_grain,6561.36,6174.05,4906.12,India Data Portal (Annavitran),simulated
+Davangere,2023-02-01,total_grain,6551.66,6185.39,7025.0,India Data Portal (Annavitran),simulated
+Davangere,2023-03-01,total_grain,6539.36,6204.48,7964.0,India Data Portal (Annavitran),simulated
+Davangere,2023-04-01,total_grain,6514.3,6125.51,8956.58,India Data Portal (Annavitran),simulated
+Davangere,2023-05-01,total_grain,6516.31,6204.69,7429.84,India Data Portal (Annavitran),simulated
+Dharwad,2018-01-01,total_grain,8132.94,6416.7,7801.41,India Data Portal (Annavitran),simulated
+Dharwad,2018-02-01,total_grain,8243.03,7230.28,7199.93,India Data Portal (Annavitran),simulated
+Dharwad,2018-03-01,total_grain,8427.04,7532.16,7708.44,India Data Portal (Annavitran),simulated
+Dharwad,2018-04-01,total_grain,8590.62,7436.01,7059.8,India Data Portal (Annavitran),simulated
+Dharwad,2018-05-01,total_grain,6411.15,5551.07,11070.55,India Data Portal (Annavitran),simulated
+Dharwad,2018-06-01,total_grain,6427.44,5667.45,8000.93,India Data Portal (Annavitran),simulated
+Dharwad,2018-07-01,total_grain,6402.34,5692.8,7506.47,India Data Portal (Annavitran),simulated
+Dharwad,2018-08-01,total_grain,6568.66,5764.7699999999995,5432.34,India Data Portal (Annavitran),simulated
+Dharwad,2018-09-01,total_grain,6414.33,5606.72,7343.76,India Data Portal (Annavitran),simulated
+Dharwad,2018-10-01,total_grain,6425.93,5633.46,6925.04,India Data Portal (Annavitran),simulated
+Dharwad,2019-01-01,total_grain,6530.16,5492.929999999999,6758.23,India Data Portal (Annavitran),simulated
+Dharwad,2019-02-01,total_grain,6565.0,5703.82,7387.66,India Data Portal (Annavitran),simulated
+Dharwad,2019-03-01,total_grain,6592.18,5700.099999999999,7040.61,India Data Portal (Annavitran),simulated
+Dharwad,2019-04-01,total_grain,6605.0,5664.86,7143.38,India Data Portal (Annavitran),simulated
+Dharwad,2019-05-01,total_grain,6595.94,5676.61,6994.08,India Data Portal (Annavitran),simulated
+Dharwad,2019-06-01,total_grain,6594.71,5735.42,6706.02,India Data Portal (Annavitran),simulated
+Dharwad,2019-07-01,total_grain,6602.83,5737.61,4582.31,India Data Portal (Annavitran),simulated
+Dharwad,2019-11-01,total_grain,6740.52,5723.51,6512.48,India Data Portal (Annavitran),simulated
+Dharwad,2019-12-01,total_grain,6751.74,5805.07,5837.32,India Data Portal (Annavitran),simulated
+Dharwad,2020-01-01,total_grain,6833.39,4284.08,5164.36,India Data Portal (Annavitran),simulated
+Dharwad,2020-02-01,total_grain,6811.54,5692.08,6095.08,India Data Portal (Annavitran),simulated
+Dharwad,2020-03-01,total_grain,6834.85,5696.74,8146.61,India Data Portal (Annavitran),simulated
+Dharwad,2020-04-01,total_grain,8262.34,8084.93,7774.11,India Data Portal (Annavitran),simulated
+Dharwad,2020-06-01,total_grain,7592.68,6447.44,9426.53,India Data Portal (Annavitran),simulated
+Dharwad,2020-07-01,total_grain,7600.16,6971.4,8788.59,India Data Portal (Annavitran),simulated
+Dharwad,2020-08-01,total_grain,7618.26,6993.88,7823.09,India Data Portal (Annavitran),simulated
+Dharwad,2020-09-01,total_grain,7636.55,6988.17,8088.45,India Data Portal (Annavitran),simulated
+Dharwad,2020-10-01,total_grain,7665.02,6996.75,6451.3,India Data Portal (Annavitran),simulated
+Dharwad,2020-11-01,total_grain,6475.23,5379.74,8336.34,India Data Portal (Annavitran),simulated
+Dharwad,2020-12-01,total_grain,6473.34,5808.0,6083.78,India Data Portal (Annavitran),simulated
+Dharwad,2021-01-01,total_grain,6481.14,5828.39,5143.12,India Data Portal (Annavitran),simulated
+Dharwad,2021-02-01,total_grain,6488.0,5198.47,6474.09,India Data Portal (Annavitran),simulated
+Dharwad,2021-03-01,total_grain,6500.78,5375.39,5747.68,India Data Portal (Annavitran),simulated
+Dharwad,2021-04-01,total_grain,6498.97,6096.11,7759.7,India Data Portal (Annavitran),simulated
+Dharwad,2021-05-01,total_grain,6503.15,6205.78,7808.86,India Data Portal (Annavitran),simulated
+Dharwad,2021-06-01,total_grain,6432.82,6232.9,6963.26,India Data Portal (Annavitran),simulated
+Dharwad,2021-07-01,total_grain,6458.9,6239.64,7259.97,India Data Portal (Annavitran),simulated
+Dharwad,2021-08-01,total_grain,6446.47,6175.56,7038.05,India Data Portal (Annavitran),simulated
+Dharwad,2021-09-01,total_grain,6369.08,6143.31,6691.07,India Data Portal (Annavitran),simulated
+Dharwad,2021-10-01,total_grain,6358.03,6102.72,5683.56,India Data Portal (Annavitran),simulated
+Dharwad,2021-11-01,total_grain,6350.47,6081.16,6669.12,India Data Portal (Annavitran),simulated
+Dharwad,2021-12-01,total_grain,6702.02,6463.87,5994.21,India Data Portal (Annavitran),simulated
+Dharwad,2022-01-01,total_grain,6726.89,6502.21,5784.8,India Data Portal (Annavitran),simulated
+Dharwad,2022-02-01,total_grain,6728.72,6463.01,7880.81,India Data Portal (Annavitran),simulated
+Dharwad,2022-03-01,total_grain,6774.53,6554.93,7693.75,India Data Portal (Annavitran),simulated
+Dharwad,2022-04-01,total_grain,6784.45,6504.82,5233.41,India Data Portal (Annavitran),simulated
+Dharwad,2022-05-01,total_grain,6778.85,6560.17,7141.75,India Data Portal (Annavitran),simulated
+Dharwad,2022-06-01,total_grain,6794.3,6590.84,8523.15,India Data Portal (Annavitran),simulated
+Dharwad,2022-07-01,total_grain,6801.32,6603.41,8638.35,India Data Portal (Annavitran),simulated
+Dharwad,2022-08-01,total_grain,6830.24,6608.25,8615.14,India Data Portal (Annavitran),simulated
+Dharwad,2022-09-01,total_grain,6850.93,6574.48,7447.53,India Data Portal (Annavitran),simulated
+Dharwad,2022-10-01,total_grain,6838.99,6557.38,6363.39,India Data Portal (Annavitran),simulated
+Dharwad,2022-11-01,total_grain,6845.51,6611.35,6065.15,India Data Portal (Annavitran),simulated
+Dharwad,2022-12-01,total_grain,6841.58,6637.02,7814.81,India Data Portal (Annavitran),simulated
+Dharwad,2023-01-01,total_grain,6851.7,6589.3,7886.57,India Data Portal (Annavitran),simulated
+Dharwad,2023-02-01,total_grain,6869.04,6583.47,8906.89,India Data Portal (Annavitran),simulated
+Dharwad,2023-03-01,total_grain,6840.13,6580.24,8676.99,India Data Portal (Annavitran),simulated
+Dharwad,2023-04-01,total_grain,6828.82,6565.39,7213.25,India Data Portal (Annavitran),simulated
+Dharwad,2023-05-01,total_grain,6835.12,6584.36,5882.87,India Data Portal (Annavitran),simulated
+Gadag,2018-01-01,total_grain,5477.78,4459.97,6349.3,India Data Portal (Annavitran),simulated
+Gadag,2018-02-01,total_grain,5515.59,4683.29,4832.94,India Data Portal (Annavitran),simulated
+Gadag,2018-03-01,total_grain,5534.52,5011.12,4758.12,India Data Portal (Annavitran),simulated
+Gadag,2018-04-01,total_grain,5622.87,4954.59,5840.56,India Data Portal (Annavitran),simulated
+Gadag,2018-05-01,total_grain,4255.78,3806.46,5099.7,India Data Portal (Annavitran),simulated
+Gadag,2018-06-01,total_grain,4264.07,3840.56,3832.91,India Data Portal (Annavitran),simulated
+Gadag,2018-07-01,total_grain,4256.77,3889.2799999999997,4516.73,India Data Portal (Annavitran),simulated
+Gadag,2018-08-01,total_grain,4431.35,4028.51,4074.57,India Data Portal (Annavitran),simulated
+Gadag,2018-09-01,total_grain,4261.84,3861.72,4688.94,India Data Portal (Annavitran),simulated
+Gadag,2018-10-01,total_grain,4270.15,3850.34,4515.03,India Data Portal (Annavitran),simulated
+Gadag,2019-01-01,total_grain,4332.8,3820.8599999999997,3522.69,India Data Portal (Annavitran),simulated
+Gadag,2019-02-01,total_grain,4350.23,3886.39,3948.39,India Data Portal (Annavitran),simulated
+Gadag,2019-03-01,total_grain,4352.64,3902.5,5358.55,India Data Portal (Annavitran),simulated
+Gadag,2019-04-01,total_grain,4332.14,3895.9300000000003,3554.5,India Data Portal (Annavitran),simulated
+Gadag,2019-05-01,total_grain,4310.95,3872.02,2879.1,India Data Portal (Annavitran),simulated
+Gadag,2019-06-01,total_grain,4296.4,3911.25,3039.02,India Data Portal (Annavitran),simulated
+Gadag,2019-07-01,total_grain,4301.24,3904.04,4401.09,India Data Portal (Annavitran),simulated
+Gadag,2019-11-01,total_grain,4380.66,3908.9,4394.25,India Data Portal (Annavitran),simulated
+Gadag,2019-12-01,total_grain,4390.12,3906.59,4295.22,India Data Portal (Annavitran),simulated
+Gadag,2020-01-01,total_grain,4489.97,3178.5,5229.18,India Data Portal (Annavitran),simulated
+Gadag,2020-02-01,total_grain,4466.88,3954.68,2050.68,India Data Portal (Annavitran),simulated
+Gadag,2020-03-01,total_grain,4518.27,3927.71,4711.08,India Data Portal (Annavitran),simulated
+Gadag,2020-04-01,total_grain,5397.19,5884.16,5502.95,India Data Portal (Annavitran),simulated
+Gadag,2020-06-01,total_grain,4953.87,4511.6,5395.77,India Data Portal (Annavitran),simulated
+Gadag,2020-07-01,total_grain,4980.33,5010.42,4744.56,India Data Portal (Annavitran),simulated
+Gadag,2020-08-01,total_grain,5061.86,5002.1,4932.66,India Data Portal (Annavitran),simulated
+Gadag,2020-09-01,total_grain,4989.29,4982.45,4797.1,India Data Portal (Annavitran),simulated
+Gadag,2020-10-01,total_grain,4969.47,4967.03,5287.74,India Data Portal (Annavitran),simulated
+Gadag,2020-11-01,total_grain,4233.85,3576.0,6839.34,India Data Portal (Annavitran),simulated
+Gadag,2020-12-01,total_grain,4216.48,3921.89,5187.81,India Data Portal (Annavitran),simulated
+Gadag,2021-01-01,total_grain,4216.77,3929.96,4155.36,India Data Portal (Annavitran),simulated
+Gadag,2021-02-01,total_grain,4215.37,3481.96,5749.18,India Data Portal (Annavitran),simulated
+Gadag,2021-03-01,total_grain,4216.7,3654.36,3922.09,India Data Portal (Annavitran),simulated
+Gadag,2021-04-01,total_grain,4215.35,3890.19,5246.43,India Data Portal (Annavitran),simulated
+Gadag,2021-05-01,total_grain,4224.12,3990.98,4291.68,India Data Portal (Annavitran),simulated
+Gadag,2021-06-01,total_grain,4220.39,4020.96,4564.05,India Data Portal (Annavitran),simulated
+Gadag,2021-07-01,total_grain,4221.44,4035.38,4768.0,India Data Portal (Annavitran),simulated
+Gadag,2021-08-01,total_grain,4240.01,3978.54,6828.64,India Data Portal (Annavitran),simulated
+Gadag,2021-09-01,total_grain,4209.13,3960.27,5065.6,India Data Portal (Annavitran),simulated
+Gadag,2021-10-01,total_grain,4135.08,3918.0,3931.33,India Data Portal (Annavitran),simulated
+Gadag,2021-11-01,total_grain,4170.01,3898.65,5071.54,India Data Portal (Annavitran),simulated
+Gadag,2021-12-01,total_grain,4365.21,4090.17,4112.57,India Data Portal (Annavitran),simulated
+Gadag,2022-01-01,total_grain,4366.13,4116.54,4220.42,India Data Portal (Annavitran),simulated
+Gadag,2022-02-01,total_grain,4372.11,4079.97,5283.78,India Data Portal (Annavitran),simulated
+Gadag,2022-03-01,total_grain,4401.92,4116.16,4592.4,India Data Portal (Annavitran),simulated
+Gadag,2022-04-01,total_grain,4430.57,4105.19,4816.5,India Data Portal (Annavitran),simulated
+Gadag,2022-05-01,total_grain,4425.0,4170.81,4608.15,India Data Portal (Annavitran),simulated
+Gadag,2022-06-01,total_grain,4432.17,4191.43,4924.0,India Data Portal (Annavitran),simulated
+Gadag,2022-07-01,total_grain,4421.2,4190.21,5015.02,India Data Portal (Annavitran),simulated
+Gadag,2022-08-01,total_grain,4443.21,4176.77,3232.1,India Data Portal (Annavitran),simulated
+Gadag,2022-09-01,total_grain,4441.6,4150.39,5179.12,India Data Portal (Annavitran),simulated
+Gadag,2022-10-01,total_grain,4406.05,4109.13,3914.8,India Data Portal (Annavitran),simulated
+Gadag,2022-11-01,total_grain,4380.64,4105.97,3535.44,India Data Portal (Annavitran),simulated
+Gadag,2022-12-01,total_grain,4355.7,4087.42,4555.52,India Data Portal (Annavitran),simulated
+Gadag,2023-01-01,total_grain,4366.48,4034.7,4639.7,India Data Portal (Annavitran),simulated
+Gadag,2023-02-01,total_grain,4368.2,4043.86,4015.21,India Data Portal (Annavitran),simulated
+Gadag,2023-03-01,total_grain,4383.06,4052.37,5134.03,India Data Portal (Annavitran),simulated
+Gadag,2023-04-01,total_grain,4365.64,4080.58,3559.64,India Data Portal (Annavitran),simulated
+Gadag,2023-05-01,total_grain,4377.53,4129.78,4271.35,India Data Portal (Annavitran),simulated
+Hassan,2018-01-01,total_grain,9709.13,8379.88,10792.81,India Data Portal (Annavitran),simulated
+Hassan,2018-02-01,total_grain,9768.71,6355.21,9806.1,India Data Portal (Annavitran),simulated
+Hassan,2018-03-01,total_grain,9823.06,9287.5,5964.87,India Data Portal (Annavitran),simulated
+Hassan,2018-04-01,total_grain,9931.7,9162.09,11612.82,India Data Portal (Annavitran),simulated
+Hassan,2018-05-01,total_grain,7231.77,6517.320000000001,10365.44,India Data Portal (Annavitran),simulated
+Hassan,2018-06-01,total_grain,7234.81,6649.21,5079.92,India Data Portal (Annavitran),simulated
+Hassan,2018-07-01,total_grain,7241.09,6669.25,5102.96,India Data Portal (Annavitran),simulated
+Hassan,2018-08-01,total_grain,7230.12,6803.32,7454.77,India Data Portal (Annavitran),simulated
+Hassan,2018-09-01,total_grain,7239.61,6801.68,7349.12,India Data Portal (Annavitran),simulated
+Hassan,2018-10-01,total_grain,7256.78,6892.64,7491.26,India Data Portal (Annavitran),simulated
+Hassan,2019-01-01,total_grain,7404.18,6358.77,7685.04,India Data Portal (Annavitran),simulated
+Hassan,2019-02-01,total_grain,7420.26,6825.21,7379.99,India Data Portal (Annavitran),simulated
+Hassan,2019-03-01,total_grain,7429.67,6915.320000000001,8808.46,India Data Portal (Annavitran),simulated
+Hassan,2019-04-01,total_grain,7420.93,6880.56,6362.1,India Data Portal (Annavitran),simulated
+Hassan,2019-05-01,total_grain,7411.72,6882.7,6254.74,India Data Portal (Annavitran),simulated
+Hassan,2019-06-01,total_grain,7404.15,6786.67,6354.12,India Data Portal (Annavitran),simulated
+Hassan,2019-07-01,total_grain,7409.05,6862.32,7954.01,India Data Portal (Annavitran),simulated
+Hassan,2019-11-01,total_grain,7529.45,6816.67,9223.58,India Data Portal (Annavitran),simulated
+Hassan,2019-12-01,total_grain,7527.78,6958.2,7105.42,India Data Portal (Annavitran),simulated
+Hassan,2020-01-01,total_grain,7717.62,3934.27,4659.86,India Data Portal (Annavitran),simulated
+Hassan,2020-02-01,total_grain,7637.87,6932.12,3199.67,India Data Portal (Annavitran),simulated
+Hassan,2020-03-01,total_grain,7682.6,6950.089999999999,6724.53,India Data Portal (Annavitran),simulated
+Hassan,2020-04-01,total_grain,9377.24,9848.91,7086.37,India Data Portal (Annavitran),simulated
+Hassan,2020-06-01,total_grain,8524.91,7931.459999999999,10306.79,India Data Portal (Annavitran),simulated
+Hassan,2020-07-01,total_grain,8525.99,8071.37,8938.32,India Data Portal (Annavitran),simulated
+Hassan,2020-08-01,total_grain,8548.47,7948.2699999999995,8587.01,India Data Portal (Annavitran),simulated
+Hassan,2020-09-01,total_grain,8540.73,7890.59,10403.34,India Data Portal (Annavitran),simulated
+Hassan,2020-10-01,total_grain,8549.11,8011.74,7877.31,India Data Portal (Annavitran),simulated
+Hassan,2020-11-01,total_grain,7232.62,6932.66,7729.59,India Data Portal (Annavitran),simulated
+Hassan,2020-12-01,total_grain,7220.09,7115.7,8362.16,India Data Portal (Annavitran),simulated
+Hassan,2021-01-01,total_grain,7231.44,7127.19,6002.69,India Data Portal (Annavitran),simulated
+Hassan,2021-02-01,total_grain,7237.83,6171.26,8482.39,India Data Portal (Annavitran),simulated
+Hassan,2021-03-01,total_grain,7246.89,6607.67,7025.73,India Data Portal (Annavitran),simulated
+Hassan,2021-04-01,total_grain,7252.3,6692.139999999999,7225.23,India Data Portal (Annavitran),simulated
+Hassan,2021-05-01,total_grain,7264.51,6791.51,9408.41,India Data Portal (Annavitran),simulated
+Hassan,2021-06-01,total_grain,7161.09,6886.12,6845.86,India Data Portal (Annavitran),simulated
+Hassan,2021-07-01,total_grain,7157.39,6873.84,10266.2,India Data Portal (Annavitran),simulated
+Hassan,2021-08-01,total_grain,7143.0,6841.25,7419.78,India Data Portal (Annavitran),simulated
+Hassan,2021-09-01,total_grain,7130.98,6814.73,6089.65,India Data Portal (Annavitran),simulated
+Hassan,2021-10-01,total_grain,7096.29,6794.179999999999,7718.26,India Data Portal (Annavitran),simulated
+Hassan,2021-11-01,total_grain,7091.17,6761.34,6293.28,India Data Portal (Annavitran),simulated
+Hassan,2021-12-01,total_grain,7489.34,7156.63,6657.78,India Data Portal (Annavitran),simulated
+Hassan,2022-01-01,total_grain,7449.2,7177.59,8526.88,India Data Portal (Annavitran),simulated
+Hassan,2022-02-01,total_grain,7469.34,7134.53,8756.69,India Data Portal (Annavitran),simulated
+Hassan,2022-03-01,total_grain,7505.75,7204.39,7191.68,India Data Portal (Annavitran),simulated
+Hassan,2022-04-01,total_grain,7501.16,7127.150000000001,9349.37,India Data Portal (Annavitran),simulated
+Hassan,2022-05-01,total_grain,7496.41,7180.5,9467.36,India Data Portal (Annavitran),simulated
+Hassan,2022-06-01,total_grain,7509.1,7187.910000000001,9898.57,India Data Portal (Annavitran),simulated
+Hassan,2022-07-01,total_grain,7503.91,7203.4800000000005,8735.43,India Data Portal (Annavitran),simulated
+Hassan,2022-08-01,total_grain,7524.01,7214.26,9835.76,India Data Portal (Annavitran),simulated
+Hassan,2022-09-01,total_grain,7523.9,7208.2,5637.63,India Data Portal (Annavitran),simulated
+Hassan,2022-10-01,total_grain,7536.74,7178.47,7660.71,India Data Portal (Annavitran),simulated
+Hassan,2022-11-01,total_grain,7556.46,7225.92,6919.61,India Data Portal (Annavitran),simulated
+Hassan,2022-12-01,total_grain,7551.22,7261.93,8248.1,India Data Portal (Annavitran),simulated
+Hassan,2023-01-01,total_grain,7558.88,7207.46,7386.39,India Data Portal (Annavitran),simulated
+Hassan,2023-02-01,total_grain,7570.68,7198.48,7856.79,India Data Portal (Annavitran),simulated
+Hassan,2023-03-01,total_grain,7550.15,7219.23,10501.08,India Data Portal (Annavitran),simulated
+Hassan,2023-04-01,total_grain,7544.46,7158.66,7864.99,India Data Portal (Annavitran),simulated
+Hassan,2023-05-01,total_grain,7535.01,7219.46,8550.89,India Data Portal (Annavitran),simulated
+Haveri,2018-01-01,total_grain,8660.75,6396.76,9818.07,India Data Portal (Annavitran),simulated
+Haveri,2018-02-01,total_grain,8746.01,7531.42,7171.3,India Data Portal (Annavitran),simulated
+Haveri,2018-03-01,total_grain,8818.0,8341.9,9042.96,India Data Portal (Annavitran),simulated
+Haveri,2018-04-01,total_grain,8949.39,8210.17,11092.69,India Data Portal (Annavitran),simulated
+Haveri,2018-05-01,total_grain,6734.86,6193.17,11629.96,India Data Portal (Annavitran),simulated
+Haveri,2018-06-01,total_grain,6749.13,6429.21,7281.51,India Data Portal (Annavitran),simulated
+Haveri,2018-07-01,total_grain,6753.42,6469.18,7882.97,India Data Portal (Annavitran),simulated
+Haveri,2018-08-01,total_grain,6915.55,6683.4400000000005,5905.35,India Data Portal (Annavitran),simulated
+Haveri,2018-09-01,total_grain,6751.24,6460.490000000001,7379.74,India Data Portal (Annavitran),simulated
+Haveri,2018-10-01,total_grain,6779.09,6502.34,8329.2,India Data Portal (Annavitran),simulated
+Haveri,2019-01-01,total_grain,6912.22,6145.47,8296.17,India Data Portal (Annavitran),simulated
+Haveri,2019-02-01,total_grain,6940.64,6567.3,7117.01,India Data Portal (Annavitran),simulated
+Haveri,2019-03-01,total_grain,6974.71,6618.98,8403.19,India Data Portal (Annavitran),simulated
+Haveri,2019-04-01,total_grain,6981.9,6577.46,7997.97,India Data Portal (Annavitran),simulated
+Haveri,2019-05-01,total_grain,6980.83,6569.59,8787.85,India Data Portal (Annavitran),simulated
+Haveri,2019-06-01,total_grain,6972.45,6501.98,7700.12,India Data Portal (Annavitran),simulated
+Haveri,2019-07-01,total_grain,6985.85,6540.47,6865.92,India Data Portal (Annavitran),simulated
+Haveri,2019-11-01,total_grain,7094.33,6571.29,7720.71,India Data Portal (Annavitran),simulated
+Haveri,2019-12-01,total_grain,7085.5,6600.91,3893.44,India Data Portal (Annavitran),simulated
+Haveri,2020-01-01,total_grain,7258.64,5116.43,7847.95,India Data Portal (Annavitran),simulated
+Haveri,2020-02-01,total_grain,7253.87,6659.61,2731.52,India Data Portal (Annavitran),simulated
+Haveri,2020-03-01,total_grain,7304.99,6670.91,5392.8,India Data Portal (Annavitran),simulated
+Haveri,2020-04-01,total_grain,8676.76,9882.15,8013.89,India Data Portal (Annavitran),simulated
+Haveri,2020-06-01,total_grain,8007.24,7575.43,11917.43,India Data Portal (Annavitran),simulated
+Haveri,2020-07-01,total_grain,8009.35,8497.29,6899.42,India Data Portal (Annavitran),simulated
+Haveri,2020-09-01,total_grain,8028.19,8513.95,8427.8,India Data Portal (Annavitran),simulated
+Haveri,2020-10-01,total_grain,8041.52,8589.33,11635.99,India Data Portal (Annavitran),simulated
+Haveri,2020-11-01,total_grain,6954.42,6416.13,8871.7,India Data Portal (Annavitran),simulated
+Haveri,2021-01-01,total_grain,6948.82,6850.28,9776.42,India Data Portal (Annavitran),simulated
+Haveri,2021-02-01,total_grain,6952.41,6020.53,7669.95,India Data Portal (Annavitran),simulated
+Haveri,2021-03-01,total_grain,6941.1,6423.23,7185.18,India Data Portal (Annavitran),simulated
+Haveri,2021-05-01,total_grain,6944.36,6673.58,9063.42,India Data Portal (Annavitran),simulated
+Haveri,2021-06-01,total_grain,6907.06,6736.53,7631.81,India Data Portal (Annavitran),simulated
+Haveri,2021-07-01,total_grain,6906.95,6745.5,6329.5,India Data Portal (Annavitran),simulated
+Haveri,2021-08-01,total_grain,6920.78,6703.19,7421.73,India Data Portal (Annavitran),simulated
+Haveri,2021-09-01,total_grain,6873.62,6658.31,7464.61,India Data Portal (Annavitran),simulated
+Haveri,2021-10-01,total_grain,6852.98,6616.22,5821.67,India Data Portal (Annavitran),simulated
+Haveri,2021-11-01,total_grain,6839.99,6591.51,7105.49,India Data Portal (Annavitran),simulated
+Haveri,2021-12-01,total_grain,7160.55,6935.74,6501.9,India Data Portal (Annavitran),simulated
+Haveri,2022-01-01,total_grain,7161.32,6939.03,8922.03,India Data Portal (Annavitran),simulated
+Haveri,2022-02-01,total_grain,7174.31,6907.54,7814.94,India Data Portal (Annavitran),simulated
+Haveri,2022-03-01,total_grain,7228.2,7017.8,7384.83,India Data Portal (Annavitran),simulated
+Haveri,2022-04-01,total_grain,7262.54,6978.09,7725.81,India Data Portal (Annavitran),simulated
+Haveri,2022-05-01,total_grain,7268.24,7054.37,8095.71,India Data Portal (Annavitran),simulated
+Haveri,2022-06-01,total_grain,7279.33,7063.12,8684.12,India Data Portal (Annavitran),simulated
+Haveri,2022-07-01,total_grain,7292.99,7090.63,6639.7,India Data Portal (Annavitran),simulated
+Haveri,2022-08-01,total_grain,7324.55,7109.0,6612.11,India Data Portal (Annavitran),simulated
+Haveri,2022-09-01,total_grain,7319.63,7062.77,9375.65,India Data Portal (Annavitran),simulated
+Haveri,2022-10-01,total_grain,7341.65,7076.66,7386.1,India Data Portal (Annavitran),simulated
+Haveri,2022-11-01,total_grain,7352.92,7127.58,6121.09,India Data Portal (Annavitran),simulated
+Haveri,2022-12-01,total_grain,7364.37,7137.73,8552.29,India Data Portal (Annavitran),simulated
+Haveri,2023-01-01,total_grain,7375.89,7049.75,8589.59,India Data Portal (Annavitran),simulated
+Haveri,2023-02-01,total_grain,7378.07,7058.96,5953.31,India Data Portal (Annavitran),simulated
+Haveri,2023-03-01,total_grain,7371.43,7083.02,8197.62,India Data Portal (Annavitran),simulated
+Haveri,2023-04-01,total_grain,7364.13,7075.36,8870.81,India Data Portal (Annavitran),simulated
+Haveri,2023-05-01,total_grain,7369.2,7103.2,8401.21,India Data Portal (Annavitran),simulated
+Kalaburagi,2018-01-01,total_grain,12165.87,8884.02,10550.63,India Data Portal (Annavitran),simulated
+Kalaburagi,2018-02-01,total_grain,12326.54,10660.85,10479.48,India Data Portal (Annavitran),simulated
+Kalaburagi,2018-03-01,total_grain,12420.22,11262.49,11359.44,India Data Portal (Annavitran),simulated
+Kalaburagi,2018-04-01,total_grain,12684.33,10847.84,11635.25,India Data Portal (Annavitran),simulated
+Kalaburagi,2018-05-01,total_grain,9689.95,8573.48,13849.44,India Data Portal (Annavitran),simulated
+Kalaburagi,2018-06-01,total_grain,9759.83,8432.63,11885.15,India Data Portal (Annavitran),simulated
+Kalaburagi,2018-07-01,total_grain,9725.9,8758.58,12168.17,India Data Portal (Annavitran),simulated
+Kalaburagi,2018-08-01,total_grain,10165.35,9041.810000000001,11882.46,India Data Portal (Annavitran),simulated
+Kalaburagi,2018-09-01,total_grain,12861.34,11428.929999999998,9948.23,India Data Portal (Annavitran),simulated
+Kalaburagi,2018-10-01,total_grain,9743.5,8737.929999999998,13526.02,India Data Portal (Annavitran),simulated
+Kalaburagi,2019-01-01,total_grain,9856.65,8557.01,10992.56,India Data Portal (Annavitran),simulated
+Kalaburagi,2019-02-01,total_grain,9924.54,8792.98,9770.5,India Data Portal (Annavitran),simulated
+Kalaburagi,2019-03-01,total_grain,9969.89,8656.76,10055.1,India Data Portal (Annavitran),simulated
+Kalaburagi,2019-04-01,total_grain,10038.13,8727.59,10979.16,India Data Portal (Annavitran),simulated
+Kalaburagi,2019-05-01,total_grain,10037.93,8689.32,9681.77,India Data Portal (Annavitran),simulated
+Kalaburagi,2019-06-01,total_grain,10002.05,8767.04,8591.38,India Data Portal (Annavitran),simulated
+Kalaburagi,2019-07-01,total_grain,10018.89,8888.15,9165.02,India Data Portal (Annavitran),simulated
+Kalaburagi,2019-08-01,total_grain,10125.45,8943.58,10968.9,India Data Portal (Annavitran),simulated
+Kalaburagi,2019-09-01,total_grain,10199.18,9001.08,10021.63,India Data Portal (Annavitran),simulated
+Kalaburagi,2019-10-01,total_grain,10177.55,8804.81,10632.42,India Data Portal (Annavitran),simulated
+Kalaburagi,2019-11-01,total_grain,10084.36,8649.98,10923.37,India Data Portal (Annavitran),simulated
+Kalaburagi,2019-12-01,total_grain,9986.55,8681.56,9104.35,India Data Portal (Annavitran),simulated
+Kalaburagi,2020-01-01,total_grain,10137.55,8404.14,10905.12,India Data Portal (Annavitran),simulated
+Kalaburagi,2020-02-01,total_grain,10174.82,8645.37,9985.73,India Data Portal (Annavitran),simulated
+Kalaburagi,2020-03-01,total_grain,10218.67,8575.7,7761.24,India Data Portal (Annavitran),simulated
+Kalaburagi,2020-04-01,total_grain,12214.26,13186.65,11831.16,India Data Portal (Annavitran),simulated
+Kalaburagi,2020-06-01,total_grain,11271.25,10227.99,13580.48,India Data Portal (Annavitran),simulated
+Kalaburagi,2020-07-01,total_grain,11288.41,11391.87,8408.26,India Data Portal (Annavitran),simulated
+Kalaburagi,2020-08-01,total_grain,11328.0,11467.62,10615.99,India Data Portal (Annavitran),simulated
+Kalaburagi,2020-09-01,total_grain,11360.79,11373.94,10736.12,India Data Portal (Annavitran),simulated
+Kalaburagi,2020-10-01,total_grain,11402.48,11421.53,12845.63,India Data Portal (Annavitran),simulated
+Kalaburagi,2020-11-01,total_grain,9637.78,8383.84,12229.11,India Data Portal (Annavitran),simulated
+Kalaburagi,2020-12-01,total_grain,9581.23,8935.52,8881.59,India Data Portal (Annavitran),simulated
+Kalaburagi,2021-01-01,total_grain,9582.04,8912.86,11004.51,India Data Portal (Annavitran),simulated
+Kalaburagi,2021-02-01,total_grain,9585.28,7753.25,10527.67,India Data Portal (Annavitran),simulated
+Kalaburagi,2021-03-01,total_grain,9610.49,8319.16,9124.71,India Data Portal (Annavitran),simulated
+Kalaburagi,2021-04-01,total_grain,9617.72,8666.55,9931.16,India Data Portal (Annavitran),simulated
+Kalaburagi,2021-05-01,total_grain,9608.36,8989.26,10667.69,India Data Portal (Annavitran),simulated
+Kalaburagi,2021-06-01,total_grain,9605.51,9050.43,6657.16,India Data Portal (Annavitran),simulated
+Kalaburagi,2021-07-01,total_grain,9603.6,9045.09,9542.78,India Data Portal (Annavitran),simulated
+Kalaburagi,2021-08-01,total_grain,9680.14,9007.54,6580.87,India Data Portal (Annavitran),simulated
+Kalaburagi,2021-09-01,total_grain,9600.39,9002.53,10146.91,India Data Portal (Annavitran),simulated
+Kalaburagi,2021-10-01,total_grain,9582.29,8840.18,10075.33,India Data Portal (Annavitran),simulated
+Kalaburagi,2021-11-01,total_grain,9405.73,8654.13,11564.69,India Data Portal (Annavitran),simulated
+Kalaburagi,2021-12-01,total_grain,9222.49,8588.18,11542.66,India Data Portal (Annavitran),simulated
+Kalaburagi,2022-01-01,total_grain,9276.24,8674.14,9932.23,India Data Portal (Annavitran),simulated
+Kalaburagi,2022-02-01,total_grain,9280.12,8610.67,8933.8,India Data Portal (Annavitran),simulated
+Kalaburagi,2022-03-01,total_grain,9355.68,8735.42,10395.91,India Data Portal (Annavitran),simulated
+Kalaburagi,2022-04-01,total_grain,9457.84,8672.83,8953.59,India Data Portal (Annavitran),simulated
+Kalaburagi,2022-05-01,total_grain,9406.41,8703.04,9711.4,India Data Portal (Annavitran),simulated
+Kalaburagi,2022-06-01,total_grain,9399.5,8746.38,11292.23,India Data Portal (Annavitran),simulated
+Kalaburagi,2022-07-01,total_grain,9422.59,8764.67,8917.82,India Data Portal (Annavitran),simulated
+Kalaburagi,2022-08-01,total_grain,9228.27,8630.56,11087.5,India Data Portal (Annavitran),simulated
+Kalaburagi,2022-09-01,total_grain,9191.31,8525.37,10718.57,India Data Portal (Annavitran),simulated
+Kalaburagi,2022-10-01,total_grain,9224.58,8539.67,8083.22,India Data Portal (Annavitran),simulated
+Kalaburagi,2022-11-01,total_grain,9255.32,8614.13,11061.44,India Data Portal (Annavitran),simulated
+Kalaburagi,2022-12-01,total_grain,9277.57,8628.42,10730.98,India Data Portal (Annavitran),simulated
+Kalaburagi,2023-01-01,total_grain,9292.24,8537.12,9822.13,India Data Portal (Annavitran),simulated
+Kalaburagi,2023-02-01,total_grain,9295.32,8558.61,8390.13,India Data Portal (Annavitran),simulated
+Kalaburagi,2023-03-01,total_grain,9269.56,8572.86,8261.99,India Data Portal (Annavitran),simulated
+Kalaburagi,2023-04-01,total_grain,9229.94,8509.61,8771.93,India Data Portal (Annavitran),simulated
+Kalaburagi,2023-05-01,total_grain,9244.11,8563.55,10361.87,India Data Portal (Annavitran),simulated
+Kodagu,2018-01-01,total_grain,2185.49,559.59,2619.86,India Data Portal (Annavitran),simulated
+Kodagu,2018-02-01,total_grain,2196.87,2153.1,2060.27,India Data Portal (Annavitran),simulated
+Kodagu,2018-03-01,total_grain,2201.87,2332.65,2332.38,India Data Portal (Annavitran),simulated
+Kodagu,2018-04-01,total_grain,2254.57,2156.94,2658.61,India Data Portal (Annavitran),simulated
+Kodagu,2018-05-01,total_grain,1686.5,1875.9699999999998,3365.09,India Data Portal (Annavitran),simulated
+Kodagu,2018-06-01,total_grain,1686.13,1607.27,1636.0,India Data Portal (Annavitran),simulated
+Kodagu,2018-07-01,total_grain,1680.83,1645.2400000000002,2226.01,India Data Portal (Annavitran),simulated
+Kodagu,2018-08-01,total_grain,1681.37,1588.4299999999998,1887.04,India Data Portal (Annavitran),simulated
+Kodagu,2018-09-01,total_grain,1682.86,2234.41,1896.6,India Data Portal (Annavitran),simulated
+Kodagu,2018-10-01,total_grain,1683.65,1844.52,2550.14,India Data Portal (Annavitran),simulated
+Kodagu,2018-11-01,total_grain,2293.57,1379.15,2213.52,India Data Portal (Annavitran),simulated
+Kodagu,2018-12-01,total_grain,2309.83,1392.81,1506.5,India Data Portal (Annavitran),simulated
+Kodagu,2019-01-01,total_grain,1737.92,1668.18,1924.49,India Data Portal (Annavitran),simulated
+Kodagu,2019-02-01,total_grain,1756.5,1869.12,1731.3,India Data Portal (Annavitran),simulated
+Kodagu,2019-03-01,total_grain,1750.27,1886.24,2474.35,India Data Portal (Annavitran),simulated
+Kodagu,2019-04-01,total_grain,1759.32,1886.2199999999998,1893.81,India Data Portal (Annavitran),simulated
+Kodagu,2019-05-01,total_grain,1755.15,1868.04,2092.11,India Data Portal (Annavitran),simulated
+Kodagu,2019-06-01,total_grain,1759.23,1668.61,1731.76,India Data Portal (Annavitran),simulated
+Kodagu,2019-07-01,total_grain,1758.38,1617.32,2005.51,India Data Portal (Annavitran),simulated
+Kodagu,2019-11-01,total_grain,1839.6,1680.48,2232.1,India Data Portal (Annavitran),simulated
+Kodagu,2019-12-01,total_grain,1838.33,1680.92,1858.74,India Data Portal (Annavitran),simulated
+Kodagu,2020-01-01,total_grain,1877.23,1270.46,1823.06,India Data Portal (Annavitran),simulated
+Kodagu,2020-02-01,total_grain,1866.6,1650.6100000000001,1168.02,India Data Portal (Annavitran),simulated
+Kodagu,2020-03-01,total_grain,1879.97,1642.51,1780.56,India Data Portal (Annavitran),simulated
+Kodagu,2020-04-01,total_grain,2273.57,2512.9,1368.7,India Data Portal (Annavitran),simulated
+Kodagu,2020-06-01,total_grain,2074.39,1941.38,2401.53,India Data Portal (Annavitran),simulated
+Kodagu,2020-07-01,total_grain,2080.06,2063.61,2253.6,India Data Portal (Annavitran),simulated
+Kodagu,2020-08-01,total_grain,2069.9,2029.28,2801.19,India Data Portal (Annavitran),simulated
+Kodagu,2020-09-01,total_grain,2071.84,1991.3500000000001,3298.92,India Data Portal (Annavitran),simulated
+Kodagu,2020-10-01,total_grain,2073.93,2032.49,2020.05,India Data Portal (Annavitran),simulated
+Kodagu,2020-11-01,total_grain,1763.94,1490.78,2801.49,India Data Portal (Annavitran),simulated
+Kodagu,2020-12-01,total_grain,1752.46,1622.5500000000002,1735.08,India Data Portal (Annavitran),simulated
+Kodagu,2021-01-01,total_grain,1750.6,1656.8300000000002,1773.08,India Data Portal (Annavitran),simulated
+Kodagu,2021-02-01,total_grain,1751.49,1388.3600000000001,1984.66,India Data Portal (Annavitran),simulated
+Kodagu,2021-03-01,total_grain,1741.57,1546.1699999999998,1570.44,India Data Portal (Annavitran),simulated
+Kodagu,2021-04-01,total_grain,1741.06,1560.45,1762.43,India Data Portal (Annavitran),simulated
+Kodagu,2021-05-01,total_grain,1723.42,1658.41,1633.01,India Data Portal (Annavitran),simulated
+Kodagu,2021-06-01,total_grain,1733.29,1603.7700000000002,1440.06,India Data Portal (Annavitran),simulated
+Kodagu,2021-07-01,total_grain,1707.01,1579.0,1350.61,India Data Portal (Annavitran),simulated
+Kodagu,2021-08-01,total_grain,1706.28,1593.18,1954.15,India Data Portal (Annavitran),simulated
+Kodagu,2021-09-01,total_grain,1694.58,1580.3500000000001,1705.01,India Data Portal (Annavitran),simulated
+Kodagu,2021-10-01,total_grain,1647.73,1530.1299999999999,1600.43,India Data Portal (Annavitran),simulated
+Kodagu,2021-11-01,total_grain,1659.49,1543.25,1716.09,India Data Portal (Annavitran),simulated
+Kodagu,2021-12-01,total_grain,1726.28,1616.9199999999998,1949.26,India Data Portal (Annavitran),simulated
+Kodagu,2022-01-01,total_grain,1730.68,1611.48,1863.44,India Data Portal (Annavitran),simulated
+Kodagu,2022-02-01,total_grain,1725.91,1594.1,1614.56,India Data Portal (Annavitran),simulated
+Kodagu,2022-03-01,total_grain,1732.31,1613.22,2137.26,India Data Portal (Annavitran),simulated
+Kodagu,2022-04-01,total_grain,1740.75,1589.07,2265.37,India Data Portal (Annavitran),simulated
+Kodagu,2022-05-01,total_grain,1734.26,1588.02,1921.22,India Data Portal (Annavitran),simulated
+Kodagu,2022-06-01,total_grain,1739.15,1589.32,2056.9,India Data Portal (Annavitran),simulated
+Kodagu,2022-07-01,total_grain,1735.0,1602.3600000000001,2135.34,India Data Portal (Annavitran),simulated
+Kodagu,2022-08-01,total_grain,1729.88,1589.7,2120.59,India Data Portal (Annavitran),simulated
+Kodagu,2022-09-01,total_grain,1703.93,1563.74,1956.19,India Data Portal (Annavitran),simulated
+Kodagu,2022-10-01,total_grain,1706.72,1575.79,1919.81,India Data Portal (Annavitran),simulated
+Kodagu,2022-11-01,total_grain,1709.32,1592.84,1912.28,India Data Portal (Annavitran),simulated
+Kodagu,2022-12-01,total_grain,1710.64,1589.87,1469.36,India Data Portal (Annavitran),simulated
+Kodagu,2023-01-01,total_grain,1712.56,1564.72,1981.18,India Data Portal (Annavitran),simulated
+Kodagu,2023-02-01,total_grain,1713.0,1558.75,1370.62,India Data Portal (Annavitran),simulated
+Kodagu,2023-03-01,total_grain,1707.38,1569.53,1522.86,India Data Portal (Annavitran),simulated
+Kodagu,2023-04-01,total_grain,1691.22,1553.41,2126.15,India Data Portal (Annavitran),simulated
+Kodagu,2023-05-01,total_grain,1691.8,1567.34,1974.76,India Data Portal (Annavitran),simulated
+Kolar,2018-01-01,total_grain,7828.61,7063.36,8385.21,India Data Portal (Annavitran),simulated
+Kolar,2018-02-01,total_grain,7872.42,7210.0,6445.99,India Data Portal (Annavitran),simulated
+Kolar,2018-03-01,total_grain,7910.36,7317.429999999999,7763.16,India Data Portal (Annavitran),simulated
+Kolar,2018-04-01,total_grain,8120.1,7350.89,8329.91,India Data Portal (Annavitran),simulated
+Kolar,2018-05-01,total_grain,6052.97,5471.490000000001,8337.51,India Data Portal (Annavitran),simulated
+Kolar,2018-06-01,total_grain,6055.45,5441.22,7244.59,India Data Portal (Annavitran),simulated
+Kolar,2018-07-01,total_grain,6056.84,5531.68,5740.33,India Data Portal (Annavitran),simulated
+Kolar,2018-08-01,total_grain,6069.76,5485.889999999999,6546.0,India Data Portal (Annavitran),simulated
+Kolar,2018-09-01,total_grain,6067.86,5301.21,5167.97,India Data Portal (Annavitran),simulated
+Kolar,2018-10-01,total_grain,6086.23,5559.78,6367.06,India Data Portal (Annavitran),simulated
+Kolar,2019-01-01,total_grain,6136.13,5537.41,6230.06,India Data Portal (Annavitran),simulated
+Kolar,2019-02-01,total_grain,6168.56,5683.16,5454.53,India Data Portal (Annavitran),simulated
+Kolar,2019-03-01,total_grain,6206.44,5705.080000000001,6123.89,India Data Portal (Annavitran),simulated
+Kolar,2019-04-01,total_grain,6226.73,5684.030000000001,6200.56,India Data Portal (Annavitran),simulated
+Kolar,2019-05-01,total_grain,6215.06,5682.4,6089.71,India Data Portal (Annavitran),simulated
+Kolar,2019-06-01,total_grain,6214.35,5701.21,8176.07,India Data Portal (Annavitran),simulated
+Kolar,2019-07-01,total_grain,6218.36,5784.93,6284.33,India Data Portal (Annavitran),simulated
+Kolar,2019-08-01,total_grain,6260.22,5798.72,6225.16,India Data Portal (Annavitran),simulated
+Kolar,2019-09-01,total_grain,6286.15,5590.0,4305.31,India Data Portal (Annavitran),simulated
+Kolar,2019-10-01,total_grain,6310.35,5677.87,5361.05,India Data Portal (Annavitran),simulated
+Kolar,2019-11-01,total_grain,6327.22,5768.03,6090.35,India Data Portal (Annavitran),simulated
+Kolar,2019-12-01,total_grain,6319.74,5834.23,5748.11,India Data Portal (Annavitran),simulated
+Kolar,2020-01-01,total_grain,6437.47,5759.05,7985.35,India Data Portal (Annavitran),simulated
+Kolar,2020-02-01,total_grain,6465.89,5912.54,6279.16,India Data Portal (Annavitran),simulated
+Kolar,2020-03-01,total_grain,6462.93,5956.84,7993.28,India Data Portal (Annavitran),simulated
+Kolar,2020-04-01,total_grain,7733.94,8329.99,6737.82,India Data Portal (Annavitran),simulated
+Kolar,2020-06-01,total_grain,7108.3,6585.68,9385.41,India Data Portal (Annavitran),simulated
+Kolar,2020-07-01,total_grain,7109.09,6770.0,7270.7,India Data Portal (Annavitran),simulated
+Kolar,2020-08-01,total_grain,7119.43,6642.77,7587.03,India Data Portal (Annavitran),simulated
+Kolar,2020-09-01,total_grain,7128.87,7216.35,9495.06,India Data Portal (Annavitran),simulated
+Kolar,2020-10-01,total_grain,7133.83,7231.82,5069.27,India Data Portal (Annavitran),simulated
+Kolar,2020-11-01,total_grain,6124.09,5643.48,5494.17,India Data Portal (Annavitran),simulated
+Kolar,2020-12-01,total_grain,6115.58,5992.63,5768.93,India Data Portal (Annavitran),simulated
+Kolar,2021-01-01,total_grain,6124.86,5972.47,6727.42,India Data Portal (Annavitran),simulated
+Kolar,2021-02-01,total_grain,6130.1,5361.57,7431.06,India Data Portal (Annavitran),simulated
+Kolar,2021-03-01,total_grain,6136.53,5605.39,6461.53,India Data Portal (Annavitran),simulated
+Kolar,2021-04-01,total_grain,6142.08,5635.97,5890.34,India Data Portal (Annavitran),simulated
+Kolar,2021-05-01,total_grain,6155.69,5774.74,7346.08,India Data Portal (Annavitran),simulated
+Kolar,2021-06-01,total_grain,6073.52,5884.76,7538.55,India Data Portal (Annavitran),simulated
+Kolar,2021-07-01,total_grain,6073.5,5880.52,6785.9,India Data Portal (Annavitran),simulated
+Kolar,2021-08-01,total_grain,6067.93,5862.01,7605.15,India Data Portal (Annavitran),simulated
+Kolar,2021-09-01,total_grain,6033.13,5823.48,6853.14,India Data Portal (Annavitran),simulated
+Kolar,2021-10-01,total_grain,6028.34,5800.93,5933.74,India Data Portal (Annavitran),simulated
+Kolar,2021-11-01,total_grain,6006.99,5715.63,7225.68,India Data Portal (Annavitran),simulated
+Kolar,2021-12-01,total_grain,5569.6,5437.98,6515.31,India Data Portal (Annavitran),simulated
+Kolar,2022-01-01,total_grain,5654.58,5515.64,6091.85,India Data Portal (Annavitran),simulated
+Kolar,2022-02-01,total_grain,5665.54,5493.76,7639.89,India Data Portal (Annavitran),simulated
+Kolar,2022-03-01,total_grain,5680.0,5513.72,3729.4,India Data Portal (Annavitran),simulated
+Kolar,2022-04-01,total_grain,5685.53,5469.26,4768.36,India Data Portal (Annavitran),simulated
+Kolar,2022-05-01,total_grain,5672.31,5477.87,4956.94,India Data Portal (Annavitran),simulated
+Kolar,2022-06-01,total_grain,5682.85,5471.45,5777.03,India Data Portal (Annavitran),simulated
+Kolar,2022-07-01,total_grain,5699.26,5503.24,5877.27,India Data Portal (Annavitran),simulated
+Kolar,2022-08-01,total_grain,5700.89,5512.29,4670.5,India Data Portal (Annavitran),simulated
+Kolar,2022-09-01,total_grain,5698.38,5497.95,5196.28,India Data Portal (Annavitran),simulated
+Kolar,2022-10-01,total_grain,5690.27,5443.53,5305.79,India Data Portal (Annavitran),simulated
+Kolar,2022-11-01,total_grain,5680.58,5478.66,8504.62,India Data Portal (Annavitran),simulated
+Kolar,2022-12-01,total_grain,5674.11,5458.58,7912.9,India Data Portal (Annavitran),simulated
+Kolar,2023-01-01,total_grain,5680.64,5416.4,5709.05,India Data Portal (Annavitran),simulated
+Kolar,2023-02-01,total_grain,5686.05,5440.31,5711.89,India Data Portal (Annavitran),simulated
+Kolar,2023-03-01,total_grain,5678.04,5446.89,4967.78,India Data Portal (Annavitran),simulated
+Kolar,2023-04-01,total_grain,5666.49,5427.14,4229.71,India Data Portal (Annavitran),simulated
+Kolar,2023-05-01,total_grain,5669.17,5446.24,5964.22,India Data Portal (Annavitran),simulated
+Koppal,2018-01-01,total_grain,7279.16,5200.05,8041.48,India Data Portal (Annavitran),simulated
+Koppal,2018-02-01,total_grain,7333.01,6130.79,4326.25,India Data Portal (Annavitran),simulated
+Koppal,2018-03-01,total_grain,7370.15,6750.95,6025.61,India Data Portal (Annavitran),simulated
+Koppal,2018-04-01,total_grain,7498.66,6605.05,7741.67,India Data Portal (Annavitran),simulated
+Koppal,2018-05-01,total_grain,5759.34,5180.530000000001,7833.05,India Data Portal (Annavitran),simulated
+Koppal,2018-06-01,total_grain,5758.25,5238.44,6191.48,India Data Portal (Annavitran),simulated
+Koppal,2018-07-01,total_grain,5761.55,5313.58,4621.94,India Data Portal (Annavitran),simulated
+Koppal,2018-08-01,total_grain,6100.71,5580.94,6768.67,India Data Portal (Annavitran),simulated
+Koppal,2018-09-01,total_grain,7566.8,6911.03,5446.78,India Data Portal (Annavitran),simulated
+Koppal,2018-10-01,total_grain,5796.83,5312.63,8527.62,India Data Portal (Annavitran),simulated
+Koppal,2019-01-01,total_grain,5951.38,5390.38,5939.97,India Data Portal (Annavitran),simulated
+Koppal,2019-02-01,total_grain,5988.99,5496.88,4701.76,India Data Portal (Annavitran),simulated
+Koppal,2019-03-01,total_grain,6020.7,5541.31,5843.65,India Data Portal (Annavitran),simulated
+Koppal,2019-04-01,total_grain,6052.08,5456.74,6570.69,India Data Portal (Annavitran),simulated
+Koppal,2019-05-01,total_grain,6044.46,5456.18,6713.61,India Data Portal (Annavitran),simulated
+Koppal,2019-06-01,total_grain,6044.5,5452.679999999999,5972.46,India Data Portal (Annavitran),simulated
+Koppal,2019-07-01,total_grain,6060.93,5564.0,7610.42,India Data Portal (Annavitran),simulated
+Koppal,2019-08-01,total_grain,6122.46,5553.06,7240.72,India Data Portal (Annavitran),simulated
+Koppal,2019-09-01,total_grain,6157.96,5529.57,5962.89,India Data Portal (Annavitran),simulated
+Koppal,2019-10-01,total_grain,6190.12,5482.17,6939.73,India Data Portal (Annavitran),simulated
+Koppal,2019-11-01,total_grain,6252.65,5542.69,8048.28,India Data Portal (Annavitran),simulated
+Koppal,2019-12-01,total_grain,6235.11,5570.93,8163.76,India Data Portal (Annavitran),simulated
+Koppal,2020-01-01,total_grain,6258.18,5259.9,5008.04,India Data Portal (Annavitran),simulated
+Koppal,2020-02-01,total_grain,6269.67,5557.14,5013.86,India Data Portal (Annavitran),simulated
+Koppal,2020-03-01,total_grain,6284.72,5577.6,7709.34,India Data Portal (Annavitran),simulated
+Koppal,2020-04-01,total_grain,7465.25,8274.71,5184.43,India Data Portal (Annavitran),simulated
+Koppal,2020-06-01,total_grain,6883.21,6108.62,7297.82,India Data Portal (Annavitran),simulated
+Koppal,2020-07-01,total_grain,6885.28,7120.25,6307.06,India Data Portal (Annavitran),simulated
+Koppal,2020-08-01,total_grain,6896.52,7107.58,8513.26,India Data Portal (Annavitran),simulated
+Koppal,2020-09-01,total_grain,6899.09,7055.51,7829.49,India Data Portal (Annavitran),simulated
+Koppal,2020-10-01,total_grain,6915.41,7157.63,7075.96,India Data Portal (Annavitran),simulated
+Koppal,2020-11-01,total_grain,5942.74,5162.38,7147.91,India Data Portal (Annavitran),simulated
+Koppal,2020-12-01,total_grain,5913.22,5642.38,5119.94,India Data Portal (Annavitran),simulated
+Koppal,2021-01-01,total_grain,5932.54,5655.8,5426.21,India Data Portal (Annavitran),simulated
+Koppal,2021-02-01,total_grain,5916.32,4981.39,8657.3,India Data Portal (Annavitran),simulated
+Koppal,2021-03-01,total_grain,5909.4,5305.08,5845.92,India Data Portal (Annavitran),simulated
+Koppal,2021-04-01,total_grain,5923.55,5368.88,6788.47,India Data Portal (Annavitran),simulated
+Koppal,2021-05-01,total_grain,5927.03,5523.84,5540.5,India Data Portal (Annavitran),simulated
+Koppal,2021-06-01,total_grain,5898.23,5703.16,6001.81,India Data Portal (Annavitran),simulated
+Koppal,2021-07-01,total_grain,5938.98,5678.84,5655.03,India Data Portal (Annavitran),simulated
+Koppal,2021-08-01,total_grain,5947.08,5634.07,3649.75,India Data Portal (Annavitran),simulated
+Koppal,2021-09-01,total_grain,5882.34,5540.37,4912.67,India Data Portal (Annavitran),simulated
+Koppal,2021-10-01,total_grain,5800.03,5430.96,4399.54,India Data Portal (Annavitran),simulated
+Koppal,2021-11-01,total_grain,5700.16,5394.49,3883.35,India Data Portal (Annavitran),simulated
+Koppal,2021-12-01,total_grain,5865.12,5593.0,4881.13,India Data Portal (Annavitran),simulated
+Koppal,2022-01-01,total_grain,5902.47,5633.29,7598.05,India Data Portal (Annavitran),simulated
+Koppal,2022-02-01,total_grain,5907.77,5576.26,6264.23,India Data Portal (Annavitran),simulated
+Koppal,2022-03-01,total_grain,5971.13,5696.51,7540.78,India Data Portal (Annavitran),simulated
+Koppal,2022-04-01,total_grain,5992.48,5676.72,6801.5,India Data Portal (Annavitran),simulated
+Koppal,2022-05-01,total_grain,5998.85,5758.62,7157.55,India Data Portal (Annavitran),simulated
+Koppal,2022-06-01,total_grain,6091.07,5760.3,5515.83,India Data Portal (Annavitran),simulated
+Koppal,2022-07-01,total_grain,6021.74,5767.49,6994.8,India Data Portal (Annavitran),simulated
+Koppal,2022-08-01,total_grain,6020.04,5759.27,7216.1,India Data Portal (Annavitran),simulated
+Koppal,2022-09-01,total_grain,6017.65,5729.86,5852.59,India Data Portal (Annavitran),simulated
+Koppal,2022-10-01,total_grain,6022.17,5719.15,6994.54,India Data Portal (Annavitran),simulated
+Koppal,2022-11-01,total_grain,6032.71,5758.02,6988.31,India Data Portal (Annavitran),simulated
+Koppal,2022-12-01,total_grain,6063.71,5731.66,5879.4,India Data Portal (Annavitran),simulated
+Koppal,2023-01-01,total_grain,6058.58,5648.33,5261.1,India Data Portal (Annavitran),simulated
+Koppal,2023-02-01,total_grain,6060.11,5667.06,5122.23,India Data Portal (Annavitran),simulated
+Koppal,2023-03-01,total_grain,6051.25,5677.96,6435.35,India Data Portal (Annavitran),simulated
+Koppal,2023-04-01,total_grain,6040.33,5665.04,6693.53,India Data Portal (Annavitran),simulated
+Koppal,2023-05-01,total_grain,6043.26,5773.57,5536.7,India Data Portal (Annavitran),simulated
+Mandya,2018-01-01,total_grain,10574.14,9602.22,12928.97,India Data Portal (Annavitran),simulated
+Mandya,2018-02-01,total_grain,10726.43,8455.44,11822.97,India Data Portal (Annavitran),simulated
+Mandya,2018-03-01,total_grain,10805.24,10323.74,11832.02,India Data Portal (Annavitran),simulated
+Mandya,2018-04-01,total_grain,10936.23,10285.730000000001,13935.57,India Data Portal (Annavitran),simulated
+Mandya,2018-05-01,total_grain,8040.38,7481.37,9666.2,India Data Portal (Annavitran),simulated
+Mandya,2018-06-01,total_grain,8038.42,7567.31,10646.33,India Data Portal (Annavitran),simulated
+Mandya,2018-07-01,total_grain,8040.7,7606.83,7752.14,India Data Portal (Annavitran),simulated
+Mandya,2018-08-01,total_grain,8038.45,7543.379999999999,9950.32,India Data Portal (Annavitran),simulated
+Mandya,2018-09-01,total_grain,8052.45,7514.57,8540.9,India Data Portal (Annavitran),simulated
+Mandya,2018-10-01,total_grain,8057.66,7576.93,7858.84,India Data Portal (Annavitran),simulated
+Mandya,2019-01-01,total_grain,8100.32,7408.06,6020.74,India Data Portal (Annavitran),simulated
+Mandya,2019-02-01,total_grain,8119.63,7440.03,8068.25,India Data Portal (Annavitran),simulated
+Mandya,2019-03-01,total_grain,8124.24,7556.13,6244.5,India Data Portal (Annavitran),simulated
+Mandya,2019-04-01,total_grain,8088.65,7533.860000000001,9778.49,India Data Portal (Annavitran),simulated
+Mandya,2019-05-01,total_grain,8081.46,7498.34,10494.84,India Data Portal (Annavitran),simulated
+Mandya,2019-06-01,total_grain,8081.93,7429.15,7322.55,India Data Portal (Annavitran),simulated
+Mandya,2019-07-01,total_grain,8091.61,7497.72,8724.46,India Data Portal (Annavitran),simulated
+Mandya,2019-11-01,total_grain,8145.93,7392.83,7418.47,India Data Portal (Annavitran),simulated
+Mandya,2019-12-01,total_grain,8160.64,7452.25,7443.64,India Data Portal (Annavitran),simulated
+Mandya,2020-01-01,total_grain,8299.03,4509.36,9385.43,India Data Portal (Annavitran),simulated
+Mandya,2020-02-01,total_grain,8288.05,7478.76,5019.2,India Data Portal (Annavitran),simulated
+Mandya,2020-03-01,total_grain,8318.54,7499.32,10718.09,India Data Portal (Annavitran),simulated
+Mandya,2020-04-01,total_grain,10122.06,10672.59,7748.28,India Data Portal (Annavitran),simulated
+Mandya,2020-06-01,total_grain,9253.3,8539.1,13873.09,India Data Portal (Annavitran),simulated
+Mandya,2020-07-01,total_grain,9232.16,8724.83,9713.52,India Data Portal (Annavitran),simulated
+Mandya,2020-08-01,total_grain,9227.63,8483.11,11021.55,India Data Portal (Annavitran),simulated
+Mandya,2020-09-01,total_grain,9225.82,8614.19,8818.29,India Data Portal (Annavitran),simulated
+Mandya,2020-10-01,total_grain,9234.43,9212.71,9571.05,India Data Portal (Annavitran),simulated
+Mandya,2020-11-01,total_grain,7874.97,7364.37,10126.7,India Data Portal (Annavitran),simulated
+Mandya,2020-12-01,total_grain,7864.35,7581.78,7139.83,India Data Portal (Annavitran),simulated
+Mandya,2021-01-01,total_grain,7877.03,7619.14,9395.15,India Data Portal (Annavitran),simulated
+Mandya,2021-02-01,total_grain,7888.39,6835.49,9425.22,India Data Portal (Annavitran),simulated
+Mandya,2021-03-01,total_grain,7870.89,7025.31,8386.05,India Data Portal (Annavitran),simulated
+Mandya,2021-04-01,total_grain,7868.12,7275.56,9811.93,India Data Portal (Annavitran),simulated
+Mandya,2021-05-01,total_grain,7860.11,7398.26,10046.69,India Data Portal (Annavitran),simulated
+Mandya,2021-06-01,total_grain,7753.66,7439.57,7786.74,India Data Portal (Annavitran),simulated
+Mandya,2021-07-01,total_grain,7747.3,7409.19,8831.88,India Data Portal (Annavitran),simulated
+Mandya,2021-08-01,total_grain,7735.25,7379.93,7466.63,India Data Portal (Annavitran),simulated
+Mandya,2021-09-01,total_grain,7726.65,7382.71,8296.55,India Data Portal (Annavitran),simulated
+Mandya,2021-10-01,total_grain,7718.5,7353.59,7471.64,India Data Portal (Annavitran),simulated
+Mandya,2021-11-01,total_grain,7707.51,7311.93,10380.42,India Data Portal (Annavitran),simulated
+Mandya,2021-12-01,total_grain,8117.19,7724.74,8668.04,India Data Portal (Annavitran),simulated
+Mandya,2022-01-01,total_grain,8061.3,7754.76,8348.55,India Data Portal (Annavitran),simulated
+Mandya,2022-02-01,total_grain,8097.38,7714.04,10351.45,India Data Portal (Annavitran),simulated
+Mandya,2022-03-01,total_grain,8121.89,7759.78,5625.77,India Data Portal (Annavitran),simulated
+Mandya,2022-04-01,total_grain,8128.54,7731.3,5877.73,India Data Portal (Annavitran),simulated
+Mandya,2022-05-01,total_grain,8135.83,7771.46,9766.57,India Data Portal (Annavitran),simulated
+Mandya,2022-06-01,total_grain,8143.93,7767.21,8788.62,India Data Portal (Annavitran),simulated
+Mandya,2022-07-01,total_grain,8139.39,7775.64,9049.42,India Data Portal (Annavitran),simulated
+Mandya,2022-08-01,total_grain,8140.79,7773.74,6852.27,India Data Portal (Annavitran),simulated
+Mandya,2022-09-01,total_grain,8138.41,7763.68,8674.08,India Data Portal (Annavitran),simulated
+Mandya,2022-10-01,total_grain,8152.22,7762.59,11495.15,India Data Portal (Annavitran),simulated
+Mandya,2022-11-01,total_grain,8159.89,7786.12,9845.73,India Data Portal (Annavitran),simulated
+Mandya,2022-12-01,total_grain,8174.91,7814.15,8958.3,India Data Portal (Annavitran),simulated
+Mandya,2023-01-01,total_grain,8176.2,7751.89,8134.3,India Data Portal (Annavitran),simulated
+Mandya,2023-02-01,total_grain,8188.9,7762.21,8131.55,India Data Portal (Annavitran),simulated
+Mandya,2023-03-01,total_grain,8175.5,7776.32,5718.76,India Data Portal (Annavitran),simulated
+Mandya,2023-04-01,total_grain,8162.04,7721.6,9070.11,India Data Portal (Annavitran),simulated
+Mandya,2023-05-01,total_grain,8166.89,7768.01,9823.32,India Data Portal (Annavitran),simulated
+Mysuru,2018-01-01,total_grain,14504.98,12561.83,14518.69,India Data Portal (Annavitran),simulated
+Mysuru,2018-02-01,total_grain,14612.05,12487.91,11452.07,India Data Portal (Annavitran),simulated
+Mysuru,2018-03-01,total_grain,14683.65,13767.85,11816.52,India Data Portal (Annavitran),simulated
+Mysuru,2018-04-01,total_grain,15095.4,13919.73,15552.53,India Data Portal (Annavitran),simulated
+Mysuru,2018-05-01,total_grain,11054.34,10072.83,10367.52,India Data Portal (Annavitran),simulated
+Mysuru,2018-06-01,total_grain,11076.17,10110.43,12395.31,India Data Portal (Annavitran),simulated
+Mysuru,2018-07-01,total_grain,11046.26,10177.4,12695.61,India Data Portal (Annavitran),simulated
+Mysuru,2018-08-01,total_grain,11095.51,10232.01,10938.69,India Data Portal (Annavitran),simulated
+Mysuru,2018-09-01,total_grain,11056.62,10190.21,6890.98,India Data Portal (Annavitran),simulated
+Mysuru,2018-10-01,total_grain,11092.05,10230.14,9585.37,India Data Portal (Annavitran),simulated
+Mysuru,2019-01-01,total_grain,11232.6,9501.31,13728.05,India Data Portal (Annavitran),simulated
+Mysuru,2019-02-01,total_grain,11278.69,10010.87,5890.44,India Data Portal (Annavitran),simulated
+Mysuru,2019-03-01,total_grain,11308.04,10238.29,10585.95,India Data Portal (Annavitran),simulated
+Mysuru,2019-04-01,total_grain,11302.17,10156.89,9292.27,India Data Portal (Annavitran),simulated
+Mysuru,2019-05-01,total_grain,11297.7,10235.53,12846.66,India Data Portal (Annavitran),simulated
+Mysuru,2019-06-01,total_grain,11275.28,10157.2,10219.97,India Data Portal (Annavitran),simulated
+Mysuru,2019-07-01,total_grain,11287.55,10257.73,12114.61,India Data Portal (Annavitran),simulated
+Mysuru,2019-11-01,total_grain,11412.7,10166.46,12532.72,India Data Portal (Annavitran),simulated
+Mysuru,2019-12-01,total_grain,11432.45,10337.94,14746.66,India Data Portal (Annavitran),simulated
+Mysuru,2020-01-01,total_grain,11744.49,8064.94,11200.85,India Data Portal (Annavitran),simulated
+Mysuru,2020-02-01,total_grain,11671.66,10456.61,9578.63,India Data Portal (Annavitran),simulated
+Mysuru,2020-03-01,total_grain,11756.92,10349.88,8916.25,India Data Portal (Annavitran),simulated
+Mysuru,2020-04-01,total_grain,14386.9,15083.4,13809.58,India Data Portal (Annavitran),simulated
+Mysuru,2020-06-01,total_grain,13092.56,11963.36,14828.62,India Data Portal (Annavitran),simulated
+Mysuru,2020-07-01,total_grain,13134.4,12239.2,12191.43,India Data Portal (Annavitran),simulated
+Mysuru,2020-08-01,total_grain,13150.32,12002.39,13658.89,India Data Portal (Annavitran),simulated
+Mysuru,2020-09-01,total_grain,13161.99,11858.33,10066.17,India Data Portal (Annavitran),simulated
+Mysuru,2020-10-01,total_grain,13193.02,13098.56,13769.64,India Data Portal (Annavitran),simulated
+Mysuru,2020-11-01,total_grain,11127.84,10471.6,16951.42,India Data Portal (Annavitran),simulated
+Mysuru,2020-12-01,total_grain,11120.1,10737.56,12280.34,India Data Portal (Annavitran),simulated
+Mysuru,2021-01-01,total_grain,11127.49,10678.26,8955.11,India Data Portal (Annavitran),simulated
+Mysuru,2021-02-01,total_grain,11136.21,9325.07,11721.68,India Data Portal (Annavitran),simulated
+Mysuru,2021-03-01,total_grain,11143.32,9870.75,11689.58,India Data Portal (Annavitran),simulated
+Mysuru,2021-04-01,total_grain,11153.94,10381.76,7718.55,India Data Portal (Annavitran),simulated
+Mysuru,2021-05-01,total_grain,11188.06,10707.63,9619.14,India Data Portal (Annavitran),simulated
+Mysuru,2021-06-01,total_grain,11108.7,10779.62,13681.97,India Data Portal (Annavitran),simulated
+Mysuru,2021-07-01,total_grain,11101.47,10750.97,12597.25,India Data Portal (Annavitran),simulated
+Mysuru,2021-08-01,total_grain,11071.26,10711.24,12838.32,India Data Portal (Annavitran),simulated
+Mysuru,2021-09-01,total_grain,11064.01,10691.44,15581.74,India Data Portal (Annavitran),simulated
+Mysuru,2021-10-01,total_grain,11048.32,10639.75,12876.12,India Data Portal (Annavitran),simulated
+Mysuru,2021-11-01,total_grain,10995.44,10534.7,13176.48,India Data Portal (Annavitran),simulated
+Mysuru,2021-12-01,total_grain,11637.86,11262.0,16939.1,India Data Portal (Annavitran),simulated
+Mysuru,2022-01-01,total_grain,11494.99,11247.54,12180.02,India Data Portal (Annavitran),simulated
+Mysuru,2022-02-01,total_grain,11582.53,11191.08,10981.89,India Data Portal (Annavitran),simulated
+Mysuru,2022-03-01,total_grain,11614.91,11225.95,13395.76,India Data Portal (Annavitran),simulated
+Mysuru,2022-04-01,total_grain,11644.51,11171.2,13460.12,India Data Portal (Annavitran),simulated
+Mysuru,2022-05-01,total_grain,11648.84,11246.5,11452.62,India Data Portal (Annavitran),simulated
+Mysuru,2022-06-01,total_grain,11687.88,11269.21,10506.13,India Data Portal (Annavitran),simulated
+Mysuru,2022-07-01,total_grain,11693.45,11290.14,17306.94,India Data Portal (Annavitran),simulated
+Mysuru,2022-08-01,total_grain,11732.65,11323.07,13309.18,India Data Portal (Annavitran),simulated
+Mysuru,2022-09-01,total_grain,11738.29,11302.77,11189.33,India Data Portal (Annavitran),simulated
+Mysuru,2022-10-01,total_grain,11717.51,11270.41,14522.56,India Data Portal (Annavitran),simulated
+Mysuru,2022-11-01,total_grain,11714.92,11345.51,12401.44,India Data Portal (Annavitran),simulated
+Mysuru,2022-12-01,total_grain,11722.48,11356.43,12190.54,India Data Portal (Annavitran),simulated
+Mysuru,2023-01-01,total_grain,11733.73,11250.76,13868.58,India Data Portal (Annavitran),simulated
+Mysuru,2023-02-01,total_grain,11739.96,11260.88,9984.61,India Data Portal (Annavitran),simulated
+Mysuru,2023-03-01,total_grain,11729.44,11269.87,13326.95,India Data Portal (Annavitran),simulated
+Mysuru,2023-04-01,total_grain,11762.97,11180.71,16502.83,India Data Portal (Annavitran),simulated
+Mysuru,2023-05-01,total_grain,11768.89,11279.11,13460.59,India Data Portal (Annavitran),simulated
+Raichur,2018-01-01,total_grain,9019.43,6984.96,9278.48,India Data Portal (Annavitran),simulated
+Raichur,2018-02-01,total_grain,9175.27,7613.780000000001,7307.24,India Data Portal (Annavitran),simulated
+Raichur,2018-03-01,total_grain,9386.15,8241.91,8179.38,India Data Portal (Annavitran),simulated
+Raichur,2018-04-01,total_grain,9561.73,7699.69,8670.45,India Data Portal (Annavitran),simulated
+Raichur,2018-05-01,total_grain,7353.16,5608.26,9893.61,India Data Portal (Annavitran),simulated
+Raichur,2018-06-01,total_grain,7358.26,6126.0599999999995,4531.6,India Data Portal (Annavitran),simulated
+Raichur,2018-07-01,total_grain,7351.14,6277.83,7811.71,India Data Portal (Annavitran),simulated
+Raichur,2018-08-01,total_grain,7731.95,6497.139999999999,6602.12,India Data Portal (Annavitran),simulated
+Raichur,2018-09-01,total_grain,9684.98,8093.71,7717.63,India Data Portal (Annavitran),simulated
+Raichur,2018-10-01,total_grain,7404.87,6284.4800000000005,7423.08,India Data Portal (Annavitran),simulated
+Raichur,2019-01-01,total_grain,7706.81,6519.04,8541.57,India Data Portal (Annavitran),simulated
+Raichur,2019-02-01,total_grain,7751.72,6535.86,8762.99,India Data Portal (Annavitran),simulated
+Raichur,2019-03-01,total_grain,7796.24,6552.04,8449.08,India Data Portal (Annavitran),simulated
+Raichur,2019-04-01,total_grain,7819.25,6459.58,5551.83,India Data Portal (Annavitran),simulated
+Raichur,2019-05-01,total_grain,7817.23,6518.19,8198.77,India Data Portal (Annavitran),simulated
+Raichur,2019-06-01,total_grain,7816.15,6455.39,7775.38,India Data Portal (Annavitran),simulated
+Raichur,2019-07-01,total_grain,7827.66,6678.73,5364.76,India Data Portal (Annavitran),simulated
+Raichur,2019-08-01,total_grain,7966.94,6744.24,7450.97,India Data Portal (Annavitran),simulated
+Raichur,2019-09-01,total_grain,8044.46,6480.91,7996.08,India Data Portal (Annavitran),simulated
+Raichur,2019-10-01,total_grain,8115.71,6918.47,7907.32,India Data Portal (Annavitran),simulated
+Raichur,2019-11-01,total_grain,8156.38,6832.14,7969.43,India Data Portal (Annavitran),simulated
+Raichur,2019-12-01,total_grain,8183.99,6837.51,8010.15,India Data Portal (Annavitran),simulated
+Raichur,2020-01-01,total_grain,8320.38,6374.72,9471.66,India Data Portal (Annavitran),simulated
+Raichur,2020-02-01,total_grain,8346.01,6810.85,8546.5,India Data Portal (Annavitran),simulated
+Raichur,2020-03-01,total_grain,8370.83,6886.07,4113.28,India Data Portal (Annavitran),simulated
+Raichur,2020-04-01,total_grain,10002.92,10849.02,7318.94,India Data Portal (Annavitran),simulated
+Raichur,2020-06-01,total_grain,9217.31,8413.86,11829.37,India Data Portal (Annavitran),simulated
+Raichur,2020-07-01,total_grain,9225.13,8587.53,6769.98,India Data Portal (Annavitran),simulated
+Raichur,2020-08-01,total_grain,9246.96,9077.24,9763.62,India Data Portal (Annavitran),simulated
+Raichur,2020-09-01,total_grain,9260.67,8692.18,12206.86,India Data Portal (Annavitran),simulated
+Raichur,2020-10-01,total_grain,9284.63,8982.17,8035.21,India Data Portal (Annavitran),simulated
+Raichur,2020-11-01,total_grain,8057.98,6170.72,10603.92,India Data Portal (Annavitran),simulated
+Raichur,2020-12-01,total_grain,8054.42,7183.3,5893.97,India Data Portal (Annavitran),simulated
+Raichur,2021-01-01,total_grain,8081.58,7169.07,7176.52,India Data Portal (Annavitran),simulated
+Raichur,2021-02-01,total_grain,8085.05,6266.57,9935.84,India Data Portal (Annavitran),simulated
+Raichur,2021-03-01,total_grain,7818.25,6802.42,6406.56,India Data Portal (Annavitran),simulated
+Raichur,2021-04-01,total_grain,7956.48,6856.92,8184.66,India Data Portal (Annavitran),simulated
+Raichur,2021-05-01,total_grain,7877.12,7168.57,5370.21,India Data Portal (Annavitran),simulated
+Raichur,2021-06-01,total_grain,7958.47,7289.0,10431.83,India Data Portal (Annavitran),simulated
+Raichur,2021-07-01,total_grain,7994.54,7282.81,8954.37,India Data Portal (Annavitran),simulated
+Raichur,2021-08-01,total_grain,7982.84,7223.34,7917.51,India Data Portal (Annavitran),simulated
+Raichur,2021-09-01,total_grain,7896.99,7216.52,8838.47,India Data Portal (Annavitran),simulated
+Raichur,2021-10-01,total_grain,7846.85,7147.68,6251.18,India Data Portal (Annavitran),simulated
+Raichur,2021-11-01,total_grain,7853.55,7039.5,9526.82,India Data Portal (Annavitran),simulated
+Raichur,2021-12-01,total_grain,7924.76,7179.82,7473.72,India Data Portal (Annavitran),simulated
+Raichur,2022-01-01,total_grain,7929.92,7240.74,7777.67,India Data Portal (Annavitran),simulated
+Raichur,2022-02-01,total_grain,7907.72,7146.3,7468.84,India Data Portal (Annavitran),simulated
+Raichur,2022-03-01,total_grain,7914.04,7258.85,7256.94,India Data Portal (Annavitran),simulated
+Raichur,2022-04-01,total_grain,8018.77,7166.22,9037.56,India Data Portal (Annavitran),simulated
+Raichur,2022-05-01,total_grain,7994.9,7275.81,8356.27,India Data Portal (Annavitran),simulated
+Raichur,2022-06-01,total_grain,7956.3,7230.3,9002.47,India Data Portal (Annavitran),simulated
+Raichur,2022-07-01,total_grain,7858.8,7115.14,8086.49,India Data Portal (Annavitran),simulated
+Raichur,2022-08-01,total_grain,7822.78,7100.95,8626.22,India Data Portal (Annavitran),simulated
+Raichur,2022-09-01,total_grain,7840.01,7123.67,7417.7,India Data Portal (Annavitran),simulated
+Raichur,2022-10-01,total_grain,7907.27,7191.21,10837.61,India Data Portal (Annavitran),simulated
+Raichur,2022-11-01,total_grain,7948.88,7202.57,6024.6,India Data Portal (Annavitran),simulated
+Raichur,2022-12-01,total_grain,7954.49,7241.3,9701.64,India Data Portal (Annavitran),simulated
+Raichur,2023-01-01,total_grain,7971.59,7075.42,9893.23,India Data Portal (Annavitran),simulated
+Raichur,2023-02-01,total_grain,7975.07,7121.26,6839.18,India Data Portal (Annavitran),simulated
+Raichur,2023-03-01,total_grain,7953.75,7128.55,10833.35,India Data Portal (Annavitran),simulated
+Raichur,2023-04-01,total_grain,7992.8,7085.21,9261.33,India Data Portal (Annavitran),simulated
+Raichur,2023-05-01,total_grain,7996.8,7219.26,9173.97,India Data Portal (Annavitran),simulated
+Ramanagara,2018-01-01,total_grain,6389.48,5907.42,6906.38,India Data Portal (Annavitran),simulated
+Ramanagara,2018-02-01,total_grain,6429.88,6048.23,6393.64,India Data Portal (Annavitran),simulated
+Ramanagara,2018-03-01,total_grain,6449.27,6142.200000000001,7199.18,India Data Portal (Annavitran),simulated
+Ramanagara,2018-04-01,total_grain,6501.54,6013.78,8428.41,India Data Portal (Annavitran),simulated
+Ramanagara,2018-05-01,total_grain,4777.98,4442.67,6931.7,India Data Portal (Annavitran),simulated
+Ramanagara,2018-06-01,total_grain,4777.61,4375.12,4246.93,India Data Portal (Annavitran),simulated
+Ramanagara,2018-07-01,total_grain,4782.13,4508.89,5549.39,India Data Portal (Annavitran),simulated
+Ramanagara,2018-08-01,total_grain,4776.03,4483.599999999999,5797.56,India Data Portal (Annavitran),simulated
+Ramanagara,2018-09-01,total_grain,4780.4,4219.34,5549.97,India Data Portal (Annavitran),simulated
+Ramanagara,2018-10-01,total_grain,4813.8,4488.0,5291.85,India Data Portal (Annavitran),simulated
+Ramanagara,2019-01-01,total_grain,4858.88,4286.67,4807.69,India Data Portal (Annavitran),simulated
+Ramanagara,2019-02-01,total_grain,4866.16,4382.29,4084.26,India Data Portal (Annavitran),simulated
+Ramanagara,2019-03-01,total_grain,4875.46,4492.2699999999995,4223.32,India Data Portal (Annavitran),simulated
+Ramanagara,2019-04-01,total_grain,4886.27,4455.2,3708.89,India Data Portal (Annavitran),simulated
+Ramanagara,2019-05-01,total_grain,4885.11,4435.67,5179.84,India Data Portal (Annavitran),simulated
+Ramanagara,2019-06-01,total_grain,4885.06,4420.28,4901.32,India Data Portal (Annavitran),simulated
+Ramanagara,2019-07-01,total_grain,4887.56,4491.03,4600.64,India Data Portal (Annavitran),simulated
+Ramanagara,2019-08-01,total_grain,4913.07,4471.59,2640.67,India Data Portal (Annavitran),simulated
+Ramanagara,2019-09-01,total_grain,4921.99,4304.39,4004.23,India Data Portal (Annavitran),simulated
+Ramanagara,2019-10-01,total_grain,4931.39,4334.64,5689.33,India Data Portal (Annavitran),simulated
+Ramanagara,2019-11-01,total_grain,4945.28,4435.63,4336.23,India Data Portal (Annavitran),simulated
+Ramanagara,2019-12-01,total_grain,4949.02,4476.45,5255.81,India Data Portal (Annavitran),simulated
+Ramanagara,2020-01-01,total_grain,5031.42,4326.12,3893.06,India Data Portal (Annavitran),simulated
+Ramanagara,2020-02-01,total_grain,5041.28,4474.04,5965.58,India Data Portal (Annavitran),simulated
+Ramanagara,2020-03-01,total_grain,5047.94,4473.74,4894.94,India Data Portal (Annavitran),simulated
+Ramanagara,2020-04-01,total_grain,6182.3,6355.37,5244.15,India Data Portal (Annavitran),simulated
+Ramanagara,2020-06-01,total_grain,5626.33,5091.65,9778.63,India Data Portal (Annavitran),simulated
+Ramanagara,2020-07-01,total_grain,5635.93,5227.16,7092.46,India Data Portal (Annavitran),simulated
+Ramanagara,2020-08-01,total_grain,5628.5,5111.82,5565.98,India Data Portal (Annavitran),simulated
+Ramanagara,2020-09-01,total_grain,5626.79,5061.44,5179.4,India Data Portal (Annavitran),simulated
+Ramanagara,2020-10-01,total_grain,5634.38,5459.12,5372.22,India Data Portal (Annavitran),simulated
+Ramanagara,2020-11-01,total_grain,4785.69,4553.5,6615.26,India Data Portal (Annavitran),simulated
+Ramanagara,2020-12-01,total_grain,4771.47,4498.4,5013.68,India Data Portal (Annavitran),simulated
+Ramanagara,2021-01-01,total_grain,4788.9,4505.1,4718.17,India Data Portal (Annavitran),simulated
+Ramanagara,2021-02-01,total_grain,4791.07,4067.78,6235.48,India Data Portal (Annavitran),simulated
+Ramanagara,2021-03-01,total_grain,4791.43,4178.31,4472.29,India Data Portal (Annavitran),simulated
+Ramanagara,2021-04-01,total_grain,4790.96,4255.58,6409.22,India Data Portal (Annavitran),simulated
+Ramanagara,2021-05-01,total_grain,4804.18,4363.39,4835.76,India Data Portal (Annavitran),simulated
+Ramanagara,2021-06-01,total_grain,4746.76,4499.06,6289.2,India Data Portal (Annavitran),simulated
+Ramanagara,2021-07-01,total_grain,4748.1,4477.81,5328.32,India Data Portal (Annavitran),simulated
+Ramanagara,2021-08-01,total_grain,4724.61,4449.16,5791.3,India Data Portal (Annavitran),simulated
+Ramanagara,2021-09-01,total_grain,4715.53,4428.71,4402.76,India Data Portal (Annavitran),simulated
+Ramanagara,2021-10-01,total_grain,4698.52,4397.05,4279.57,India Data Portal (Annavitran),simulated
+Ramanagara,2021-11-01,total_grain,4689.94,4273.76,5288.54,India Data Portal (Annavitran),simulated
+Ramanagara,2021-12-01,total_grain,3530.75,3355.31,5547.08,India Data Portal (Annavitran),simulated
+Ramanagara,2022-01-01,total_grain,3570.26,3434.24,3782.26,India Data Portal (Annavitran),simulated
+Ramanagara,2022-02-01,total_grain,3587.23,3420.09,3051.15,India Data Portal (Annavitran),simulated
+Ramanagara,2022-03-01,total_grain,3608.1,3447.85,2993.1,India Data Portal (Annavitran),simulated
+Ramanagara,2022-04-01,total_grain,3610.72,3415.23,2975.89,India Data Portal (Annavitran),simulated
+Ramanagara,2022-05-01,total_grain,3602.06,3416.48,2738.43,India Data Portal (Annavitran),simulated
+Ramanagara,2022-06-01,total_grain,3613.15,3411.96,3893.79,India Data Portal (Annavitran),simulated
+Ramanagara,2022-07-01,total_grain,3625.86,3441.5,4512.34,India Data Portal (Annavitran),simulated
+Ramanagara,2022-08-01,total_grain,3617.16,3427.56,3846.17,India Data Portal (Annavitran),simulated
+Ramanagara,2022-09-01,total_grain,3610.84,3434.76,2444.28,India Data Portal (Annavitran),simulated
+Ramanagara,2022-10-01,total_grain,3613.84,3420.29,3728.99,India Data Portal (Annavitran),simulated
+Ramanagara,2022-11-01,total_grain,3616.42,3428.55,3730.5,India Data Portal (Annavitran),simulated
+Ramanagara,2022-12-01,total_grain,3620.56,3412.75,5133.5,India Data Portal (Annavitran),simulated
+Ramanagara,2023-01-01,total_grain,3624.49,3405.37,2927.17,India Data Portal (Annavitran),simulated
+Ramanagara,2023-02-01,total_grain,3625.72,3410.61,3574.54,India Data Portal (Annavitran),simulated
+Ramanagara,2023-03-01,total_grain,3629.94,3416.95,4867.12,India Data Portal (Annavitran),simulated
+Ramanagara,2023-04-01,total_grain,3609.42,3390.54,4103.74,India Data Portal (Annavitran),simulated
+Ramanagara,2023-05-01,total_grain,3611.49,3406.58,4141.19,India Data Portal (Annavitran),simulated
+Shivamogga,2018-01-01,total_grain,8215.35,6748.99,9689.1,India Data Portal (Annavitran),simulated
+Shivamogga,2018-02-01,total_grain,8286.49,7913.1900000000005,8503.52,India Data Portal (Annavitran),simulated
+Shivamogga,2018-03-01,total_grain,8350.58,8213.779999999999,7709.76,India Data Portal (Annavitran),simulated
+Shivamogga,2018-04-01,total_grain,8633.7,7874.43,10497.63,India Data Portal (Annavitran),simulated
+Shivamogga,2018-05-01,total_grain,6427.81,5780.1,6873.27,India Data Portal (Annavitran),simulated
+Shivamogga,2018-06-01,total_grain,6433.34,5861.5,6815.35,India Data Portal (Annavitran),simulated
+Shivamogga,2018-07-01,total_grain,6435.1,5884.38,6753.46,India Data Portal (Annavitran),simulated
+Shivamogga,2018-08-01,total_grain,6436.6,5866.97,5937.74,India Data Portal (Annavitran),simulated
+Shivamogga,2018-09-01,total_grain,6448.67,5748.52,6547.05,India Data Portal (Annavitran),simulated
+Shivamogga,2018-10-01,total_grain,6470.0,5794.09,5794.18,India Data Portal (Annavitran),simulated
+Shivamogga,2019-01-01,total_grain,6534.56,5612.700000000001,5371.66,India Data Portal (Annavitran),simulated
+Shivamogga,2019-02-01,total_grain,6565.84,5922.06,5928.97,India Data Portal (Annavitran),simulated
+Shivamogga,2019-03-01,total_grain,6598.88,6019.29,5455.89,India Data Portal (Annavitran),simulated
+Shivamogga,2019-04-01,total_grain,6621.82,5846.1,7091.35,India Data Portal (Annavitran),simulated
+Shivamogga,2019-05-01,total_grain,6594.51,5922.77,5337.4,India Data Portal (Annavitran),simulated
+Shivamogga,2019-06-01,total_grain,6599.47,5875.89,7392.54,India Data Portal (Annavitran),simulated
+Shivamogga,2019-07-01,total_grain,6597.73,6048.35,5331.39,India Data Portal (Annavitran),simulated
+Shivamogga,2019-08-01,total_grain,6647.35,6080.95,6157.63,India Data Portal (Annavitran),simulated
+Shivamogga,2019-09-01,total_grain,6675.62,6024.93,6126.99,India Data Portal (Annavitran),simulated
+Shivamogga,2019-10-01,total_grain,6701.94,6021.88,8185.03,India Data Portal (Annavitran),simulated
+Shivamogga,2019-11-01,total_grain,6737.74,6089.65,7102.52,India Data Portal (Annavitran),simulated
+Shivamogga,2019-12-01,total_grain,6748.7,6136.96,6588.32,India Data Portal (Annavitran),simulated
+Shivamogga,2020-01-01,total_grain,6997.47,5893.83,7424.31,India Data Portal (Annavitran),simulated
+Shivamogga,2020-02-01,total_grain,7016.09,6116.03,4365.59,India Data Portal (Annavitran),simulated
+Shivamogga,2020-03-01,total_grain,7036.43,6199.780000000001,6802.47,India Data Portal (Annavitran),simulated
+Shivamogga,2020-04-01,total_grain,8491.13,9294.130000000001,9172.9,India Data Portal (Annavitran),simulated
+Shivamogga,2020-06-01,total_grain,7782.83,7214.69,10630.83,India Data Portal (Annavitran),simulated
+Shivamogga,2020-07-01,total_grain,7798.41,8028.32,8168.65,India Data Portal (Annavitran),simulated
+Shivamogga,2020-08-01,total_grain,7796.15,8005.200000000001,9783.82,India Data Portal (Annavitran),simulated
+Shivamogga,2020-09-01,total_grain,7796.7,7964.06,10256.33,India Data Portal (Annavitran),simulated
+Shivamogga,2020-10-01,total_grain,7817.67,8037.48,6056.32,India Data Portal (Annavitran),simulated
+Shivamogga,2020-11-01,total_grain,6718.65,6164.27,6568.08,India Data Portal (Annavitran),simulated
+Shivamogga,2020-12-01,total_grain,6706.94,6377.910000000001,7137.32,India Data Portal (Annavitran),simulated
+Shivamogga,2021-01-01,total_grain,6701.64,6414.820000000001,6322.56,India Data Portal (Annavitran),simulated
+Shivamogga,2021-02-01,total_grain,6698.52,5434.59,8699.55,India Data Portal (Annavitran),simulated
+Shivamogga,2021-03-01,total_grain,6680.92,5984.61,5778.43,India Data Portal (Annavitran),simulated
+Shivamogga,2021-04-01,total_grain,6687.73,6183.98,4618.83,India Data Portal (Annavitran),simulated
+Shivamogga,2021-05-01,total_grain,6661.01,6358.58,5514.61,India Data Portal (Annavitran),simulated
+Shivamogga,2021-06-01,total_grain,6619.76,6393.29,3974.48,India Data Portal (Annavitran),simulated
+Shivamogga,2021-07-01,total_grain,6608.65,6363.82,6891.05,India Data Portal (Annavitran),simulated
+Shivamogga,2021-08-01,total_grain,6592.87,6341.889999999999,6911.69,India Data Portal (Annavitran),simulated
+Shivamogga,2021-09-01,total_grain,6579.92,6320.36,6618.38,India Data Portal (Annavitran),simulated
+Shivamogga,2021-10-01,total_grain,6575.41,6271.04,8306.21,India Data Portal (Annavitran),simulated
+Shivamogga,2021-11-01,total_grain,6540.07,6206.360000000001,8376.44,India Data Portal (Annavitran),simulated
+Shivamogga,2021-12-01,total_grain,6422.9,6138.56,6760.77,India Data Portal (Annavitran),simulated
+Shivamogga,2022-01-01,total_grain,6433.41,6164.219999999999,4516.48,India Data Portal (Annavitran),simulated
+Shivamogga,2022-02-01,total_grain,6445.95,6115.099999999999,7588.84,India Data Portal (Annavitran),simulated
+Shivamogga,2022-03-01,total_grain,6458.39,6196.26,7460.21,India Data Portal (Annavitran),simulated
+Shivamogga,2022-04-01,total_grain,6485.31,6134.7300000000005,7284.88,India Data Portal (Annavitran),simulated
+Shivamogga,2022-05-01,total_grain,6474.26,6166.52,7954.7,India Data Portal (Annavitran),simulated
+Shivamogga,2022-06-01,total_grain,6481.4,6188.37,5613.57,India Data Portal (Annavitran),simulated
+Shivamogga,2022-07-01,total_grain,6494.67,6229.86,9168.54,India Data Portal (Annavitran),simulated
+Shivamogga,2022-08-01,total_grain,6500.65,6199.839999999999,5901.57,India Data Portal (Annavitran),simulated
+Shivamogga,2022-09-01,total_grain,6519.63,6267.099999999999,7779.93,India Data Portal (Annavitran),simulated
+Shivamogga,2022-10-01,total_grain,6515.0,6185.63,5115.69,India Data Portal (Annavitran),simulated
+Shivamogga,2022-11-01,total_grain,6516.53,6263.88,5892.14,India Data Portal (Annavitran),simulated
+Shivamogga,2022-12-01,total_grain,6523.03,6260.9800000000005,8725.25,India Data Portal (Annavitran),simulated
+Shivamogga,2023-01-01,total_grain,6534.22,6162.34,6718.27,India Data Portal (Annavitran),simulated
+Shivamogga,2023-02-01,total_grain,6537.9,6165.13,7833.48,India Data Portal (Annavitran),simulated
+Shivamogga,2023-03-01,total_grain,6528.03,6214.320000000001,7167.9,India Data Portal (Annavitran),simulated
+Shivamogga,2023-04-01,total_grain,6508.68,6139.7,6842.63,India Data Portal (Annavitran),simulated
+Shivamogga,2023-05-01,total_grain,6516.81,6195.26,8383.72,India Data Portal (Annavitran),simulated
+Tumakuru,2018-01-01,total_grain,14618.25,13533.41,11686.81,India Data Portal (Annavitran),simulated
+Tumakuru,2018-02-01,total_grain,14815.63,14166.76,13200.72,India Data Portal (Annavitran),simulated
+Tumakuru,2018-03-01,total_grain,14940.51,14356.0,17272.32,India Data Portal (Annavitran),simulated
+Tumakuru,2018-04-01,total_grain,15227.98,14534.009999999998,17100.75,India Data Portal (Annavitran),simulated
+Tumakuru,2018-05-01,total_grain,11231.22,10733.86,12178.48,India Data Portal (Annavitran),simulated
+Tumakuru,2018-06-01,total_grain,11231.97,10501.81,10622.42,India Data Portal (Annavitran),simulated
+Tumakuru,2018-07-01,total_grain,11248.93,10687.91,10662.38,India Data Portal (Annavitran),simulated
+Tumakuru,2018-08-01,total_grain,11249.36,10756.5,11267.36,India Data Portal (Annavitran),simulated
+Tumakuru,2018-09-01,total_grain,11251.7,10755.970000000001,9383.28,India Data Portal (Annavitran),simulated
+Tumakuru,2018-10-01,total_grain,11279.01,10783.25,10830.11,India Data Portal (Annavitran),simulated
+Tumakuru,2019-01-01,total_grain,11262.64,10524.66,10663.02,India Data Portal (Annavitran),simulated
+Tumakuru,2019-02-01,total_grain,11324.35,10878.47,13249.24,India Data Portal (Annavitran),simulated
+Tumakuru,2019-03-01,total_grain,11358.66,10936.82,13768.25,India Data Portal (Annavitran),simulated
+Tumakuru,2019-04-01,total_grain,11424.94,10950.449999999999,11962.19,India Data Portal (Annavitran),simulated
+Tumakuru,2019-05-01,total_grain,11422.02,10883.66,11491.76,India Data Portal (Annavitran),simulated
+Tumakuru,2019-06-01,total_grain,11421.48,10778.8,12463.82,India Data Portal (Annavitran),simulated
+Tumakuru,2019-07-01,total_grain,11433.62,10983.65,10487.95,India Data Portal (Annavitran),simulated
+Tumakuru,2019-08-01,total_grain,11492.84,10987.43,10034.34,India Data Portal (Annavitran),simulated
+Tumakuru,2019-09-01,total_grain,11526.83,10648.99,10446.41,India Data Portal (Annavitran),simulated
+Tumakuru,2019-10-01,total_grain,11556.48,10666.12,10710.05,India Data Portal (Annavitran),simulated
+Tumakuru,2019-11-01,total_grain,11593.01,10940.17,9712.3,India Data Portal (Annavitran),simulated
+Tumakuru,2019-12-01,total_grain,11623.99,11052.13,12572.12,India Data Portal (Annavitran),simulated
+Tumakuru,2020-01-01,total_grain,11879.84,10670.54,13830.07,India Data Portal (Annavitran),simulated
+Tumakuru,2020-02-01,total_grain,11892.02,11128.39,8902.67,India Data Portal (Annavitran),simulated
+Tumakuru,2020-03-01,total_grain,11903.44,11140.01,12514.13,India Data Portal (Annavitran),simulated
+Tumakuru,2020-04-01,total_grain,14365.54,15557.43,12035.8,India Data Portal (Annavitran),simulated
+Tumakuru,2020-06-01,total_grain,13148.53,12503.82,18380.66,India Data Portal (Annavitran),simulated
+Tumakuru,2020-07-01,total_grain,13160.98,12739.53,13975.16,India Data Portal (Annavitran),simulated
+Tumakuru,2020-08-01,total_grain,13177.43,12461.81,10935.0,India Data Portal (Annavitran),simulated
+Tumakuru,2020-09-01,total_grain,13148.94,12405.28,11125.53,India Data Portal (Annavitran),simulated
+Tumakuru,2020-10-01,total_grain,13163.67,13242.75,13959.61,India Data Portal (Annavitran),simulated
+Tumakuru,2020-11-01,total_grain,11339.84,9929.15,17284.18,India Data Portal (Annavitran),simulated
+Tumakuru,2020-12-01,total_grain,11328.26,11197.21,7355.03,India Data Portal (Annavitran),simulated
+Tumakuru,2021-01-01,total_grain,11353.33,11195.33,13237.69,India Data Portal (Annavitran),simulated
+Tumakuru,2021-02-01,total_grain,11359.68,10079.4,14936.05,India Data Portal (Annavitran),simulated
+Tumakuru,2021-03-01,total_grain,11370.13,10548.34,11011.29,India Data Portal (Annavitran),simulated
+Tumakuru,2021-04-01,total_grain,11377.64,10593.87,12858.81,India Data Portal (Annavitran),simulated
+Tumakuru,2021-05-01,total_grain,11399.58,10927.09,10524.45,India Data Portal (Annavitran),simulated
+Tumakuru,2021-06-01,total_grain,11306.68,10946.63,12003.56,India Data Portal (Annavitran),simulated
+Tumakuru,2021-07-01,total_grain,11312.91,10922.9,9066.39,India Data Portal (Annavitran),simulated
+Tumakuru,2021-08-01,total_grain,11301.96,10897.49,7624.38,India Data Portal (Annavitran),simulated
+Tumakuru,2021-09-01,total_grain,11294.29,10879.0,14054.47,India Data Portal (Annavitran),simulated
+Tumakuru,2021-10-01,total_grain,11269.65,10795.47,10255.64,India Data Portal (Annavitran),simulated
+Tumakuru,2021-11-01,total_grain,11199.21,10595.05,11205.75,India Data Portal (Annavitran),simulated
+Tumakuru,2021-12-01,total_grain,9894.21,9543.54,9222.36,India Data Portal (Annavitran),simulated
+Tumakuru,2022-01-01,total_grain,9979.3,9698.2,8266.67,India Data Portal (Annavitran),simulated
+Tumakuru,2022-02-01,total_grain,9993.16,9672.37,10558.52,India Data Portal (Annavitran),simulated
+Tumakuru,2022-03-01,total_grain,10036.54,9719.55,9562.84,India Data Portal (Annavitran),simulated
+Tumakuru,2022-04-01,total_grain,10056.11,9649.97,11547.16,India Data Portal (Annavitran),simulated
+Tumakuru,2022-05-01,total_grain,10069.41,9708.08,11594.02,India Data Portal (Annavitran),simulated
+Tumakuru,2022-06-01,total_grain,10080.05,9706.32,11433.72,India Data Portal (Annavitran),simulated
+Tumakuru,2022-07-01,total_grain,10134.91,9755.25,11287.95,India Data Portal (Annavitran),simulated
+Tumakuru,2022-08-01,total_grain,10126.8,9725.38,13696.35,India Data Portal (Annavitran),simulated
+Tumakuru,2022-09-01,total_grain,10102.61,9711.17,9023.53,India Data Portal (Annavitran),simulated
+Tumakuru,2022-10-01,total_grain,10056.2,9628.86,10780.48,India Data Portal (Annavitran),simulated
+Tumakuru,2022-11-01,total_grain,10059.2,9686.8,12747.5,India Data Portal (Annavitran),simulated
+Tumakuru,2022-12-01,total_grain,10094.53,9731.22,13054.1,India Data Portal (Annavitran),simulated
+Tumakuru,2023-01-01,total_grain,10096.05,9653.08,8408.58,India Data Portal (Annavitran),simulated
+Tumakuru,2023-02-01,total_grain,10089.3,9667.54,10268.72,India Data Portal (Annavitran),simulated
+Tumakuru,2023-03-01,total_grain,10088.18,9683.0,13190.99,India Data Portal (Annavitran),simulated
+Tumakuru,2023-04-01,total_grain,10077.72,9626.67,11730.51,India Data Portal (Annavitran),simulated
+Tumakuru,2023-05-01,total_grain,10085.32,9676.11,11120.22,India Data Portal (Annavitran),simulated
+Udupi,2018-01-01,total_grain,4878.43,3154.68,5126.82,India Data Portal (Annavitran),simulated
+Udupi,2018-02-01,total_grain,4907.79,3818.53,3696.9,India Data Portal (Annavitran),simulated
+Udupi,2018-03-01,total_grain,4933.6,4363.2300000000005,4103.29,India Data Portal (Annavitran),simulated
+Udupi,2018-04-01,total_grain,5129.31,4664.91,4853.38,India Data Portal (Annavitran),simulated
+Udupi,2018-05-01,total_grain,4005.22,3505.68,5290.7,India Data Portal (Annavitran),simulated
+Udupi,2018-06-01,total_grain,4005.84,3801.3,3498.48,India Data Portal (Annavitran),simulated
+Udupi,2018-07-01,total_grain,4004.29,3869.74,4621.56,India Data Portal (Annavitran),simulated
+Udupi,2018-08-01,total_grain,4003.19,3822.96,6364.04,India Data Portal (Annavitran),simulated
+Udupi,2018-09-01,total_grain,4004.25,3877.36,3058.91,India Data Portal (Annavitran),simulated
+Udupi,2018-10-01,total_grain,4010.36,3819.98,4568.78,India Data Portal (Annavitran),simulated
+Udupi,2019-01-01,total_grain,4099.43,3794.17,3755.67,India Data Portal (Annavitran),simulated
+Udupi,2019-02-01,total_grain,4113.87,3970.31,4643.81,India Data Portal (Annavitran),simulated
+Udupi,2019-03-01,total_grain,4133.14,4028.09,4480.02,India Data Portal (Annavitran),simulated
+Udupi,2019-04-01,total_grain,4139.96,3904.41,5063.85,India Data Portal (Annavitran),simulated
+Udupi,2019-05-01,total_grain,4132.06,3943.5699999999997,5199.08,India Data Portal (Annavitran),simulated
+Udupi,2019-06-01,total_grain,4133.18,3960.5499999999997,4553.39,India Data Portal (Annavitran),simulated
+Udupi,2019-07-01,total_grain,4128.54,3821.65,5242.85,India Data Portal (Annavitran),simulated
+Udupi,2019-11-01,total_grain,4214.71,3905.38,2667.61,India Data Portal (Annavitran),simulated
+Udupi,2019-12-01,total_grain,4214.96,3863.98,5492.06,India Data Portal (Annavitran),simulated
+Udupi,2020-01-01,total_grain,4215.35,3059.11,4588.52,India Data Portal (Annavitran),simulated
+Udupi,2020-02-01,total_grain,4206.85,3775.3599999999997,4019.71,India Data Portal (Annavitran),simulated
+Udupi,2020-03-01,total_grain,4235.53,3606.32,3399.42,India Data Portal (Annavitran),simulated
+Udupi,2020-04-01,total_grain,4887.79,5038.12,3499.79,India Data Portal (Annavitran),simulated
+Udupi,2020-06-01,total_grain,4600.52,4323.26,5775.04,India Data Portal (Annavitran),simulated
+Udupi,2020-07-01,total_grain,4601.67,5030.35,4828.79,India Data Portal (Annavitran),simulated
+Udupi,2020-08-01,total_grain,4618.8,5012.83,5890.3,India Data Portal (Annavitran),simulated
+Udupi,2020-09-01,total_grain,4623.17,5026.25,6592.94,India Data Portal (Annavitran),simulated
+Udupi,2020-10-01,total_grain,4630.13,5070.780000000001,4032.36,India Data Portal (Annavitran),simulated
+Udupi,2020-11-01,total_grain,4052.26,3537.38,6568.12,India Data Portal (Annavitran),simulated
+Udupi,2020-12-01,total_grain,4026.57,3852.56,3967.14,India Data Portal (Annavitran),simulated
+Udupi,2021-01-01,total_grain,4032.61,3856.94,4173.55,India Data Portal (Annavitran),simulated
+Udupi,2021-02-01,total_grain,4024.83,3071.61,3298.45,India Data Portal (Annavitran),simulated
+Udupi,2021-03-01,total_grain,4018.89,3666.6,3718.33,India Data Portal (Annavitran),simulated
+Udupi,2021-04-01,total_grain,4032.41,3678.35,2513.31,India Data Portal (Annavitran),simulated
+Udupi,2021-05-01,total_grain,4004.07,3960.63,4549.06,India Data Portal (Annavitran),simulated
+Udupi,2021-06-01,total_grain,3957.47,3941.42,3372.16,India Data Portal (Annavitran),simulated
+Udupi,2021-07-01,total_grain,3980.07,3950.48,4452.32,India Data Portal (Annavitran),simulated
+Udupi,2021-08-01,total_grain,3969.28,3907.92,4339.8,India Data Portal (Annavitran),simulated
+Udupi,2021-09-01,total_grain,3965.01,3911.66,5199.55,India Data Portal (Annavitran),simulated
+Udupi,2021-10-01,total_grain,3960.21,3851.44,4255.27,India Data Portal (Annavitran),simulated
+Udupi,2021-11-01,total_grain,3956.6,3832.25,3832.39,India Data Portal (Annavitran),simulated
+Udupi,2021-12-01,total_grain,4087.63,3995.79,3942.66,India Data Portal (Annavitran),simulated
+Udupi,2022-01-01,total_grain,4124.47,4024.87,5390.8,India Data Portal (Annavitran),simulated
+Udupi,2022-02-01,total_grain,4119.9,3994.4,4896.39,India Data Portal (Annavitran),simulated
+Udupi,2022-03-01,total_grain,4136.12,4076.27,4196.46,India Data Portal (Annavitran),simulated
+Udupi,2022-04-01,total_grain,4191.15,4007.14,4391.93,India Data Portal (Annavitran),simulated
+Udupi,2022-05-01,total_grain,4187.05,4043.71,3357.62,India Data Portal (Annavitran),simulated
+Udupi,2022-06-01,total_grain,4181.95,4047.23,4811.71,India Data Portal (Annavitran),simulated
+Udupi,2022-07-01,total_grain,4178.99,4046.32,3250.87,India Data Portal (Annavitran),simulated
+Udupi,2022-08-01,total_grain,4197.67,4054.1,5079.44,India Data Portal (Annavitran),simulated
+Udupi,2022-09-01,total_grain,4202.97,3997.09,4634.45,India Data Portal (Annavitran),simulated
+Udupi,2022-10-01,total_grain,4197.73,4017.11,6194.1,India Data Portal (Annavitran),simulated
+Udupi,2022-11-01,total_grain,4199.93,4087.19,3703.68,India Data Portal (Annavitran),simulated
+Udupi,2022-12-01,total_grain,4205.2,4070.31,4502.12,India Data Portal (Annavitran),simulated
+Udupi,2023-01-01,total_grain,4209.51,4019.54,5876.27,India Data Portal (Annavitran),simulated
+Udupi,2023-02-01,total_grain,4228.46,4023.51,5363.88,India Data Portal (Annavitran),simulated
+Udupi,2023-03-01,total_grain,4203.19,4039.36,4002.11,India Data Portal (Annavitran),simulated
+Udupi,2023-04-01,total_grain,4188.33,3998.35,4686.93,India Data Portal (Annavitran),simulated
+Udupi,2023-05-01,total_grain,4190.99,4033.92,4479.59,India Data Portal (Annavitran),simulated
+Uttara Kannada,2018-01-01,total_grain,6817.68,3753.21,6778.39,India Data Portal (Annavitran),simulated
+Uttara Kannada,2018-02-01,total_grain,6888.43,5081.84,4143.25,India Data Portal (Annavitran),simulated
+Uttara Kannada,2018-03-01,total_grain,6906.15,6577.63,4229.87,India Data Portal (Annavitran),simulated
+Uttara Kannada,2018-04-01,total_grain,6995.43,6244.52,7526.93,India Data Portal (Annavitran),simulated
+Uttara Kannada,2018-05-01,total_grain,5138.46,4381.85,7499.69,India Data Portal (Annavitran),simulated
+Uttara Kannada,2018-06-01,total_grain,5123.57,4738.12,4728.3,India Data Portal (Annavitran),simulated
+Uttara Kannada,2018-07-01,total_grain,5123.3,4802.36,3929.28,India Data Portal (Annavitran),simulated
+Uttara Kannada,2018-08-01,total_grain,5221.35,4805.18,6233.15,India Data Portal (Annavitran),simulated
+Uttara Kannada,2018-09-01,total_grain,5114.82,4591.63,5697.09,India Data Portal (Annavitran),simulated
+Uttara Kannada,2018-10-01,total_grain,5112.81,4440.99,4542.58,India Data Portal (Annavitran),simulated
+Uttara Kannada,2019-01-01,total_grain,5254.83,4532.55,4749.6,India Data Portal (Annavitran),simulated
+Uttara Kannada,2019-02-01,total_grain,5283.88,4896.2699999999995,3852.12,India Data Portal (Annavitran),simulated
+Uttara Kannada,2019-03-01,total_grain,5316.27,5058.94,4580.1,India Data Portal (Annavitran),simulated
+Uttara Kannada,2019-04-01,total_grain,5346.67,4766.889999999999,5176.28,India Data Portal (Annavitran),simulated
+Uttara Kannada,2019-05-01,total_grain,5352.44,5060.570000000001,6392.95,India Data Portal (Annavitran),simulated
+Uttara Kannada,2019-06-01,total_grain,5352.1,4765.79,5085.31,India Data Portal (Annavitran),simulated
+Uttara Kannada,2019-07-01,total_grain,5358.93,4791.61,5886.89,India Data Portal (Annavitran),simulated
+Uttara Kannada,2019-11-01,total_grain,5442.65,4953.92,4902.31,India Data Portal (Annavitran),simulated
+Uttara Kannada,2019-12-01,total_grain,5424.53,4928.97,5769.49,India Data Portal (Annavitran),simulated
+Uttara Kannada,2020-01-01,total_grain,5491.62,2825.41,5395.0,India Data Portal (Annavitran),simulated
+Uttara Kannada,2020-02-01,total_grain,5497.15,4913.75,3608.47,India Data Portal (Annavitran),simulated
+Uttara Kannada,2020-03-01,total_grain,5517.22,5063.1,5030.37,India Data Portal (Annavitran),simulated
+Uttara Kannada,2020-04-01,total_grain,6692.55,7162.02,4237.54,India Data Portal (Annavitran),simulated
+Uttara Kannada,2020-06-01,total_grain,6111.27,5560.93,6239.9,India Data Portal (Annavitran),simulated
+Uttara Kannada,2020-07-01,total_grain,6164.92,5800.61,5695.85,India Data Portal (Annavitran),simulated
+Uttara Kannada,2020-08-01,total_grain,6126.1,5824.09,5192.53,India Data Portal (Annavitran),simulated
+Uttara Kannada,2020-09-01,total_grain,6141.92,5713.33,6953.02,India Data Portal (Annavitran),simulated
+Uttara Kannada,2020-10-01,total_grain,6141.54,5889.77,5919.93,India Data Portal (Annavitran),simulated
+Uttara Kannada,2020-11-01,total_grain,5177.33,3911.81,9114.0,India Data Portal (Annavitran),simulated
+Uttara Kannada,2020-12-01,total_grain,5174.51,4882.35,5202.19,India Data Portal (Annavitran),simulated
+Uttara Kannada,2021-01-01,total_grain,5181.22,4998.84,5647.19,India Data Portal (Annavitran),simulated
+Uttara Kannada,2021-02-01,total_grain,5182.33,3865.01,4583.78,India Data Portal (Annavitran),simulated
+Uttara Kannada,2021-03-01,total_grain,5185.06,4621.48,3985.55,India Data Portal (Annavitran),simulated
+Uttara Kannada,2021-04-01,total_grain,5189.58,4678.68,5293.7,India Data Portal (Annavitran),simulated
+Uttara Kannada,2021-05-01,total_grain,5186.24,4650.71,3281.78,India Data Portal (Annavitran),simulated
+Uttara Kannada,2021-06-01,total_grain,5157.6,4848.78,5407.05,India Data Portal (Annavitran),simulated
+Uttara Kannada,2021-07-01,total_grain,5154.29,4820.12,7091.45,India Data Portal (Annavitran),simulated
+Uttara Kannada,2021-08-01,total_grain,5146.79,4961.0199999999995,5005.12,India Data Portal (Annavitran),simulated
+Uttara Kannada,2021-09-01,total_grain,5140.44,4945.33,5788.35,India Data Portal (Annavitran),simulated
+Uttara Kannada,2021-10-01,total_grain,5132.53,4924.89,6451.11,India Data Portal (Annavitran),simulated
+Uttara Kannada,2021-11-01,total_grain,5127.92,4851.25,5370.54,India Data Portal (Annavitran),simulated
+Uttara Kannada,2021-12-01,total_grain,5439.07,5222.4800000000005,4926.09,India Data Portal (Annavitran),simulated
+Uttara Kannada,2022-01-01,total_grain,5444.26,5238.1,3709.88,India Data Portal (Annavitran),simulated
+Uttara Kannada,2022-02-01,total_grain,5455.87,5187.74,6471.04,India Data Portal (Annavitran),simulated
+Uttara Kannada,2022-03-01,total_grain,5492.47,5274.37,5704.59,India Data Portal (Annavitran),simulated
+Uttara Kannada,2022-04-01,total_grain,5425.81,5162.58,4945.87,India Data Portal (Annavitran),simulated
+Uttara Kannada,2022-05-01,total_grain,5421.12,5169.48,5899.73,India Data Portal (Annavitran),simulated
+Uttara Kannada,2022-06-01,total_grain,5432.63,5106.9800000000005,5246.7,India Data Portal (Annavitran),simulated
+Uttara Kannada,2022-07-01,total_grain,5426.49,5168.22,5234.06,India Data Portal (Annavitran),simulated
+Uttara Kannada,2022-08-01,total_grain,5432.31,5147.7699999999995,6352.43,India Data Portal (Annavitran),simulated
+Uttara Kannada,2022-09-01,total_grain,5432.4,5145.36,4525.36,India Data Portal (Annavitran),simulated
+Uttara Kannada,2022-10-01,total_grain,5447.92,5149.7,6732.79,India Data Portal (Annavitran),simulated
+Uttara Kannada,2022-11-01,total_grain,5454.31,5224.0599999999995,4472.08,India Data Portal (Annavitran),simulated
+Uttara Kannada,2022-12-01,total_grain,5471.28,5233.45,5227.79,India Data Portal (Annavitran),simulated
+Uttara Kannada,2023-01-01,total_grain,5465.75,5200.66,7672.92,India Data Portal (Annavitran),simulated
+Uttara Kannada,2023-02-01,total_grain,5467.82,5185.25,6880.08,India Data Portal (Annavitran),simulated
+Uttara Kannada,2023-03-01,total_grain,5452.63,5229.79,5898.58,India Data Portal (Annavitran),simulated
+Uttara Kannada,2023-04-01,total_grain,5425.88,5175.62,4971.99,India Data Portal (Annavitran),simulated
+Uttara Kannada,2023-05-01,total_grain,5428.23,5214.58,5303.62,India Data Portal (Annavitran),simulated
+Vijayapura,2018-01-01,total_grain,10108.76,7603.39,11390.09,India Data Portal (Annavitran),simulated
+Vijayapura,2018-02-01,total_grain,10179.69,7486.429999999999,8391.43,India Data Portal (Annavitran),simulated
+Vijayapura,2018-03-01,total_grain,10265.36,8936.539999999999,8343.25,India Data Portal (Annavitran),simulated
+Vijayapura,2018-04-01,total_grain,10468.55,8750.539999999999,9664.09,India Data Portal (Annavitran),simulated
+Vijayapura,2018-05-01,total_grain,7893.2,6536.12,7529.35,India Data Portal (Annavitran),simulated
+Vijayapura,2018-06-01,total_grain,7893.17,6907.09,6712.78,India Data Portal (Annavitran),simulated
+Vijayapura,2018-07-01,total_grain,7893.02,7014.66,8873.07,India Data Portal (Annavitran),simulated
+Vijayapura,2018-08-01,total_grain,8331.36,7419.650000000001,6128.71,India Data Portal (Annavitran),simulated
+Vijayapura,2018-09-01,total_grain,7911.66,7001.26,8056.85,India Data Portal (Annavitran),simulated
+Vijayapura,2018-10-01,total_grain,7930.92,7100.400000000001,6808.34,India Data Portal (Annavitran),simulated
+Vijayapura,2019-01-01,total_grain,8277.56,7117.9800000000005,8094.76,India Data Portal (Annavitran),simulated
+Vijayapura,2019-02-01,total_grain,8430.09,7403.01,7474.21,India Data Portal (Annavitran),simulated
+Vijayapura,2019-03-01,total_grain,8539.6,7562.38,10260.06,India Data Portal (Annavitran),simulated
+Vijayapura,2019-04-01,total_grain,8660.54,7331.639999999999,9159.44,India Data Portal (Annavitran),simulated
+Vijayapura,2019-05-01,total_grain,8625.28,7395.81,6480.26,India Data Portal (Annavitran),simulated
+Vijayapura,2019-06-01,total_grain,8617.82,7485.94,9176.88,India Data Portal (Annavitran),simulated
+Vijayapura,2019-07-01,total_grain,8630.1,7596.18,7340.43,India Data Portal (Annavitran),simulated
+Vijayapura,2019-11-01,total_grain,8917.12,7755.8,7718.79,India Data Portal (Annavitran),simulated
+Vijayapura,2019-12-01,total_grain,8980.55,7802.849999999999,9124.6,India Data Portal (Annavitran),simulated
+Vijayapura,2020-01-01,total_grain,9106.26,6305.6,8048.53,India Data Portal (Annavitran),simulated
+Vijayapura,2020-02-01,total_grain,9107.13,7660.360000000001,8075.67,India Data Portal (Annavitran),simulated
+Vijayapura,2020-03-01,total_grain,9176.65,7602.320000000001,7511.66,India Data Portal (Annavitran),simulated
+Vijayapura,2020-04-01,total_grain,11053.71,11429.66,7667.62,India Data Portal (Annavitran),simulated
+Vijayapura,2020-06-01,total_grain,10122.93,9065.23,11450.84,India Data Portal (Annavitran),simulated
+Vijayapura,2020-07-01,total_grain,10137.16,9794.34,9230.08,India Data Portal (Annavitran),simulated
+Vijayapura,2020-08-01,total_grain,10061.13,9846.980000000001,12907.51,India Data Portal (Annavitran),simulated
+Vijayapura,2020-09-01,total_grain,10060.0,9776.65,12143.13,India Data Portal (Annavitran),simulated
+Vijayapura,2020-10-01,total_grain,10083.55,9795.480000000001,13959.0,India Data Portal (Annavitran),simulated
+Vijayapura,2020-11-01,total_grain,8522.94,7180.96,14969.22,India Data Portal (Annavitran),simulated
+Vijayapura,2020-12-01,total_grain,8489.5,7824.139999999999,7788.26,India Data Portal (Annavitran),simulated
+Vijayapura,2021-01-01,total_grain,8476.95,7902.87,8862.21,India Data Portal (Annavitran),simulated
+Vijayapura,2021-02-01,total_grain,8479.02,6978.03,7178.05,India Data Portal (Annavitran),simulated
+Vijayapura,2021-03-01,total_grain,8493.84,7361.219999999999,6838.69,India Data Portal (Annavitran),simulated
+Vijayapura,2021-04-01,total_grain,8510.09,7580.86,7409.69,India Data Portal (Annavitran),simulated
+Vijayapura,2021-05-01,total_grain,8507.78,7893.27,7048.02,India Data Portal (Annavitran),simulated
+Vijayapura,2021-06-01,total_grain,8504.93,8019.76,7345.95,India Data Portal (Annavitran),simulated
+Vijayapura,2021-07-01,total_grain,8503.04,8085.06,8773.85,India Data Portal (Annavitran),simulated
+Vijayapura,2021-08-01,total_grain,8548.77,8034.49,7284.56,India Data Portal (Annavitran),simulated
+Vijayapura,2021-09-01,total_grain,8492.62,8000.02,10216.52,India Data Portal (Annavitran),simulated
+Vijayapura,2021-10-01,total_grain,8453.6,7663.44,7638.45,India Data Portal (Annavitran),simulated
+Vijayapura,2021-11-01,total_grain,8121.42,7538.91,12458.63,India Data Portal (Annavitran),simulated
+Vijayapura,2021-12-01,total_grain,8559.67,7930.35,7831.05,India Data Portal (Annavitran),simulated
+Vijayapura,2022-01-01,total_grain,8566.56,7983.01,8984.79,India Data Portal (Annavitran),simulated
+Vijayapura,2022-02-01,total_grain,8597.56,7927.4,7079.64,India Data Portal (Annavitran),simulated
+Vijayapura,2022-03-01,total_grain,8667.04,8097.53,11313.16,India Data Portal (Annavitran),simulated
+Vijayapura,2022-04-01,total_grain,8736.3,8066.8,10700.97,India Data Portal (Annavitran),simulated
+Vijayapura,2022-05-01,total_grain,8669.68,8092.64,9465.94,India Data Portal (Annavitran),simulated
+Vijayapura,2022-06-01,total_grain,8695.1,8198.65,7101.9,India Data Portal (Annavitran),simulated
+Vijayapura,2022-07-01,total_grain,8616.19,8185.27,9493.38,India Data Portal (Annavitran),simulated
+Vijayapura,2022-08-01,total_grain,8537.33,8118.8,7515.24,India Data Portal (Annavitran),simulated
+Vijayapura,2022-09-01,total_grain,8537.33,8055.73,11230.12,India Data Portal (Annavitran),simulated
+Vijayapura,2022-10-01,total_grain,8590.24,8032.07,10195.78,India Data Portal (Annavitran),simulated
+Vijayapura,2022-11-01,total_grain,8614.46,8099.45,9133.9,India Data Portal (Annavitran),simulated
+Vijayapura,2022-12-01,total_grain,8639.93,8094.8,5519.39,India Data Portal (Annavitran),simulated
+Vijayapura,2023-01-01,total_grain,8684.27,7987.61,7633.28,India Data Portal (Annavitran),simulated
+Vijayapura,2023-02-01,total_grain,8661.52,7969.03,9934.97,India Data Portal (Annavitran),simulated
+Vijayapura,2023-03-01,total_grain,8624.39,8011.89,10665.1,India Data Portal (Annavitran),simulated
+Vijayapura,2023-04-01,total_grain,8689.78,8001.39,10572.9,India Data Portal (Annavitran),simulated
+Vijayapura,2023-05-01,total_grain,8699.4,8060.67,6668.66,India Data Portal (Annavitran),simulated
+Yadgir,2018-01-01,total_grain,5768.79,1010.15,7515.54,India Data Portal (Annavitran),simulated
+Yadgir,2018-02-01,total_grain,5817.92,3839.73,6505.39,India Data Portal (Annavitran),simulated
+Yadgir,2018-03-01,total_grain,5870.31,4716.93,4295.03,India Data Portal (Annavitran),simulated
+Yadgir,2018-04-01,total_grain,6019.19,4534.78,5515.47,India Data Portal (Annavitran),simulated
+Yadgir,2018-05-01,total_grain,4657.7,3600.19,4833.45,India Data Portal (Annavitran),simulated
+Yadgir,2018-06-01,total_grain,4656.46,3902.55,2831.95,India Data Portal (Annavitran),simulated
+Yadgir,2018-07-01,total_grain,4644.09,3966.06,4142.07,India Data Portal (Annavitran),simulated
+Yadgir,2018-08-01,total_grain,4888.45,4189.29,4208.33,India Data Portal (Annavitran),simulated
+Yadgir,2018-09-01,total_grain,6123.29,5240.37,4580.35,India Data Portal (Annavitran),simulated
+Yadgir,2018-10-01,total_grain,4660.28,4051.2799999999997,5337.71,India Data Portal (Annavitran),simulated
+Yadgir,2019-01-01,total_grain,4853.18,3964.65,4214.38,India Data Portal (Annavitran),simulated
+Yadgir,2019-02-01,total_grain,4873.56,4224.74,4412.07,India Data Portal (Annavitran),simulated
+Yadgir,2019-03-01,total_grain,4890.25,4229.43,5068.17,India Data Portal (Annavitran),simulated
+Yadgir,2019-04-01,total_grain,4899.2,4185.030000000001,4505.2,India Data Portal (Annavitran),simulated
+Yadgir,2019-05-01,total_grain,4888.8,4209.120000000001,4378.64,India Data Portal (Annavitran),simulated
+Yadgir,2019-06-01,total_grain,4887.18,4218.81,4784.19,India Data Portal (Annavitran),simulated
+Yadgir,2019-07-01,total_grain,4893.45,4270.45,3266.35,India Data Portal (Annavitran),simulated
+Yadgir,2019-08-01,total_grain,4940.0,4278.3,5149.59,India Data Portal (Annavitran),simulated
+Yadgir,2019-09-01,total_grain,4977.2,4390.2,4791.26,India Data Portal (Annavitran),simulated
+Yadgir,2019-10-01,total_grain,4982.19,4323.91,4948.39,India Data Portal (Annavitran),simulated
+Yadgir,2019-11-01,total_grain,4988.47,4303.0,5590.52,India Data Portal (Annavitran),simulated
+Yadgir,2019-12-01,total_grain,5002.99,4356.8,3306.83,India Data Portal (Annavitran),simulated
+Yadgir,2020-01-01,total_grain,5067.0,4149.96,3331.69,India Data Portal (Annavitran),simulated
+Yadgir,2020-02-01,total_grain,5104.46,4267.55,4852.48,India Data Portal (Annavitran),simulated
+Yadgir,2020-03-01,total_grain,5124.92,4310.0,4774.19,India Data Portal (Annavitran),simulated
+Yadgir,2020-04-01,total_grain,6093.11,6665.59,4959.22,India Data Portal (Annavitran),simulated
+Yadgir,2020-06-01,total_grain,5646.15,5192.97,6911.0,India Data Portal (Annavitran),simulated
+Yadgir,2020-07-01,total_grain,5659.55,5697.52,6437.12,India Data Portal (Annavitran),simulated
+Yadgir,2020-08-01,total_grain,5680.12,5715.21,7337.69,India Data Portal (Annavitran),simulated
+Yadgir,2020-09-01,total_grain,5687.27,5666.39,6898.93,India Data Portal (Annavitran),simulated
+Yadgir,2020-10-01,total_grain,5702.13,5713.61,6080.32,India Data Portal (Annavitran),simulated
+Yadgir,2020-11-01,total_grain,4875.12,4245.44,4231.59,India Data Portal (Annavitran),simulated
+Yadgir,2020-12-01,total_grain,4835.45,4495.67,5342.73,India Data Portal (Annavitran),simulated
+Yadgir,2021-01-01,total_grain,4836.27,4500.07,6023.8,India Data Portal (Annavitran),simulated
+Yadgir,2021-02-01,total_grain,4837.59,3973.61,5562.18,India Data Portal (Annavitran),simulated
+Yadgir,2021-03-01,total_grain,4834.11,4170.73,3821.28,India Data Portal (Annavitran),simulated
+Yadgir,2021-04-01,total_grain,4842.26,4282.75,5177.06,India Data Portal (Annavitran),simulated
+Yadgir,2021-05-01,total_grain,4850.64,4482.95,5460.06,India Data Portal (Annavitran),simulated
+Yadgir,2021-06-01,total_grain,4896.43,4483.38,6278.76,India Data Portal (Annavitran),simulated
+Yadgir,2021-07-01,total_grain,4902.9,4427.46,4314.36,India Data Portal (Annavitran),simulated
+Yadgir,2021-08-01,total_grain,4895.93,4404.03,4778.28,India Data Portal (Annavitran),simulated
+Yadgir,2021-09-01,total_grain,4841.43,4413.44,5524.9,India Data Portal (Annavitran),simulated
+Yadgir,2021-10-01,total_grain,4831.12,4374.92,4988.66,India Data Portal (Annavitran),simulated
+Yadgir,2021-11-01,total_grain,4794.98,4291.77,4020.03,India Data Portal (Annavitran),simulated
+Yadgir,2021-12-01,total_grain,4634.34,4184.65,5127.08,India Data Portal (Annavitran),simulated
+Yadgir,2022-01-01,total_grain,4665.82,4248.27,5122.68,India Data Portal (Annavitran),simulated
+Yadgir,2022-02-01,total_grain,4670.41,4230.85,4825.33,India Data Portal (Annavitran),simulated
+Yadgir,2022-03-01,total_grain,4708.09,4267.14,4905.78,India Data Portal (Annavitran),simulated
+Yadgir,2022-04-01,total_grain,4696.25,4202.83,4580.49,India Data Portal (Annavitran),simulated
+Yadgir,2022-05-01,total_grain,4674.75,4237.63,5825.5,India Data Portal (Annavitran),simulated
+Yadgir,2022-06-01,total_grain,4685.24,4238.86,4059.12,India Data Portal (Annavitran),simulated
+Yadgir,2022-07-01,total_grain,4670.4,4223.21,4299.4,India Data Portal (Annavitran),simulated
+Yadgir,2022-08-01,total_grain,4673.83,4255.98,4738.35,India Data Portal (Annavitran),simulated
+Yadgir,2022-09-01,total_grain,4747.74,4291.69,5440.04,India Data Portal (Annavitran),simulated
+Yadgir,2022-10-01,total_grain,4771.51,4280.37,3649.97,India Data Portal (Annavitran),simulated
+Yadgir,2022-11-01,total_grain,4783.21,4309.04,3784.47,India Data Portal (Annavitran),simulated
+Yadgir,2022-12-01,total_grain,4797.38,4352.86,3245.61,India Data Portal (Annavitran),simulated
+Yadgir,2023-01-01,total_grain,4806.56,4264.39,4900.82,India Data Portal (Annavitran),simulated
+Yadgir,2023-02-01,total_grain,4805.51,4283.86,3917.72,India Data Portal (Annavitran),simulated
+Yadgir,2023-03-01,total_grain,4784.99,4278.31,4501.4,India Data Portal (Annavitran),simulated
+Yadgir,2023-04-01,total_grain,4775.57,4275.47,5301.03,India Data Portal (Annavitran),simulated
+Yadgir,2023-05-01,total_grain,4780.95,4353.35,4294.81,India Data Portal (Annavitran),simulated

@@ -1,0 +1,211 @@
+district,month,commodity,risk_level,prob_high,model
+Bagalkote,2022-12-01,total_grain,Medium,0.004,Random Forest
+Bagalkote,2023-01-01,total_grain,Medium,0.051,Random Forest
+Bagalkote,2023-02-01,total_grain,Medium,0.357,Random Forest
+Bagalkote,2023-03-01,total_grain,Medium,0.008,Random Forest
+Bagalkote,2023-04-01,total_grain,Low,0.0,Random Forest
+Bagalkote,2023-05-01,total_grain,High,0.991,Random Forest
+Ballari,2022-12-01,total_grain,Low,0.0,Random Forest
+Ballari,2023-01-01,total_grain,Medium,0.006,Random Forest
+Ballari,2023-02-01,total_grain,High,0.985,Random Forest
+Ballari,2023-03-01,total_grain,Low,0.004,Random Forest
+Ballari,2023-04-01,total_grain,Low,0.199,Random Forest
+Ballari,2023-05-01,total_grain,Low,0.038,Random Forest
+Belagavi,2022-12-01,total_grain,Low,0.0,Random Forest
+Belagavi,2023-01-01,total_grain,Medium,0.004,Random Forest
+Belagavi,2023-02-01,total_grain,Medium,0.014,Random Forest
+Belagavi,2023-03-01,total_grain,Low,0.0,Random Forest
+Belagavi,2023-04-01,total_grain,Medium,0.015,Random Forest
+Belagavi,2023-05-01,total_grain,Low,0.0,Random Forest
+Bengaluru Rural,2022-12-01,total_grain,Low,0.0,Random Forest
+Bengaluru Rural,2023-01-01,total_grain,High,0.992,Random Forest
+Bengaluru Rural,2023-02-01,total_grain,High,0.98,Random Forest
+Bengaluru Rural,2023-03-01,total_grain,Low,0.0,Random Forest
+Bengaluru Rural,2023-04-01,total_grain,Low,0.0,Random Forest
+Bengaluru Rural,2023-05-01,total_grain,High,0.983,Random Forest
+Bengaluru Urban,2022-12-01,total_grain,Low,0.002,Random Forest
+Bengaluru Urban,2023-01-01,total_grain,Low,0.002,Random Forest
+Bengaluru Urban,2023-02-01,total_grain,Medium,0.013,Random Forest
+Bengaluru Urban,2023-03-01,total_grain,Low,0.001,Random Forest
+Bengaluru Urban,2023-04-01,total_grain,Low,0.009,Random Forest
+Bengaluru Urban,2023-05-01,total_grain,Low,0.007,Random Forest
+Bidar,2022-12-01,total_grain,Low,0.001,Random Forest
+Bidar,2023-01-01,total_grain,Low,0.003,Random Forest
+Bidar,2023-02-01,total_grain,Medium,0.012,Random Forest
+Bidar,2023-03-01,total_grain,High,0.993,Random Forest
+Bidar,2023-04-01,total_grain,Low,0.0,Random Forest
+Bidar,2023-05-01,total_grain,Medium,0.079,Random Forest
+Chamarajanagara,2022-12-01,total_grain,High,0.989,Random Forest
+Chamarajanagara,2023-01-01,total_grain,Low,0.003,Random Forest
+Chamarajanagara,2023-02-01,total_grain,Medium,0.188,Random Forest
+Chamarajanagara,2023-03-01,total_grain,Medium,0.057,Random Forest
+Chamarajanagara,2023-04-01,total_grain,High,0.987,Random Forest
+Chamarajanagara,2023-05-01,total_grain,Medium,0.384,Random Forest
+Chikkaballapura,2022-12-01,total_grain,High,1.0,Random Forest
+Chikkaballapura,2023-01-01,total_grain,Medium,0.012,Random Forest
+Chikkaballapura,2023-02-01,total_grain,High,0.979,Random Forest
+Chikkaballapura,2023-03-01,total_grain,High,0.989,Random Forest
+Chikkaballapura,2023-04-01,total_grain,Low,0.0,Random Forest
+Chikkaballapura,2023-05-01,total_grain,Low,0.003,Random Forest
+Chikkamagaluru,2022-12-01,total_grain,High,0.985,Random Forest
+Chikkamagaluru,2023-01-01,total_grain,High,0.992,Random Forest
+Chikkamagaluru,2023-02-01,total_grain,High,0.989,Random Forest
+Chikkamagaluru,2023-03-01,total_grain,High,0.983,Random Forest
+Chikkamagaluru,2023-04-01,total_grain,Medium,0.007,Random Forest
+Chikkamagaluru,2023-05-01,total_grain,Medium,0.022,Random Forest
+Chitradurga,2022-12-01,total_grain,Low,0.0,Random Forest
+Chitradurga,2023-01-01,total_grain,Medium,0.025,Random Forest
+Chitradurga,2023-02-01,total_grain,Medium,0.005,Random Forest
+Chitradurga,2023-03-01,total_grain,Medium,0.004,Random Forest
+Chitradurga,2023-04-01,total_grain,Medium,0.155,Random Forest
+Chitradurga,2023-05-01,total_grain,Low,0.011,Random Forest
+Dakshina Kannada,2022-12-01,total_grain,Medium,0.011,Random Forest
+Dakshina Kannada,2023-01-01,total_grain,Low,0.0,Random Forest
+Dakshina Kannada,2023-02-01,total_grain,Low,0.0,Random Forest
+Dakshina Kannada,2023-03-01,total_grain,Low,0.002,Random Forest
+Dakshina Kannada,2023-04-01,total_grain,Medium,0.041,Random Forest
+Dakshina Kannada,2023-05-01,total_grain,Medium,0.159,Random Forest
+Davangere,2022-12-01,total_grain,High,0.991,Random Forest
+Davangere,2023-01-01,total_grain,High,0.993,Random Forest
+Davangere,2023-02-01,total_grain,Medium,0.004,Random Forest
+Davangere,2023-03-01,total_grain,Low,0.0,Random Forest
+Davangere,2023-04-01,total_grain,Low,0.0,Random Forest
+Davangere,2023-05-01,total_grain,Low,0.002,Random Forest
+Dharwad,2022-12-01,total_grain,Medium,0.001,Random Forest
+Dharwad,2023-01-01,total_grain,Medium,0.003,Random Forest
+Dharwad,2023-02-01,total_grain,Low,0.001,Random Forest
+Dharwad,2023-03-01,total_grain,Low,0.0,Random Forest
+Dharwad,2023-04-01,total_grain,Medium,0.001,Random Forest
+Dharwad,2023-05-01,total_grain,High,0.999,Random Forest
+Gadag,2022-12-01,total_grain,Medium,0.003,Random Forest
+Gadag,2023-01-01,total_grain,Medium,0.003,Random Forest
+Gadag,2023-02-01,total_grain,High,0.725,Random Forest
+Gadag,2023-03-01,total_grain,Low,0.0,Random Forest
+Gadag,2023-04-01,total_grain,High,0.986,Random Forest
+Gadag,2023-05-01,total_grain,Medium,0.016,Random Forest
+Hassan,2022-12-01,total_grain,Medium,0.001,Random Forest
+Hassan,2023-01-01,total_grain,Medium,0.079,Random Forest
+Hassan,2023-02-01,total_grain,Medium,0.009,Random Forest
+Hassan,2023-03-01,total_grain,Low,0.0,Random Forest
+Hassan,2023-04-01,total_grain,Medium,0.002,Random Forest
+Hassan,2023-05-01,total_grain,Medium,0.03,Random Forest
+Haveri,2022-12-01,total_grain,Low,0.004,Random Forest
+Haveri,2023-01-01,total_grain,Low,0.001,Random Forest
+Haveri,2023-02-01,total_grain,High,0.973,Random Forest
+Haveri,2023-03-01,total_grain,Medium,0.002,Random Forest
+Haveri,2023-04-01,total_grain,Low,0.0,Random Forest
+Haveri,2023-05-01,total_grain,Medium,0.008,Random Forest
+Kalaburagi,2022-12-01,total_grain,Low,0.0,Random Forest
+Kalaburagi,2023-01-01,total_grain,Medium,0.003,Random Forest
+Kalaburagi,2023-02-01,total_grain,High,0.979,Random Forest
+Kalaburagi,2023-03-01,total_grain,High,0.988,Random Forest
+Kalaburagi,2023-04-01,total_grain,Medium,0.071,Random Forest
+Kalaburagi,2023-05-01,total_grain,Low,0.001,Random Forest
+Kodagu,2022-12-01,total_grain,High,0.971,Random Forest
+Kodagu,2023-01-01,total_grain,Low,0.0,Random Forest
+Kodagu,2023-02-01,total_grain,High,0.975,Random Forest
+Kodagu,2023-03-01,total_grain,High,0.978,Random Forest
+Kodagu,2023-04-01,total_grain,Low,0.005,Random Forest
+Kodagu,2023-05-01,total_grain,Low,0.004,Random Forest
+Kolar,2022-12-01,total_grain,Low,0.0,Random Forest
+Kolar,2023-01-01,total_grain,Medium,0.015,Random Forest
+Kolar,2023-02-01,total_grain,Medium,0.032,Random Forest
+Kolar,2023-03-01,total_grain,High,0.988,Random Forest
+Kolar,2023-04-01,total_grain,High,0.982,Random Forest
+Kolar,2023-05-01,total_grain,Medium,0.012,Random Forest
+Koppal,2022-12-01,total_grain,Medium,0.159,Random Forest
+Koppal,2023-01-01,total_grain,High,0.998,Random Forest
+Koppal,2023-02-01,total_grain,High,0.972,Random Forest
+Koppal,2023-03-01,total_grain,Medium,0.002,Random Forest
+Koppal,2023-04-01,total_grain,Medium,0.003,Random Forest
+Koppal,2023-05-01,total_grain,High,0.994,Random Forest
+Mandya,2022-12-01,total_grain,Medium,0.003,Random Forest
+Mandya,2023-01-01,total_grain,Medium,0.022,Random Forest
+Mandya,2023-02-01,total_grain,Medium,0.025,Random Forest
+Mandya,2023-03-01,total_grain,High,0.985,Random Forest
+Mandya,2023-04-01,total_grain,Medium,0.0,Random Forest
+Mandya,2023-05-01,total_grain,Low,0.0,Random Forest
+Mysuru,2022-12-01,total_grain,Medium,0.002,Random Forest
+Mysuru,2023-01-01,total_grain,Low,0.0,Random Forest
+Mysuru,2023-02-01,total_grain,High,0.983,Random Forest
+Mysuru,2023-03-01,total_grain,Medium,0.005,Random Forest
+Mysuru,2023-04-01,total_grain,Low,0.0,Random Forest
+Mysuru,2023-05-01,total_grain,Low,0.009,Random Forest
+Raichur,2022-12-01,total_grain,Low,0.001,Random Forest
+Raichur,2023-01-01,total_grain,Low,0.001,Random Forest
+Raichur,2023-02-01,total_grain,High,0.974,Random Forest
+Raichur,2023-03-01,total_grain,Low,0.0,Random Forest
+Raichur,2023-04-01,total_grain,Low,0.003,Random Forest
+Raichur,2023-05-01,total_grain,Low,0.007,Random Forest
+Ramanagara,2022-12-01,total_grain,Low,0.0,Random Forest
+Ramanagara,2023-01-01,total_grain,High,0.999,Random Forest
+Ramanagara,2023-02-01,total_grain,Medium,0.013,Random Forest
+Ramanagara,2023-03-01,total_grain,Low,0.0,Random Forest
+Ramanagara,2023-04-01,total_grain,Low,0.009,Random Forest
+Ramanagara,2023-05-01,total_grain,Low,0.0,Random Forest
+Shivamogga,2022-12-01,total_grain,Low,0.0,Random Forest
+Shivamogga,2023-01-01,total_grain,Medium,0.001,Random Forest
+Shivamogga,2023-02-01,total_grain,Low,0.003,Random Forest
+Shivamogga,2023-03-01,total_grain,Medium,0.003,Random Forest
+Shivamogga,2023-04-01,total_grain,Medium,0.002,Random Forest
+Shivamogga,2023-05-01,total_grain,Low,0.003,Random Forest
+Tumakuru,2022-12-01,total_grain,Low,0.0,Random Forest
+Tumakuru,2023-01-01,total_grain,High,0.986,Random Forest
+Tumakuru,2023-02-01,total_grain,Medium,0.002,Random Forest
+Tumakuru,2023-03-01,total_grain,Low,0.0,Random Forest
+Tumakuru,2023-04-01,total_grain,Low,0.0,Random Forest
+Tumakuru,2023-05-01,total_grain,Medium,0.006,Random Forest
+Udupi,2022-12-01,total_grain,Medium,0.01,Random Forest
+Udupi,2023-01-01,total_grain,Low,0.004,Random Forest
+Udupi,2023-02-01,total_grain,Low,0.006,Random Forest
+Udupi,2023-03-01,total_grain,High,0.634,Random Forest
+Udupi,2023-04-01,total_grain,Medium,0.002,Random Forest
+Udupi,2023-05-01,total_grain,Medium,0.014,Random Forest
+Uttara Kannada,2022-12-01,total_grain,High,0.678,Random Forest
+Uttara Kannada,2023-01-01,total_grain,Low,0.0,Random Forest
+Uttara Kannada,2023-02-01,total_grain,Low,0.0,Random Forest
+Uttara Kannada,2023-03-01,total_grain,Medium,0.0,Random Forest
+Uttara Kannada,2023-04-01,total_grain,High,0.989,Random Forest
+Uttara Kannada,2023-05-01,total_grain,Medium,0.139,Random Forest
+Vijayapura,2022-12-01,total_grain,High,0.988,Random Forest
+Vijayapura,2023-01-01,total_grain,High,0.996,Random Forest
+Vijayapura,2023-02-01,total_grain,Low,0.003,Random Forest
+Vijayapura,2023-03-01,total_grain,Low,0.0,Random Forest
+Vijayapura,2023-04-01,total_grain,Low,0.004,Random Forest
+Vijayapura,2023-05-01,total_grain,High,0.993,Random Forest
+Yadgir,2022-12-01,total_grain,High,0.996,Random Forest
+Yadgir,2023-01-01,total_grain,Medium,0.004,Random Forest
+Yadgir,2023-02-01,total_grain,High,0.979,Random Forest
+Yadgir,2023-03-01,total_grain,Medium,0.092,Random Forest
+Yadgir,2023-04-01,total_grain,Low,0.004,Random Forest
+Yadgir,2023-05-01,total_grain,High,0.503,Random Forest
+Bagalkote,2023-06-01,total_grain,Low,0.0,Random Forest
+Ballari,2023-06-01,total_grain,Low,0.0,Random Forest
+Belagavi,2023-06-01,total_grain,Medium,0.002,Random Forest
+Bengaluru Rural,2023-06-01,total_grain,Medium,0.004,Random Forest
+Bengaluru Urban,2023-06-01,total_grain,Medium,0.003,Random Forest
+Bidar,2023-06-01,total_grain,Medium,0.001,Random Forest
+Chamarajanagara,2023-06-01,total_grain,Medium,0.052,Random Forest
+Chikkaballapura,2023-06-01,total_grain,High,0.755,Random Forest
+Chikkamagaluru,2023-06-01,total_grain,Medium,0.0,Random Forest
+Chitradurga,2023-06-01,total_grain,Medium,0.023,Random Forest
+Dakshina Kannada,2023-06-01,total_grain,Medium,0.019,Random Forest
+Davangere,2023-06-01,total_grain,Medium,0.001,Random Forest
+Dharwad,2023-06-01,total_grain,Medium,0.0,Random Forest
+Gadag,2023-06-01,total_grain,Medium,0.06,Random Forest
+Hassan,2023-06-01,total_grain,Medium,0.0,Random Forest
+Haveri,2023-06-01,total_grain,Low,0.0,Random Forest
+Kalaburagi,2023-06-01,total_grain,High,0.991,Random Forest
+Kodagu,2023-06-01,total_grain,Low,0.002,Random Forest
+Kolar,2023-06-01,total_grain,High,0.997,Random Forest
+Koppal,2023-06-01,total_grain,Medium,0.002,Random Forest
+Mandya,2023-06-01,total_grain,High,0.998,Random Forest
+Mysuru,2023-06-01,total_grain,Medium,0.002,Random Forest
+Raichur,2023-06-01,total_grain,Medium,0.01,Random Forest
+Ramanagara,2023-06-01,total_grain,Medium,0.0,Random Forest
+Shivamogga,2023-06-01,total_grain,Medium,0.0,Random Forest
+Tumakuru,2023-06-01,total_grain,Medium,0.0,Random Forest
+Udupi,2023-06-01,total_grain,Medium,0.0,Random Forest
+Uttara Kannada,2023-06-01,total_grain,Medium,0.0,Random Forest
+Vijayapura,2023-06-01,total_grain,Medium,0.002,Random Forest
+Yadgir,2023-06-01,total_grain,Medium,0.007,Random Forest

@@ -1,0 +1,31 @@
+district,month,commodity,available_stock,stock_source
+Bagalkote,2023-06-01,total_grain,9387.59,simulated
+Ballari,2023-06-01,total_grain,6745.18,simulated
+Belagavi,2023-06-01,total_grain,20970.69,simulated
+Bengaluru Rural,2023-06-01,total_grain,4097.77,simulated
+Bengaluru Urban,2023-06-01,total_grain,17475.32,simulated
+Bidar,2023-06-01,total_grain,6739.27,simulated
+Chamarajanagara,2023-06-01,total_grain,5248.85,simulated
+Chikkaballapura,2023-06-01,total_grain,4302.23,simulated
+Chikkamagaluru,2023-06-01,total_grain,4715.09,simulated
+Chitradurga,2023-06-01,total_grain,6217.58,simulated
+Dakshina Kannada,2023-06-01,total_grain,5602.26,simulated
+Davangere,2023-06-01,total_grain,6534.1,simulated
+Dharwad,2023-06-01,total_grain,6996.28,simulated
+Gadag,2023-06-01,total_grain,4190.58,simulated
+Hassan,2023-06-01,total_grain,7783.96,simulated
+Haveri,2023-06-01,total_grain,8763.62,simulated
+Kalaburagi,2023-06-01,total_grain,8118.14,simulated
+Kodagu,2023-06-01,total_grain,2175.05,simulated
+Kolar,2023-06-01,total_grain,5121.57,simulated
+Koppal,2023-06-01,total_grain,6494.03,simulated
+Mandya,2023-06-01,total_grain,6497.07,simulated
+Mysuru,2023-06-01,total_grain,11868.8,simulated
+Raichur,2023-06-01,total_grain,8121.99,simulated
+Ramanagara,2023-06-01,total_grain,3885.63,simulated
+Shivamogga,2023-06-01,total_grain,6674.78,simulated
+Tumakuru,2023-06-01,total_grain,10458.1,simulated
+Udupi,2023-06-01,total_grain,4722.72,simulated
+Uttara Kannada,2023-06-01,total_grain,5909.11,simulated
+Vijayapura,2023-06-01,total_grain,9465.48,simulated
+Yadgir,2023-06-01,total_grain,5056.99,simulated

@@ -1,0 +1,42 @@
+# Look of the dashboard. Light is the default. Dark: menu (three dots, top right) > Dark.
+[theme]
+base = "light"
+font = "sans-serif"
+baseFontSize = 15
+baseRadius = "6px"
+showWidgetBorder = true
+headingFontSizes = ["1.7rem", "1.25rem", "1.05rem"]
+headingFontWeights = 600
+metricValueFontSize = "1.7rem"
+metricValueFontWeight = 600
+
+[theme.light]
+primaryColor = "#1f5c4a"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f7f6"
+textColor = "#1c2723"
+borderColor = "#dde3e0"
+dataframeHeaderBackgroundColor = "#f5f7f6"
+blueBackgroundColor = "#edf3f0"
+blueTextColor = "#1f4a3c"
+
+[theme.light.sidebar]
+backgroundColor = "#f5f7f6"
+secondaryBackgroundColor = "#ffffff"
+
+[theme.dark]
+primaryColor = "#6fb39c"
+backgroundColor = "#161b19"
+secondaryBackgroundColor = "#1f2623"
+textColor = "#e4e9e6"
+borderColor = "#343d39"
+dataframeHeaderBackgroundColor = "#1f2623"
+blueBackgroundColor = "#22302b"
+blueTextColor = "#c3dcd2"
+
+[theme.dark.sidebar]
+backgroundColor = "#1b211f"
+secondaryBackgroundColor = "#262e2b"
+
+[browser]
+gatherUsageStats = false

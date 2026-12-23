@@ -1,0 +1,364 @@
+"""Member 4: dashboard. It loads what Members 1, 2 and 3 saved and never trains a model.
+
+Run  : python -m streamlit run app.py
+Look : colours and fonts are in .streamlit/config.toml. Light and dark mode: menu at the top right.
+"""
+import joblib
+import pandas as pd
+import plotly.graph_objects as go
+import streamlit as st
+
+from contract import RISK_LEVELS, load
+from risk import build_features
+
+KEYS = ["district", "month", "commodity"]
+SAFE_COVER = 1.2                                    # above this, contract.py calls the risk Low
+RISK_POINTS = {"High": 2, "Medium": 1, "Low": 0}
+LOW_GROUP = "Least food given out"
+
+st.set_page_config(page_title="AnnaSuraksha", page_icon=":material/grain:", layout="wide")
+
+# One set of chart colours for each mode, so everything stays readable
+DARK = st.context.theme.type == "dark"
+if DARK:
+    GREEN, OCHRE, MUTED, GRID, TEXT = "#6fb39c", "#d9a55b", "#8b9691", "#2c3431", "#e4e9e6"
+    RISK = {"High": "#e08a80", "Medium": "#d9a55b", "Low": "#6fb39c"}
+    RISK_FILL = {"High": "#4a2a27", "Medium": "#463a23", "Low": "#21392f"}
+    RISK_TEXT = {"High": "#f0b3ab", "Medium": "#ecc98f", "Low": "#a5d3c3"}
+else:
+    GREEN, OCHRE, MUTED, GRID, TEXT = "#1f5c4a", "#c0812b", "#8a9691", "#e6ebe8", "#1c2723"
+    RISK = {"High": "#b3392c", "Medium": "#c0812b", "Low": "#2f7d64"}
+    RISK_FILL = {"High": "#f8e3e0", "Medium": "#f8edda", "Low": "#e0efe9"}
+    RISK_TEXT = {"High": "#8f2a20", "Medium": "#7a4f12", "Low": "#1f5c4a"}
+GROUP_COLOUR = {LOW_GROUP: OCHRE, "Large districts": GREEN, "Typical districts": MUTED}
+
+
+# ---------- Data ----------
+
+@st.cache_data
+def read_files():
+    """Read and check every file. Raises an error with a clear message if something is wrong."""
+    processed = load("data/processed.csv", "processed")
+    forecast = load("outputs/forecast.csv", "forecast")
+    risk = load("outputs/risk.csv", "risk")
+    clusters = load("outputs/clusters.csv", "clusters")
+    profile = pd.read_csv("outputs/cluster_profile.csv")
+    next_stock = pd.read_csv("data/next_month_stock.csv", parse_dates=["month"])
+
+    stock = pd.concat([processed[KEYS + ["available_stock"]], next_stock[KEYS + ["available_stock"]]])
+    table = (forecast.merge(risk.drop(columns="model"), on=KEYS)
+             .merge(stock, on=KEYS)
+             .merge(clusters, on="district")
+             .merge(profile[["district", "share_given"]], on="district"))
+    if len(table) != len(forecast):
+        raise ValueError("The output files do not match each other. Run all the scripts again, in order.")
+
+    # Priority rule. Every step is visible in the table.
+    table["cover"] = table["available_stock"] / table["forecast_qty"]
+    table["extra_needed"] = (SAFE_COVER * table["forecast_qty"] - table["available_stock"]).clip(lower=0)
+    table["points"] = table["risk_level"].map(RISK_POINTS) + (table["cluster_name"] == LOW_GROUP)
+    table["why"] = table["risk_level"] + " risk"
+    table.loc[table["cluster_name"] == LOW_GROUP, "why"] += ", low share given out"
+    table = table.sort_values(["month", "points", "extra_needed"], ascending=[True, False, False])
+    table["priority"] = table.groupby("month").cumcount() + 1
+    return processed, table, profile
+
+
+try:
+    processed, table, profile = read_files()
+except FileNotFoundError as error:
+    st.error(f"File not found: {error.filename}. Run the scripts in the README first.")
+    st.stop()
+except ValueError as error:
+    st.error(f"A file has a problem. {error}")
+    st.stop()
+
+MONTHS = sorted(table["month"].unique(), reverse=True)
+DISTRICTS = sorted(table["district"].unique())
+
+
+# ---------- Shared parts ----------
+
+def show(fig, height, key, **options):
+    """Give every chart the same quiet look."""
+    fig.update_layout(height=height, margin=dict(l=0, r=10, t=30, b=0), font_color=TEXT,
+                      paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
+                      legend=dict(orientation="h", y=1.0, yanchor="bottom", x=0, title_text=""))
+    fig.update_xaxes(gridcolor=GRID, zeroline=False)
+    fig.update_yaxes(gridcolor=GRID, zeroline=False)
+    return st.plotly_chart(fig, key=key, config={"displaylogo": False,
+                           "modeBarButtonsToRemove": ["select2d", "lasso2d", "autoScale2d"]}, **options)
+
+
+def header(title, text):
+    st.title(title)
+    st.caption(text)
+
+
+def month_name(m):
+    return f"{m:%B %Y}" + (" (forecast)" if m == MONTHS[0] else " (test month)")
+
+
+def risk_style(value):
+    return f"background-color: {RISK_FILL[value]}; color: {RISK_TEXT[value]}; font-weight: 600"
+
+
+# ---------- Pages ----------
+
+def overview():
+    header("AnnaSuraksha: district overview", "Which districts to check first, and how much extra grain they may need.")
+    st.info("**Stock is simulated**, so risk levels show how the tool works and are not real shortages. "
+            "Grain given out and allocation are real records, up to May 2023. A person should check before acting.",
+            icon=":material/info:")
+
+    a, b, c = st.columns([1, 1, 1])
+    month = a.selectbox("Month", MONTHS, format_func=month_name)
+    levels = b.multiselect("Risk level", RISK_LEVELS, placeholder="All levels")
+    groups = c.multiselect("District group", sorted(table["cluster_name"].unique()), placeholder="All groups")
+    now = table[table["month"] == month]
+    if levels:
+        now = now[now["risk_level"].isin(levels)]
+    if groups:
+        now = now[now["cluster_name"].isin(groups)]
+    if now.empty:
+        st.warning("No district matches these filters. Remove one to see results.")
+        return
+
+    a, b, c, d = st.columns(4)
+    a.metric("Districts at high risk", f"{(now['risk_level'] == 'High').sum()} of {len(now)}", border=True)
+    b.metric("Forecast demand", f"{now['forecast_qty'].sum():,.0f} t", border=True)
+    c.metric("Stock, simulated", f"{now['available_stock'].sum():,.0f} t", border=True)
+    d.metric("Extra needed", f"{now['extra_needed'].sum():,.0f} t", border=True,
+             help=f"Grain needed so that every district has at least {SAFE_COVER:g} times its forecast demand.")
+
+    left, right = st.columns([3, 2])
+    with left.container(border=True):
+        st.subheader("Stock compared with demand")
+        top = now.head(15).iloc[::-1]                 # plotly draws from the bottom up
+        fig = go.Figure()
+        for r in top.itertuples():                    # the line between the two dots is the gap
+            fig.add_shape(type="line", y0=r.district, y1=r.district, x0=r.available_stock, x1=r.forecast_qty,
+                          line=dict(color=RISK[r.risk_level], width=3), layer="below")
+        fig.add_scatter(x=top["available_stock"], y=top["district"], mode="markers", name="Stock, simulated",
+                        marker=dict(color=GREEN, size=11), hovertemplate="%{y}<br>Stock: %{x:,.0f} t<extra></extra>")
+        fig.add_scatter(x=top["forecast_qty"], y=top["district"], mode="markers", name="Forecast demand",
+                        marker=dict(color=OCHRE, size=11, symbol="diamond"),
+                        hovertemplate="%{y}<br>Forecast demand: %{x:,.0f} t<extra></extra>")
+        fig.update_xaxes(title="Tonnes", tickformat=",")
+        fig.update_yaxes(showgrid=False)
+        show(fig, 430, "stock_demand")
+        st.caption("Top 15 by priority. The line shows the gap, coloured by risk level. "
+                   "Demand to the right of stock means stock may run out.")
+
+    with right.container(border=True):
+        st.subheader("Risk by district group")
+        counts = now.groupby(["cluster_name", "risk_level"]).size().unstack(fill_value=0)
+        fig = go.Figure([go.Bar(y=counts.index, x=counts[level], name=level, orientation="h", marker_color=RISK[level],
+                                hovertemplate="%{y}<br>" + level + " risk: %{x} districts<extra></extra>")
+                         for level in RISK_LEVELS if level in counts])
+        fig.update_layout(barmode="stack", bargap=0.45)
+        fig.update_xaxes(title="Number of districts", dtick=5)
+        show(fig, 235, "risk_groups")
+
+    with right.container(border=True):
+        st.subheader("Priority rule")
+        st.markdown(f"High risk gives 2 points, Medium 1, Low 0. A district in the group *{LOW_GROUP}* gets 1 more. "
+                    "Most points come first. Ties go to the district that needs the most extra grain.")
+
+    st.subheader("Priority list")
+    columns = ["priority", "district", "risk_level", "forecast_qty", "available_stock", "cover", "extra_needed",
+               "share_given", "why"]
+    shown = now[columns].round({"forecast_qty": 0, "available_stock": 0, "extra_needed": 0})
+    st.dataframe(shown.style.map(risk_style, subset=["risk_level"]), hide_index=True, height=420, column_config={
+        "priority": st.column_config.NumberColumn("Priority", width="small"),
+        "district": "District", "risk_level": "Risk", "why": "Reason",
+        "forecast_qty": st.column_config.NumberColumn("Forecast demand (t)", format="localized", step=1),
+        "available_stock": st.column_config.NumberColumn("Stock, simulated (t)", format="localized", step=1),
+        "cover": st.column_config.NumberColumn("Stock / demand", format="%.2f"),
+        "extra_needed": st.column_config.NumberColumn("Extra needed (t)", format="localized", step=1),
+        "share_given": st.column_config.NumberColumn("Share given out", format="%.1f%%")})
+    st.download_button("Download list as CSV", now[columns].round(2).to_csv(index=False),
+                       f"priority_{month:%Y_%m}.csv", "text/csv", icon=":material/download:")
+
+
+def district():
+    header("District detail", "History, forecast and risk for one district.")
+    name = st.selectbox("District", DISTRICTS)
+    rows = table[table["district"] == name].sort_values("month")
+    latest = rows.iloc[-1]
+
+    a, b, c, d = st.columns(4)
+    a.metric(f"Forecast, {latest['month']:%b %Y}", f"{latest['forecast_qty']:,.0f} t", border=True)
+    b.metric("Risk, on simulated stock", latest["risk_level"], border=True)
+    c.metric("Priority", f"{latest['priority']} of {len(DISTRICTS)}", border=True)
+    d.metric("Share of allocation given out", f"{latest['share_given']:.1f}%", border=True,
+             help="Real records, December 2021 to November 2022.")
+
+    with st.container(border=True):
+        st.subheader("Allocation and grain given out")
+        # asfreq leaves a gap in the line where records are missing
+        history = processed[processed["district"] == name].set_index("month")[["allocated", "distributed"]].asfreq("MS")
+        hover = "%{y:,.0f} t"
+        fig = go.Figure([
+            go.Scatter(x=history.index, y=history["allocated"], name="Allocated", hovertemplate=hover,
+                       line=dict(color=MUTED, width=1.5, dash="dot")),
+            go.Scatter(x=history.index, y=history["distributed"], name="Given out", hovertemplate=hover,
+                       line=dict(color=GREEN, width=2.5)),
+            go.Scatter(x=rows["month"], y=rows["forecast_qty"], name="Forecast", mode="markers", hovertemplate=hover,
+                       marker=dict(color=OCHRE, size=9, symbol="diamond"))])
+        fig.update_layout(hovermode="x unified")
+        fig.update_yaxes(title="Tonnes", rangemode="tozero", tickformat=",")
+        years = st.segmented_control("Period", ["1 year", "2 years", "All"], default="All", label_visibility="collapsed")
+        if years in ("1 year", "2 years"):
+            start = latest["month"] - pd.DateOffset(years=int(years[0]))
+            fig.update_xaxes(range=[start, latest["month"] + pd.DateOffset(days=20)])
+        fig.update_xaxes(hoverformat="%B %Y")
+        show(fig, 400, "history")
+        st.caption("Gaps are months with missing records. Drag across the chart to zoom, double-click to reset.")
+
+    with st.container(border=True):
+        st.subheader("How close were the forecasts?")
+        tested = rows.dropna(subset=["actual_qty"])
+        result = pd.DataFrame({"Month": tested["month"].dt.strftime("%b %Y"), "Forecast (t)": tested["forecast_qty"],
+                               "Actual (t)": tested["actual_qty"],
+                               "Difference (%)": 100 * (tested["forecast_qty"] / tested["actual_qty"] - 1)})
+        st.dataframe(result.style.format({"Forecast (t)": "{:,.0f}", "Actual (t)": "{:,.0f}", "Difference (%)": "{:+.1f}"}),
+                     hide_index=True)
+
+
+def groups():
+    header("District groups", "Districts grouped by size and by how much of their allocation was given out. Real records only.")
+    left, right = st.columns([3, 2])
+    with left.container(border=True):
+        st.subheader("Size and share given out")
+        fig = go.Figure()
+        for name, rows in profile.groupby("cluster_name"):
+            fig.add_scatter(x=rows["demand"], y=rows["share_given"], mode="markers", name=name, text=rows["district"],
+                            marker=dict(color=GROUP_COLOUR.get(name, MUTED), size=12, line=dict(width=1, color=GRID)),
+                            hovertemplate="<b>%{text}</b><br>%{x:,.0f} t a month<br>%{y:.1f}% given out<extra></extra>")
+        fig.update_xaxes(title="Tonnes given out per month", tickformat=",")
+        fig.update_yaxes(title="Share of allocation given out", ticksuffix="%")
+        show(fig, 430, "clusters")
+        st.caption("Click a name in the legend to hide or show a group.")
+    with right.container(border=True):
+        st.subheader("What each group looks like")
+        for name, rows in profile.groupby("cluster_name"):
+            st.markdown(f"**{name}** ({len(rows)} districts)  \n{rows['demand'].mean():,.0f} t a month on average, "
+                        f"{rows['share_given'].mean():.1f}% given out")
+            st.caption(", ".join(rows["district"]))
+    with st.container(border=True):
+        st.subheader("Grain allocated but not given out")
+        rows = profile.sort_values("not_given_out", ascending=False)
+        fig = go.Figure(go.Bar(x=rows["district"], y=rows["not_given_out"],
+                               marker_color=[GROUP_COLOUR.get(n, MUTED) for n in rows["cluster_name"]],
+                               customdata=rows["cluster_name"],
+                               hovertemplate="<b>%{x}</b><br>%{y:,.0f} t a month<br>%{customdata}<extra></extra>"))
+        fig.update_yaxes(title="Tonnes per month", tickformat=",")
+        fig.update_xaxes(tickangle=-45)
+        show(fig, 360, "not_given")
+        st.caption("Same colours as above. This does not prove that people went without food: some families may not have collected.")
+
+
+def scenario():
+    header("Try your own numbers", f"Change the inputs for {MONTHS[0]:%B %Y} and see what the saved models say.")
+    left, right = st.columns([2, 3])
+    with left.container(border=True):
+        st.subheader("Inputs")
+        name = st.selectbox("District", DISTRICTS)
+        past = processed[processed["district"] == name].sort_values("month")
+        planned = table[(table["district"] == name) & (table["month"] == MONTHS[0])].iloc[0]
+        alloc = st.number_input("Allocation (tonnes)", min_value=1.0, step=100.0, format="%.0f",
+                                value=float(round(past["allocated"].iloc[-1])), key=f"alloc_{name}")
+        stock = st.number_input("Stock at the start of the month (tonnes)", min_value=0.0, step=100.0, format="%.0f",
+                                value=float(round(planned["available_stock"])), key=f"stock_{name}")
+        usual = past["allocated"].tail(12).median()
+        if not usual / 3 < alloc < usual * 3:
+            st.warning(f"This allocation is far from normal for {name} (about {usual:,.0f} t). Do not trust the result.")
+
+    with right.container(border=True):
+        st.subheader("Result")
+        try:
+            forecaster, classifier = joblib.load("models/forecast.joblib"), joblib.load("models/risk.joblib")
+            new = pd.DataFrame({"month": [MONTHS[0]], "allocated": [alloc], "available_stock": [stock]})
+            features = build_features(pd.concat([past, new])).tail(1)
+            demand = features["last_demand"].iloc[0] * forecaster["model"].predict(features[forecaster["features"]])[0]
+            level = classifier["model"].predict(features[classifier["features"]])[0]
+        except (FileNotFoundError, KeyError):
+            st.error("A saved model is missing or does not fit. Run forecast.py and risk.py again.")
+            return
+        x, y, z = st.columns(3)
+        x.metric("Forecast demand", f"{demand:,.0f} t")
+        y.metric("Risk", level)
+        z.metric("Stock / demand", f"{stock / demand:.2f}")
+        fig = go.Figure(go.Bar(x=[stock, demand], y=["Stock", "Forecast demand"], orientation="h", width=0.5,
+                               marker_color=[GREEN, OCHRE], hovertemplate="%{y}: %{x:,.0f} t<extra></extra>"))
+        fig.add_vline(x=SAFE_COVER * demand, line=dict(color=MUTED, dash="dash"),
+                      annotation_text=f"Safe level ({SAFE_COVER:g} x demand)", annotation_position="top")
+        fig.update_xaxes(title="Tonnes", tickformat=",", rangemode="tozero")
+        show(fig, 230, "scenario")
+        st.caption("The risk model compares stock with last month's demand and past trends, not with this forecast. "
+                   "So the two can disagree after a big allocation change.")
+
+
+def quality():
+    header("Model quality", "Models were picked on June to November 2022, then tested on December 2022 to May 2023.")
+    try:
+        demand, risk = pd.read_csv("outputs/forecast_metrics.csv"), pd.read_csv("outputs/risk_metrics.csv")
+        confusion = pd.read_csv("outputs/risk_confusion.csv", index_col="truth")
+        silhouette = pd.read_csv("outputs/cluster_metrics.csv")
+    except FileNotFoundError as error:
+        st.error(f"File not found: {error.filename}. Run the scripts in the README again.")
+        return
+
+    left, right = st.columns(2)
+    with left.container(border=True):
+        st.subheader("Demand forecast: average error in the test")
+        test = demand[demand["exam"] == "test"].iloc[::-1]
+        fig = go.Figure(go.Bar(x=test["MAE"], y=test["model"], orientation="h", width=0.5,
+                               marker_color=[GREEN, MUTED, MUTED], text=test["MAE"].round(0), textposition="outside",
+                               texttemplate="%{x:.0f} t", hovertemplate="%{y}<br>%{x:.1f} t<extra></extra>"))
+        fig.update_xaxes(title="Tonnes (lower is better)", range=[0, test["MAE"].max() * 1.2])
+        show(fig, 260, "mae")
+        st.caption("Green is our model. Most of the gain over 'same as last month' comes from one event: "
+                   "Ballari, March 2023. The simple rule does as well as the model.")
+    with right.container(border=True):
+        st.subheader("Shortage risk: test results")
+        fig = go.Figure(go.Heatmap(z=confusion.values, x=confusion.columns, y=confusion.index, showscale=False,
+                                   colorscale=[[0, "rgba(0,0,0,0)"], [1, "#2f6b58" if DARK else "#a9d3c4"]],
+                                   texttemplate="%{z}", textfont=dict(size=15, color=TEXT),
+                                   hovertemplate="%{y}, %{x}: %{z}<extra></extra>"))
+        fig.update_yaxes(autorange="reversed")
+        show(fig, 260, "confusion")
+        st.caption("Correct answers are on the diagonal. Scores are high because stock is simulated and demand is steady. "
+                   "A simple stock / last demand rule does almost as well.")
+
+    with st.expander("All scores"):
+        st.markdown("**Demand forecast** (tonnes)")
+        st.dataframe(demand.round(3), hide_index=True)
+        st.markdown("**Shortage risk**")
+        st.dataframe(risk.round(3), hide_index=True)
+        st.markdown("**District groups** (silhouette: 1 is very clear, 0 is overlapping)")
+        st.dataframe(silhouette.round(3), hide_index=True)
+
+    with st.container(border=True):
+        st.subheader("Assumptions")
+        st.markdown("""
+- **Risk levels:** stock / demand below 1.0 is High, 1.0 to 1.2 is Medium, above 1.2 is Low. The team chose these limits.
+- **Demand** means grain given out. If a shop ran out, the real need was higher.
+- **Next month's allocation** is assumed to be the same as the last known month.
+- **Months with missing records** (late 2018, August to October 2019, May 2020) are left out.
+""")
+
+
+# ---------- Menu ----------
+
+page = st.navigation([
+    st.Page(overview, title="Overview", icon=":material/dashboard:", default=True),
+    st.Page(district, title="District detail", icon=":material/location_on:"),
+    st.Page(groups, title="District groups", icon=":material/category:"),
+    st.Page(scenario, title="Try your own numbers", icon=":material/tune:"),
+    st.Page(quality, title="Model quality", icon=":material/fact_check:")])
+with st.sidebar:
+    st.markdown("**AnnaSuraksha**  \nFood shortage prediction for Karnataka")
+    st.caption("Source: Annavitran, Government of India, through India Data Portal. January 2018 to May 2023.")
+page.run()
