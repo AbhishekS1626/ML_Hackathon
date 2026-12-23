@@ -38,8 +38,11 @@ def find_broken_months(values):
     return broken
 
 
-def build_series(g):
+def build_series(g, next_alloc=None):
+    """Features for one series. next_alloc: next month's allocation, if known. Default: same as this month."""
     df = add_missing_months(g)
+    if next_alloc is not None:
+        df.loc[df.index[-1], "allocated"] = next_alloc
     df["is_broken"] = find_broken_months(df["distributed"])
 
     # Cleaned copies, used only for features. Holes take the month before. Never look forward.
