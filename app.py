@@ -12,6 +12,7 @@ from contract import RISK_LEVELS, load, risk_label, split_by_time
 from member1_preprocess import build_series
 from priority import LOW_GROUP, SAFE_COVER, add_priority
 from risk import RULE, build_features
+from transfers import plan_transfers
 
 KEYS = ["district", "month", "commodity"]
 
@@ -355,6 +356,44 @@ def scenario():
         st.caption("Risk uses stock / forecast demand. The risk model uses last month's demand and past trends.")
 
 
+def transfers():
+    header("Transfer planner", f"Which districts could send grain to others in {MONTHS[0]:%B %Y}.")
+    st.info("**Stock is simulated**, so these moves show how the tool works and are not real advice. "
+            "Distance, transport cost and storage are not included. A person must check before food is moved.",
+            icon=":material/info:")
+    level = st.radio("Bring every district up to", [1.0, SAFE_COVER], horizontal=True, format_func={
+        1.0: "Forecast demand (1.0)", SAFE_COVER: f"Safe level ({SAFE_COVER:g} x demand)"}.get)
+    now = table[table["month"] == MONTHS[0]]
+    moves, short = plan_transfers(now, level)
+    moved, missing = moves["tonnes"].sum(), short.sum()
+    gap = now["available_stock"] - level * now["forecast_qty"]
+
+    a, b, c, d = st.columns(4)
+    a.metric("Grain needed", f"{moved + missing:,.0f} t", border=True)
+    b.metric("Spare grain available", f"{gap.clip(lower=0).sum():,.0f} t", border=True,
+             help="What districts hold above the chosen level.")
+    c.metric("Covered by transfers", f"{moved:,.0f} t", border=True)
+    d.metric("New supply needed", f"{missing:,.0f} t", border=True)
+    st.caption(f"{(gap < 0).sum()} of {len(now)} districts are below the chosen level. "
+               "Transfers stop when every need is met or the spare grain runs out.")
+
+    st.subheader("Suggested moves")
+    if moves.empty:
+        st.caption("No moves to suggest.")
+    else:
+        st.dataframe(moves, hide_index=True, column_config={
+            "from": "From", "to": "To", "tonnes": st.column_config.NumberColumn("Tonnes", format="localized", step=1)})
+        st.download_button("Download moves as CSV", moves.round(2).to_csv(index=False),
+                           f"transfers_{MONTHS[0]:%Y_%m}.csv", "text/csv", icon=":material/download:")
+    st.caption("The most urgent district in the priority list is served first. The district with the biggest surplus gives first. "
+               "No district gives so much that it falls below the chosen level.")
+    if not short.empty:
+        st.subheader("Still short after the moves")
+        st.warning(f"Transfers alone are not enough: {len(short)} districts still need {missing:,.0f} t of new supply.")
+        st.dataframe(short.rename("tonnes").reset_index(), hide_index=True, column_config={
+            "district": "District", "tonnes": st.column_config.NumberColumn("Still needed (t)", format="localized", step=1)})
+
+
 def quality():
     header("Model quality", f"Models were picked on {period(VAL)}, then tested on {period(TEST)}.")
     try:
@@ -428,6 +467,7 @@ page = st.navigation([
     st.Page(district, title="District detail", icon=":material/location_on:"),
     st.Page(groups, title="District groups", icon=":material/category:"),
     st.Page(scenario, title="Try your own numbers", icon=":material/tune:"),
+    st.Page(transfers, title="Transfer planner", icon=":material/local_shipping:"),
     st.Page(quality, title="Model quality", icon=":material/fact_check:")])
 with st.sidebar:
     st.markdown("**AnnaSuraksha**  \nFood shortage prediction for Karnataka")
