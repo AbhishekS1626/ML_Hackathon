@@ -340,8 +340,8 @@ def scenario():
             return
         x, y, w, z = st.columns(4)
         x.metric("Forecast demand", f"{demand:,.0f} t")
-        y.metric("Risk (model)", level)
-        w.metric("Risk (forecast)", risk_label(stock, demand))
+        y.metric("Risk", risk_label(stock, demand), help="From stock / forecast demand.")
+        w.metric("Risk model says", level, help="Second opinion from the Random Forest.")
         z.metric("Stock / demand", f"{stock / demand:.2f}")
         fig = go.Figure(go.Bar(x=[stock, demand], y=["Stock", "Forecast demand"], orientation="h", width=0.5,
                                marker_color=[GREEN, OCHRE], hovertemplate="%{y}: %{x:,.0f} t<extra></extra>"))
@@ -350,8 +350,9 @@ def scenario():
         fig.update_xaxes(title="Tonnes", tickformat=",", rangemode="tozero")
         show(fig, 230, "scenario")
         if level != risk_label(stock, demand):
-            st.warning("The two risk levels disagree. Check this district by hand.")
-        st.caption("Risk (model) uses last month's demand and past trends. Risk (forecast) uses stock / forecast demand.")
+            st.warning("The risk model disagrees. Go by the main risk level, and check this district by hand. "
+                       "The model can be wrong for unusual numbers, such as no stock at all.")
+        st.caption("Risk uses stock / forecast demand. The risk model uses last month's demand and past trends.")
 
 
 def quality():
