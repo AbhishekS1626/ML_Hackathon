@@ -1,4 +1,4 @@
-"""Small tests for contract.py, risk_label and the priority order.
+"""Small tests for contract.py, risk_label, the priority order and the transfer planner.
 
 Run: python -m unittest tests.test_project
 """
@@ -8,6 +8,7 @@ import pandas as pd
 
 from contract import SCHEMAS, risk_label, split_by_time, validate
 from priority import LOW_GROUP, add_priority
+from transfers import plan_transfers
 
 
 class TestRiskLabel(unittest.TestCase):
@@ -64,6 +65,27 @@ class TestPriority(unittest.TestCase):
         table = pd.DataFrame({"district": ["A", "A"], "month": ["2023-05-01", "2023-06-01"], "risk_level": "High",
                               "cluster_name": "Typical districts", "available_stock": 50.0, "forecast_qty": 100.0})
         self.assertEqual(list(add_priority(table)["priority"]), [1, 1])
+
+
+class TestTransfers(unittest.TestCase):
+    def table(self, **stock):
+        return pd.DataFrame({"district": list(stock), "available_stock": list(stock.values()), "forecast_qty": 100.0})
+
+    def test_enough_grain(self):
+        moves, short = plan_transfers(self.table(A=70.0, B=90.0, C=110.0, D=150.0), 1.0)
+        self.assertEqual(moves.values.tolist(), [["D", "A", 30.0], ["D", "B", 10.0]])
+        self.assertTrue(short.empty)
+
+    def test_not_enough_grain_serves_the_first_district_first(self):
+        moves, short = plan_transfers(self.table(A=70.0, B=90.0, C=110.0, D=125.0), 1.0)
+        self.assertEqual(moves.values.tolist(), [["D", "A", 25.0], ["C", "A", 5.0], ["C", "B", 5.0]])
+        self.assertEqual(short.to_dict(), {"B": 5.0})
+
+    def test_nothing_to_move(self):
+        for stock, still_short in [(150.0, 0), (50.0, 2)]:
+            moves, short = plan_transfers(self.table(A=stock, B=stock), 1.0)
+            self.assertTrue(moves.empty)
+            self.assertEqual(len(short), still_short)
 
 
 if __name__ == "__main__":

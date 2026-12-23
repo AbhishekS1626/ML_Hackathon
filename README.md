@@ -4,7 +4,7 @@ Forecasts how much ration grain each Karnataka district will give out next month
 groups similar districts, and shows who to help first.
 
 ## Run
-    pip install -r requirements.txt
+    pip install -r requirements.txt      (needs Python 3.12 or newer)
     python prepare_data.py data/raw.csv --state Karnataka
     python member1_eda.py
     python member1_preprocess.py
@@ -26,7 +26,7 @@ Run them in this order. Tests: `python -m unittest tests.test_project`. `data/ra
 | Member 2 | risk_draws.py | outputs/risk_draws.csv, outputs/risk_draws_metrics.csv, outputs/risk_plot.html | none |
 | Member 3 | cluster.py | outputs/clusters.csv, outputs/cluster_profile.csv | models/cluster.joblib |
 | Member 3 | cluster_compare.py | outputs/cluster_comparison.csv (a check, the dashboard does not use it) | none |
-| Member 4 | app.py, priority.py | dashboard | none, it never trains |
+| Member 4 | app.py, priority.py, transfers.py | dashboard | none, it never trains |
 
 Columns are listed in `contract.py`. Every file is checked with `validate()`. Quantities are in tonnes.
 
@@ -68,6 +68,8 @@ Limit: no delivery data, so the share given out stands in for it.
 **Member 4: dashboard.** Priority rule: risk level first, then the "Least food given out" group, then the most extra
 food needed to reach 1.2 times the forecast. It also applies the risk rule to Member 1's forecast and marks districts
 where that disagrees with the risk model.
+The transfer planner suggests moves from districts with spare grain to districts that are short, most urgent first.
+Limit: it uses simulated stock, and leaves out distance, transport cost and storage.
 
 ## Data cleaning
 - A district can have several rows in one month (shops with and without e-PoS, or city zones). Food given out is added.
