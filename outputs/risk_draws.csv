@@ -1,0 +1,6001 @@
+draw,district,risk_level
+0,Bagalkote,Medium
+0,Ballari,Medium
+0,Belagavi,Medium
+0,Bengaluru Rural,Medium
+0,Bengaluru Urban,Medium
+0,Bidar,High
+0,Chamarajanagara,Medium
+0,Chikkaballapura,High
+0,Chikkamagaluru,Medium
+0,Chitradurga,High
+0,Dakshina Kannada,Medium
+0,Davangere,Low
+0,Dharwad,High
+0,Gadag,Medium
+0,Hassan,High
+0,Haveri,High
+0,Kalaburagi,Low
+0,Kodagu,Low
+0,Kolar,High
+0,Koppal,Low
+0,Mandya,Medium
+0,Mysuru,High
+0,Raichur,Low
+0,Ramanagara,Medium
+0,Shivamogga,Low
+0,Tumakuru,Medium
+0,Udupi,High
+0,Uttara Kannada,Medium
+0,Vijayapura,Medium
+0,Yadgir,Medium
+1,Bagalkote,Medium
+1,Ballari,Low
+1,Belagavi,High
+1,Bengaluru Rural,Medium
+1,Bengaluru Urban,Medium
+1,Bidar,Medium
+1,Chamarajanagara,High
+1,Chikkaballapura,High
+1,Chikkamagaluru,Low
+1,Chitradurga,Low
+1,Dakshina Kannada,Low
+1,Davangere,High
+1,Dharwad,Low
+1,Gadag,Medium
+1,Hassan,Medium
+1,Haveri,Low
+1,Kalaburagi,Low
+1,Kodagu,Low
+1,Kolar,Medium
+1,Koppal,Low
+1,Mandya,Low
+1,Mysuru,Low
+1,Raichur,Low
+1,Ramanagara,Medium
+1,Shivamogga,Medium
+1,Tumakuru,Medium
+1,Udupi,High
+1,Uttara Kannada,Medium
+1,Vijayapura,Low
+1,Yadgir,Medium
+2,Bagalkote,High
+2,Ballari,Low
+2,Belagavi,Low
+2,Bengaluru Rural,Medium
+2,Bengaluru Urban,High
+2,Bidar,Medium
+2,Chamarajanagara,Low
+2,Chikkaballapura,High
+2,Chikkamagaluru,High
+2,Chitradurga,Low
+2,Dakshina Kannada,Medium
+2,Davangere,Medium
+2,Dharwad,Low
+2,Gadag,Low
+2,Hassan,Medium
+2,Haveri,High
+2,Kalaburagi,Medium
+2,Kodagu,Low
+2,Kolar,High
+2,Koppal,High
+2,Mandya,Low
+2,Mysuru,Low
+2,Raichur,Low
+2,Ramanagara,High
+2,Shivamogga,Low
+2,Tumakuru,Medium
+2,Udupi,Medium
+2,Uttara Kannada,High
+2,Vijayapura,Medium
+2,Yadgir,Medium
+3,Bagalkote,Low
+3,Ballari,Low
+3,Belagavi,Medium
+3,Bengaluru Rural,Low
+3,Bengaluru Urban,Low
+3,Bidar,Medium
+3,Chamarajanagara,Low
+3,Chikkaballapura,Medium
+3,Chikkamagaluru,High
+3,Chitradurga,Medium
+3,Dakshina Kannada,Medium
+3,Davangere,Medium
+3,Dharwad,Medium
+3,Gadag,Medium
+3,Hassan,High
+3,Haveri,Medium
+3,Kalaburagi,High
+3,Kodagu,Low
+3,Kolar,High
+3,Koppal,High
+3,Mandya,Low
+3,Mysuru,Medium
+3,Raichur,Medium
+3,Ramanagara,High
+3,Shivamogga,Medium
+3,Tumakuru,Medium
+3,Udupi,Medium
+3,Uttara Kannada,Low
+3,Vijayapura,Low
+3,Yadgir,High
+4,Bagalkote,Medium
+4,Ballari,Low
+4,Belagavi,Low
+4,Bengaluru Rural,Low
+4,Bengaluru Urban,High
+4,Bidar,Medium
+4,Chamarajanagara,Medium
+4,Chikkaballapura,Medium
+4,Chikkamagaluru,Low
+4,Chitradurga,High
+4,Dakshina Kannada,Medium
+4,Davangere,Low
+4,Dharwad,Medium
+4,Gadag,Medium
+4,Hassan,High
+4,Haveri,Low
+4,Kalaburagi,Medium
+4,Kodagu,Low
+4,Kolar,Low
+4,Koppal,Medium
+4,Mandya,Medium
+4,Mysuru,High
+4,Raichur,Medium
+4,Ramanagara,Low
+4,Shivamogga,Low
+4,Tumakuru,Medium
+4,Udupi,Medium
+4,Uttara Kannada,Medium
+4,Vijayapura,Low
+4,Yadgir,Low
+5,Bagalkote,Low
+5,Ballari,High
+5,Belagavi,High
+5,Bengaluru Rural,High
+5,Bengaluru Urban,High
+5,Bidar,Medium
+5,Chamarajanagara,Low
+5,Chikkaballapura,Medium
+5,Chikkamagaluru,High
+5,Chitradurga,Low
+5,Dakshina Kannada,High
+5,Davangere,Low
+5,Dharwad,High
+5,Gadag,Low
+5,Hassan,Medium
+5,Haveri,Medium
+5,Kalaburagi,Medium
+5,Kodagu,High
+5,Kolar,Medium
+5,Koppal,Low
+5,Mandya,Medium
+5,Mysuru,Medium
+5,Raichur,Medium
+5,Ramanagara,Low
+5,Shivamogga,High
+5,Tumakuru,High
+5,Udupi,Medium
+5,Uttara Kannada,Medium
+5,Vijayapura,Medium
+5,Yadgir,Low
+6,Bagalkote,Medium
+6,Ballari,Low
+6,Belagavi,High
+6,Bengaluru Rural,High
+6,Bengaluru Urban,Medium
+6,Bidar,Medium
+6,Chamarajanagara,Medium
+6,Chikkaballapura,Medium
+6,Chikkamagaluru,Medium
+6,Chitradurga,High
+6,Dakshina Kannada,High
+6,Davangere,High
+6,Dharwad,High
+6,Gadag,Medium
+6,Hassan,Medium
+6,Haveri,Medium
+6,Kalaburagi,Low
+6,Kodagu,Medium
+6,Kolar,Medium
+6,Koppal,High
+6,Mandya,Low
+6,Mysuru,High
+6,Raichur,High
+6,Ramanagara,Medium
+6,Shivamogga,High
+6,Tumakuru,Low
+6,Udupi,High
+6,Uttara Kannada,Low
+6,Vijayapura,Low
+6,Yadgir,Low
+7,Bagalkote,High
+7,Ballari,High
+7,Belagavi,Low
+7,Bengaluru Rural,High
+7,Bengaluru Urban,Medium
+7,Bidar,Medium
+7,Chamarajanagara,Medium
+7,Chikkaballapura,High
+7,Chikkamagaluru,Low
+7,Chitradurga,Medium
+7,Dakshina Kannada,High
+7,Davangere,High
+7,Dharwad,Medium
+7,Gadag,High
+7,Hassan,Low
+7,Haveri,Medium
+7,Kalaburagi,Medium
+7,Kodagu,Medium
+7,Kolar,Medium
+7,Koppal,High
+7,Mandya,Low
+7,Mysuru,High
+7,Raichur,Low
+7,Ramanagara,Low
+7,Shivamogga,Medium
+7,Tumakuru,Low
+7,Udupi,Medium
+7,Uttara Kannada,Medium
+7,Vijayapura,Low
+7,Yadgir,Low
+8,Bagalkote,Medium
+8,Ballari,Medium
+8,Belagavi,Medium
+8,Bengaluru Rural,Medium
+8,Bengaluru Urban,High
+8,Bidar,Low
+8,Chamarajanagara,High
+8,Chikkaballapura,High
+8,Chikkamagaluru,Medium
+8,Chitradurga,High
+8,Dakshina Kannada,Low
+8,Davangere,Medium
+8,Dharwad,Low
+8,Gadag,Medium
+8,Hassan,Low
+8,Haveri,Medium
+8,Kalaburagi,High
+8,Kodagu,Medium
+8,Kolar,Medium
+8,Koppal,Medium
+8,Mandya,Medium
+8,Mysuru,Medium
+8,Raichur,Low
+8,Ramanagara,Low
+8,Shivamogga,Medium
+8,Tumakuru,Low
+8,Udupi,Medium
+8,Uttara Kannada,High
+8,Vijayapura,High
+8,Yadgir,High
+9,Bagalkote,Medium
+9,Ballari,High
+9,Belagavi,Medium
+9,Bengaluru Rural,High
+9,Bengaluru Urban,Medium
+9,Bidar,Low
+9,Chamarajanagara,High
+9,Chikkaballapura,Medium
+9,Chikkamagaluru,Medium
+9,Chitradurga,Medium
+9,Dakshina Kannada,High
+9,Davangere,Medium
+9,Dharwad,Medium
+9,Gadag,Medium
+9,Hassan,Low
+9,Haveri,Medium
+9,Kalaburagi,High
+9,Kodagu,Medium
+9,Kolar,Medium
+9,Koppal,Low
+9,Mandya,Medium
+9,Mysuru,High
+9,Raichur,Medium
+9,Ramanagara,Medium
+9,Shivamogga,Low
+9,Tumakuru,Medium
+9,Udupi,Low
+9,Uttara Kannada,Low
+9,Vijayapura,Medium
+9,Yadgir,Low
+10,Bagalkote,Medium
+10,Ballari,Medium
+10,Belagavi,Medium
+10,Bengaluru Rural,Low
+10,Bengaluru Urban,High
+10,Bidar,Low
+10,Chamarajanagara,Low
+10,Chikkaballapura,Low
+10,Chikkamagaluru,Low
+10,Chitradurga,Low
+10,Dakshina Kannada,Low
+10,Davangere,Medium
+10,Dharwad,Low
+10,Gadag,Low
+10,Hassan,Medium
+10,Haveri,Low
+10,Kalaburagi,High
+10,Kodagu,Low
+10,Kolar,Low
+10,Koppal,High
+10,Mandya,Low
+10,Mysuru,Medium
+10,Raichur,Medium
+10,Ramanagara,High
+10,Shivamogga,Medium
+10,Tumakuru,Low
+10,Udupi,Low
+10,Uttara Kannada,Low
+10,Vijayapura,Low
+10,Yadgir,Medium
+11,Bagalkote,Medium
+11,Ballari,Medium
+11,Belagavi,Medium
+11,Bengaluru Rural,Low
+11,Bengaluru Urban,Low
+11,Bidar,Low
+11,Chamarajanagara,Medium
+11,Chikkaballapura,High
+11,Chikkamagaluru,High
+11,Chitradurga,Low
+11,Dakshina Kannada,Medium
+11,Davangere,High
+11,Dharwad,High
+11,Gadag,Low
+11,Hassan,Medium
+11,Haveri,Medium
+11,Kalaburagi,Medium
+11,Kodagu,Low
+11,Kolar,High
+11,Koppal,Medium
+11,Mandya,Low
+11,Mysuru,Medium
+11,Raichur,Medium
+11,Ramanagara,Medium
+11,Shivamogga,Medium
+11,Tumakuru,Medium
+11,Udupi,Medium
+11,Uttara Kannada,High
+11,Vijayapura,Low
+11,Yadgir,Medium
+12,Bagalkote,Low
+12,Ballari,Low
+12,Belagavi,Medium
+12,Bengaluru Rural,Medium
+12,Bengaluru Urban,High
+12,Bidar,Medium
+12,Chamarajanagara,Low
+12,Chikkaballapura,Medium
+12,Chikkamagaluru,Medium
+12,Chitradurga,Medium
+12,Dakshina Kannada,Medium
+12,Davangere,High
+12,Dharwad,Low
+12,Gadag,Medium
+12,Hassan,Medium
+12,Haveri,Medium
+12,Kalaburagi,Medium
+12,Kodagu,Medium
+12,Kolar,High
+12,Koppal,Medium
+12,Mandya,Low
+12,Mysuru,Medium
+12,Raichur,Medium
+12,Ramanagara,Medium
+12,Shivamogga,High
+12,Tumakuru,Low
+12,Udupi,Medium
+12,Uttara Kannada,Medium
+12,Vijayapura,Medium
+12,Yadgir,Medium
+13,Bagalkote,Medium
+13,Ballari,Low
+13,Belagavi,Low
+13,Bengaluru Rural,Medium
+13,Bengaluru Urban,High
+13,Bidar,High
+13,Chamarajanagara,Medium
+13,Chikkaballapura,Medium
+13,Chikkamagaluru,Medium
+13,Chitradurga,Medium
+13,Dakshina Kannada,Medium
+13,Davangere,Medium
+13,Dharwad,Low
+13,Gadag,Medium
+13,Hassan,Medium
+13,Haveri,Medium
+13,Kalaburagi,High
+13,Kodagu,Low
+13,Kolar,High
+13,Koppal,Low
+13,Mandya,Low
+13,Mysuru,Low
+13,Raichur,Medium
+13,Ramanagara,High
+13,Shivamogga,Medium
+13,Tumakuru,High
+13,Udupi,Medium
+13,Uttara Kannada,Medium
+13,Vijayapura,Medium
+13,Yadgir,Low
+14,Bagalkote,Low
+14,Ballari,Medium
+14,Belagavi,Medium
+14,Bengaluru Rural,High
+14,Bengaluru Urban,Medium
+14,Bidar,Medium
+14,Chamarajanagara,High
+14,Chikkaballapura,High
+14,Chikkamagaluru,Low
+14,Chitradurga,High
+14,Dakshina Kannada,Medium
+14,Davangere,Medium
+14,Dharwad,Low
+14,Gadag,Medium
+14,Hassan,High
+14,Haveri,Low
+14,Kalaburagi,Low
+14,Kodagu,Medium
+14,Kolar,Low
+14,Koppal,Low
+14,Mandya,Medium
+14,Mysuru,High
+14,Raichur,Medium
+14,Ramanagara,Medium
+14,Shivamogga,Medium
+14,Tumakuru,High
+14,Udupi,Low
+14,Uttara Kannada,Medium
+14,Vijayapura,Medium
+14,Yadgir,Medium
+15,Bagalkote,Medium
+15,Ballari,Medium
+15,Belagavi,Low
+15,Bengaluru Rural,High
+15,Bengaluru Urban,High
+15,Bidar,Medium
+15,Chamarajanagara,Medium
+15,Chikkaballapura,Medium
+15,Chikkamagaluru,High
+15,Chitradurga,High
+15,Dakshina Kannada,Medium
+15,Davangere,Medium
+15,Dharwad,Medium
+15,Gadag,High
+15,Hassan,Low
+15,Haveri,Medium
+15,Kalaburagi,Low
+15,Kodagu,Low
+15,Kolar,Medium
+15,Koppal,Medium
+15,Mandya,Medium
+15,Mysuru,High
+15,Raichur,Low
+15,Ramanagara,Medium
+15,Shivamogga,High
+15,Tumakuru,High
+15,Udupi,Medium
+15,Uttara Kannada,Medium
+15,Vijayapura,Medium
+15,Yadgir,Medium
+16,Bagalkote,High
+16,Ballari,Medium
+16,Belagavi,Medium
+16,Bengaluru Rural,High
+16,Bengaluru Urban,Low
+16,Bidar,High
+16,Chamarajanagara,Medium
+16,Chikkaballapura,Low
+16,Chikkamagaluru,Medium
+16,Chitradurga,Low
+16,Dakshina Kannada,High
+16,Davangere,Low
+16,Dharwad,Low
+16,Gadag,High
+16,Hassan,Medium
+16,Haveri,Medium
+16,Kalaburagi,Low
+16,Kodagu,Low
+16,Kolar,High
+16,Koppal,Medium
+16,Mandya,Medium
+16,Mysuru,Medium
+16,Raichur,High
+16,Ramanagara,High
+16,Shivamogga,High
+16,Tumakuru,Low
+16,Udupi,Low
+16,Uttara Kannada,Low
+16,Vijayapura,High
+16,Yadgir,Low
+17,Bagalkote,Medium
+17,Ballari,Medium
+17,Belagavi,Medium
+17,Bengaluru Rural,Medium
+17,Bengaluru Urban,High
+17,Bidar,Low
+17,Chamarajanagara,Medium
+17,Chikkaballapura,High
+17,Chikkamagaluru,Medium
+17,Chitradurga,Low
+17,Dakshina Kannada,High
+17,Davangere,Low
+17,Dharwad,Medium
+17,Gadag,High
+17,Hassan,Low
+17,Haveri,Low
+17,Kalaburagi,High
+17,Kodagu,Low
+17,Kolar,Medium
+17,Koppal,Low
+17,Mandya,High
+17,Mysuru,Medium
+17,Raichur,High
+17,Ramanagara,High
+17,Shivamogga,High
+17,Tumakuru,Medium
+17,Udupi,Medium
+17,Uttara Kannada,High
+17,Vijayapura,Medium
+17,Yadgir,Medium
+18,Bagalkote,High
+18,Ballari,Medium
+18,Belagavi,High
+18,Bengaluru Rural,Low
+18,Bengaluru Urban,Medium
+18,Bidar,Medium
+18,Chamarajanagara,Medium
+18,Chikkaballapura,Medium
+18,Chikkamagaluru,Medium
+18,Chitradurga,Medium
+18,Dakshina Kannada,High
+18,Davangere,Medium
+18,Dharwad,Low
+18,Gadag,Low
+18,Hassan,Low
+18,Haveri,Medium
+18,Kalaburagi,Low
+18,Kodagu,Low
+18,Kolar,Medium
+18,Koppal,Medium
+18,Mandya,Low
+18,Mysuru,Medium
+18,Raichur,Low
+18,Ramanagara,High
+18,Shivamogga,Low
+18,Tumakuru,Medium
+18,Udupi,Medium
+18,Uttara Kannada,Medium
+18,Vijayapura,Low
+18,Yadgir,Low
+19,Bagalkote,High
+19,Ballari,Low
+19,Belagavi,Low
+19,Bengaluru Rural,Medium
+19,Bengaluru Urban,Low
+19,Bidar,Medium
+19,Chamarajanagara,Low
+19,Chikkaballapura,Medium
+19,Chikkamagaluru,Low
+19,Chitradurga,Low
+19,Dakshina Kannada,High
+19,Davangere,Medium
+19,Dharwad,High
+19,Gadag,Medium
+19,Hassan,Low
+19,Haveri,High
+19,Kalaburagi,Medium
+19,Kodagu,Low
+19,Kolar,High
+19,Koppal,Low
+19,Mandya,Low
+19,Mysuru,Low
+19,Raichur,High
+19,Ramanagara,Low
+19,Shivamogga,High
+19,Tumakuru,High
+19,Udupi,Low
+19,Uttara Kannada,Medium
+19,Vijayapura,Low
+19,Yadgir,Low
+20,Bagalkote,Medium
+20,Ballari,High
+20,Belagavi,Low
+20,Bengaluru Rural,Low
+20,Bengaluru Urban,Medium
+20,Bidar,High
+20,Chamarajanagara,Medium
+20,Chikkaballapura,High
+20,Chikkamagaluru,Medium
+20,Chitradurga,Low
+20,Dakshina Kannada,Medium
+20,Davangere,Low
+20,Dharwad,Medium
+20,Gadag,Medium
+20,Hassan,Low
+20,Haveri,High
+20,Kalaburagi,High
+20,Kodagu,Medium
+20,Kolar,Medium
+20,Koppal,High
+20,Mandya,Medium
+20,Mysuru,High
+20,Raichur,Low
+20,Ramanagara,Low
+20,Shivamogga,Medium
+20,Tumakuru,Low
+20,Udupi,High
+20,Uttara Kannada,Medium
+20,Vijayapura,Low
+20,Yadgir,Low
+21,Bagalkote,High
+21,Ballari,Low
+21,Belagavi,Low
+21,Bengaluru Rural,High
+21,Bengaluru Urban,Low
+21,Bidar,Low
+21,Chamarajanagara,Medium
+21,Chikkaballapura,Medium
+21,Chikkamagaluru,Medium
+21,Chitradurga,Low
+21,Dakshina Kannada,High
+21,Davangere,Low
+21,Dharwad,Low
+21,Gadag,Medium
+21,Hassan,High
+21,Haveri,Medium
+21,Kalaburagi,Low
+21,Kodagu,Low
+21,Kolar,High
+21,Koppal,Medium
+21,Mandya,Medium
+21,Mysuru,Medium
+21,Raichur,Medium
+21,Ramanagara,Medium
+21,Shivamogga,Medium
+21,Tumakuru,Low
+21,Udupi,Medium
+21,Uttara Kannada,Medium
+21,Vijayapura,Medium
+21,Yadgir,High
+22,Bagalkote,Low
+22,Ballari,Medium
+22,Belagavi,Low
+22,Bengaluru Rural,Medium
+22,Bengaluru Urban,Medium
+22,Bidar,Low
+22,Chamarajanagara,Medium
+22,Chikkaballapura,Medium
+22,Chikkamagaluru,Low
+22,Chitradurga,High
+22,Dakshina Kannada,Low
+22,Davangere,Medium
+22,Dharwad,Medium
+22,Gadag,Low
+22,Hassan,Low
+22,Haveri,Medium
+22,Kalaburagi,High
+22,Kodagu,High
+22,Kolar,High
+22,Koppal,High
+22,Mandya,Medium
+22,Mysuru,High
+22,Raichur,Low
+22,Ramanagara,Medium
+22,Shivamogga,High
+22,Tumakuru,High
+22,Udupi,Medium
+22,Uttara Kannada,Low
+22,Vijayapura,Medium
+22,Yadgir,Low
+23,Bagalkote,Low
+23,Ballari,Low
+23,Belagavi,Low
+23,Bengaluru Rural,Low
+23,Bengaluru Urban,Medium
+23,Bidar,Medium
+23,Chamarajanagara,Low
+23,Chikkaballapura,High
+23,Chikkamagaluru,High
+23,Chitradurga,High
+23,Dakshina Kannada,Low
+23,Davangere,Medium
+23,Dharwad,Low
+23,Gadag,Medium
+23,Hassan,Low
+23,Haveri,Low
+23,Kalaburagi,High
+23,Kodagu,Low
+23,Kolar,Medium
+23,Koppal,High
+23,Mandya,High
+23,Mysuru,High
+23,Raichur,Low
+23,Ramanagara,Low
+23,Shivamogga,Medium
+23,Tumakuru,Medium
+23,Udupi,High
+23,Uttara Kannada,Medium
+23,Vijayapura,Medium
+23,Yadgir,Low
+24,Bagalkote,High
+24,Ballari,Low
+24,Belagavi,High
+24,Bengaluru Rural,Medium
+24,Bengaluru Urban,Medium
+24,Bidar,Medium
+24,Chamarajanagara,High
+24,Chikkaballapura,High
+24,Chikkamagaluru,Low
+24,Chitradurga,Low
+24,Dakshina Kannada,High
+24,Davangere,Low
+24,Dharwad,Low
+24,Gadag,Medium
+24,Hassan,Medium
+24,Haveri,Medium
+24,Kalaburagi,Medium
+24,Kodagu,Medium
+24,Kolar,Low
+24,Koppal,Low
+24,Mandya,High
+24,Mysuru,Medium
+24,Raichur,Medium
+24,Ramanagara,Medium
+24,Shivamogga,Medium
+24,Tumakuru,Low
+24,Udupi,Medium
+24,Uttara Kannada,Medium
+24,Vijayapura,High
+24,Yadgir,Low
+25,Bagalkote,Medium
+25,Ballari,Medium
+25,Belagavi,Medium
+25,Bengaluru Rural,Medium
+25,Bengaluru Urban,Medium
+25,Bidar,Medium
+25,Chamarajanagara,Medium
+25,Chikkaballapura,High
+25,Chikkamagaluru,Medium
+25,Chitradurga,Medium
+25,Dakshina Kannada,Medium
+25,Davangere,Medium
+25,Dharwad,Medium
+25,Gadag,Low
+25,Hassan,Medium
+25,Haveri,Low
+25,Kalaburagi,Low
+25,Kodagu,Low
+25,Kolar,High
+25,Koppal,High
+25,Mandya,High
+25,Mysuru,Low
+25,Raichur,Low
+25,Ramanagara,Medium
+25,Shivamogga,Medium
+25,Tumakuru,Low
+25,Udupi,Medium
+25,Uttara Kannada,Low
+25,Vijayapura,Low
+25,Yadgir,Low
+26,Bagalkote,Medium
+26,Ballari,Medium
+26,Belagavi,Medium
+26,Bengaluru Rural,Medium
+26,Bengaluru Urban,Medium
+26,Bidar,Low
+26,Chamarajanagara,Low
+26,Chikkaballapura,Medium
+26,Chikkamagaluru,Medium
+26,Chitradurga,Medium
+26,Dakshina Kannada,Low
+26,Davangere,Low
+26,Dharwad,Medium
+26,Gadag,High
+26,Hassan,Medium
+26,Haveri,Medium
+26,Kalaburagi,Low
+26,Kodagu,High
+26,Kolar,High
+26,Koppal,Medium
+26,Mandya,High
+26,Mysuru,Low
+26,Raichur,High
+26,Ramanagara,Low
+26,Shivamogga,High
+26,Tumakuru,Medium
+26,Udupi,Medium
+26,Uttara Kannada,Medium
+26,Vijayapura,Low
+26,Yadgir,Medium
+27,Bagalkote,Medium
+27,Ballari,Low
+27,Belagavi,Low
+27,Bengaluru Rural,High
+27,Bengaluru Urban,Low
+27,Bidar,Low
+27,Chamarajanagara,High
+27,Chikkaballapura,Low
+27,Chikkamagaluru,Low
+27,Chitradurga,Medium
+27,Dakshina Kannada,Medium
+27,Davangere,Medium
+27,Dharwad,Medium
+27,Gadag,Low
+27,Hassan,High
+27,Haveri,Low
+27,Kalaburagi,Low
+27,Kodagu,Medium
+27,Kolar,Low
+27,Koppal,Medium
+27,Mandya,Medium
+27,Mysuru,High
+27,Raichur,High
+27,Ramanagara,Low
+27,Shivamogga,Medium
+27,Tumakuru,Low
+27,Udupi,Medium
+27,Uttara Kannada,Low
+27,Vijayapura,High
+27,Yadgir,Medium
+28,Bagalkote,Medium
+28,Ballari,Medium
+28,Belagavi,Medium
+28,Bengaluru Rural,Medium
+28,Bengaluru Urban,High
+28,Bidar,Low
+28,Chamarajanagara,Medium
+28,Chikkaballapura,High
+28,Chikkamagaluru,High
+28,Chitradurga,Low
+28,Dakshina Kannada,Medium
+28,Davangere,High
+28,Dharwad,Medium
+28,Gadag,Medium
+28,Hassan,Medium
+28,Haveri,Low
+28,Kalaburagi,High
+28,Kodagu,Medium
+28,Kolar,Low
+28,Koppal,Medium
+28,Mandya,Medium
+28,Mysuru,Low
+28,Raichur,High
+28,Ramanagara,Medium
+28,Shivamogga,High
+28,Tumakuru,Medium
+28,Udupi,Medium
+28,Uttara Kannada,Medium
+28,Vijayapura,Medium
+28,Yadgir,Low
+29,Bagalkote,Low
+29,Ballari,Low
+29,Belagavi,Medium
+29,Bengaluru Rural,High
+29,Bengaluru Urban,Low
+29,Bidar,Medium
+29,Chamarajanagara,High
+29,Chikkaballapura,Medium
+29,Chikkamagaluru,Low
+29,Chitradurga,High
+29,Dakshina Kannada,Low
+29,Davangere,Medium
+29,Dharwad,High
+29,Gadag,Medium
+29,Hassan,Low
+29,Haveri,Medium
+29,Kalaburagi,Medium
+29,Kodagu,High
+29,Kolar,Medium
+29,Koppal,Medium
+29,Mandya,Low
+29,Mysuru,Medium
+29,Raichur,Low
+29,Ramanagara,High
+29,Shivamogga,Medium
+29,Tumakuru,Low
+29,Udupi,High
+29,Uttara Kannada,Low
+29,Vijayapura,Medium
+29,Yadgir,Medium
+30,Bagalkote,High
+30,Ballari,Medium
+30,Belagavi,Medium
+30,Bengaluru Rural,High
+30,Bengaluru Urban,Medium
+30,Bidar,Low
+30,Chamarajanagara,High
+30,Chikkaballapura,Medium
+30,Chikkamagaluru,High
+30,Chitradurga,Medium
+30,Dakshina Kannada,High
+30,Davangere,Low
+30,Dharwad,High
+30,Gadag,Medium
+30,Hassan,Low
+30,Haveri,Low
+30,Kalaburagi,High
+30,Kodagu,Low
+30,Kolar,High
+30,Koppal,Low
+30,Mandya,High
+30,Mysuru,Medium
+30,Raichur,High
+30,Ramanagara,Medium
+30,Shivamogga,Low
+30,Tumakuru,Low
+30,Udupi,High
+30,Uttara Kannada,Medium
+30,Vijayapura,High
+30,Yadgir,Medium
+31,Bagalkote,High
+31,Ballari,Medium
+31,Belagavi,High
+31,Bengaluru Rural,High
+31,Bengaluru Urban,Low
+31,Bidar,Medium
+31,Chamarajanagara,High
+31,Chikkaballapura,High
+31,Chikkamagaluru,Medium
+31,Chitradurga,Low
+31,Dakshina Kannada,High
+31,Davangere,Low
+31,Dharwad,High
+31,Gadag,Low
+31,Hassan,Low
+31,Haveri,Medium
+31,Kalaburagi,Low
+31,Kodagu,Low
+31,Kolar,Medium
+31,Koppal,High
+31,Mandya,Low
+31,Mysuru,Low
+31,Raichur,Medium
+31,Ramanagara,Medium
+31,Shivamogga,Medium
+31,Tumakuru,Medium
+31,Udupi,Medium
+31,Uttara Kannada,Low
+31,Vijayapura,High
+31,Yadgir,Medium
+32,Bagalkote,Low
+32,Ballari,Medium
+32,Belagavi,Low
+32,Bengaluru Rural,High
+32,Bengaluru Urban,Medium
+32,Bidar,Low
+32,Chamarajanagara,Low
+32,Chikkaballapura,High
+32,Chikkamagaluru,Low
+32,Chitradurga,High
+32,Dakshina Kannada,Low
+32,Davangere,High
+32,Dharwad,High
+32,Gadag,Medium
+32,Hassan,Medium
+32,Haveri,Medium
+32,Kalaburagi,Low
+32,Kodagu,Medium
+32,Kolar,Medium
+32,Koppal,Medium
+32,Mandya,High
+32,Mysuru,Medium
+32,Raichur,Low
+32,Ramanagara,High
+32,Shivamogga,High
+32,Tumakuru,Medium
+32,Udupi,Medium
+32,Uttara Kannada,Low
+32,Vijayapura,High
+32,Yadgir,High
+33,Bagalkote,Low
+33,Ballari,High
+33,Belagavi,Medium
+33,Bengaluru Rural,Medium
+33,Bengaluru Urban,Low
+33,Bidar,Low
+33,Chamarajanagara,Medium
+33,Chikkaballapura,Low
+33,Chikkamagaluru,Low
+33,Chitradurga,Low
+33,Dakshina Kannada,High
+33,Davangere,High
+33,Dharwad,Medium
+33,Gadag,Medium
+33,Hassan,Low
+33,Haveri,High
+33,Kalaburagi,Low
+33,Kodagu,High
+33,Kolar,Medium
+33,Koppal,Low
+33,Mandya,Medium
+33,Mysuru,High
+33,Raichur,Medium
+33,Ramanagara,High
+33,Shivamogga,Medium
+33,Tumakuru,High
+33,Udupi,High
+33,Uttara Kannada,Medium
+33,Vijayapura,Medium
+33,Yadgir,Low
+34,Bagalkote,Medium
+34,Ballari,High
+34,Belagavi,Low
+34,Bengaluru Rural,Low
+34,Bengaluru Urban,Medium
+34,Bidar,High
+34,Chamarajanagara,Medium
+34,Chikkaballapura,High
+34,Chikkamagaluru,Medium
+34,Chitradurga,Low
+34,Dakshina Kannada,Medium
+34,Davangere,Medium
+34,Dharwad,High
+34,Gadag,High
+34,Hassan,High
+34,Haveri,High
+34,Kalaburagi,Medium
+34,Kodagu,Low
+34,Kolar,Medium
+34,Koppal,Medium
+34,Mandya,Medium
+34,Mysuru,Medium
+34,Raichur,High
+34,Ramanagara,Medium
+34,Shivamogga,Low
+34,Tumakuru,High
+34,Udupi,Medium
+34,Uttara Kannada,Medium
+34,Vijayapura,High
+34,Yadgir,Medium
+35,Bagalkote,High
+35,Ballari,Medium
+35,Belagavi,Medium
+35,Bengaluru Rural,High
+35,Bengaluru Urban,Low
+35,Bidar,Medium
+35,Chamarajanagara,Low
+35,Chikkaballapura,Medium
+35,Chikkamagaluru,High
+35,Chitradurga,Low
+35,Dakshina Kannada,Medium
+35,Davangere,High
+35,Dharwad,Medium
+35,Gadag,Medium
+35,Hassan,Low
+35,Haveri,High
+35,Kalaburagi,Low
+35,Kodagu,Medium
+35,Kolar,Low
+35,Koppal,Low
+35,Mandya,Low
+35,Mysuru,High
+35,Raichur,High
+35,Ramanagara,Medium
+35,Shivamogga,Medium
+35,Tumakuru,High
+35,Udupi,Medium
+35,Uttara Kannada,High
+35,Vijayapura,Low
+35,Yadgir,Low
+36,Bagalkote,Medium
+36,Ballari,Low
+36,Belagavi,Medium
+36,Bengaluru Rural,Medium
+36,Bengaluru Urban,Low
+36,Bidar,Medium
+36,Chamarajanagara,Low
+36,Chikkaballapura,Low
+36,Chikkamagaluru,Medium
+36,Chitradurga,Low
+36,Dakshina Kannada,Low
+36,Davangere,Medium
+36,Dharwad,Low
+36,Gadag,Low
+36,Hassan,High
+36,Haveri,Medium
+36,Kalaburagi,Medium
+36,Kodagu,High
+36,Kolar,Medium
+36,Koppal,High
+36,Mandya,Medium
+36,Mysuru,High
+36,Raichur,High
+36,Ramanagara,Medium
+36,Shivamogga,Medium
+36,Tumakuru,Low
+36,Udupi,Low
+36,Uttara Kannada,High
+36,Vijayapura,Low
+36,Yadgir,High
+37,Bagalkote,High
+37,Ballari,Medium
+37,Belagavi,High
+37,Bengaluru Rural,Low
+37,Bengaluru Urban,High
+37,Bidar,High
+37,Chamarajanagara,Low
+37,Chikkaballapura,Medium
+37,Chikkamagaluru,Medium
+37,Chitradurga,Medium
+37,Dakshina Kannada,Medium
+37,Davangere,Low
+37,Dharwad,High
+37,Gadag,Medium
+37,Hassan,High
+37,Haveri,Low
+37,Kalaburagi,Medium
+37,Kodagu,Medium
+37,Kolar,Low
+37,Koppal,High
+37,Mandya,High
+37,Mysuru,Low
+37,Raichur,Medium
+37,Ramanagara,Low
+37,Shivamogga,High
+37,Tumakuru,Low
+37,Udupi,Medium
+37,Uttara Kannada,Medium
+37,Vijayapura,Low
+37,Yadgir,High
+38,Bagalkote,Low
+38,Ballari,High
+38,Belagavi,Medium
+38,Bengaluru Rural,High
+38,Bengaluru Urban,Medium
+38,Bidar,Low
+38,Chamarajanagara,Medium
+38,Chikkaballapura,Medium
+38,Chikkamagaluru,High
+38,Chitradurga,Medium
+38,Dakshina Kannada,Medium
+38,Davangere,Medium
+38,Dharwad,Medium
+38,Gadag,Low
+38,Hassan,Medium
+38,Haveri,Medium
+38,Kalaburagi,Medium
+38,Kodagu,Medium
+38,Kolar,Low
+38,Koppal,Medium
+38,Mandya,Low
+38,Mysuru,Low
+38,Raichur,Medium
+38,Ramanagara,Medium
+38,Shivamogga,Low
+38,Tumakuru,High
+38,Udupi,Low
+38,Uttara Kannada,High
+38,Vijayapura,Medium
+38,Yadgir,Low
+39,Bagalkote,Medium
+39,Ballari,High
+39,Belagavi,Medium
+39,Bengaluru Rural,Low
+39,Bengaluru Urban,Medium
+39,Bidar,High
+39,Chamarajanagara,High
+39,Chikkaballapura,Low
+39,Chikkamagaluru,High
+39,Chitradurga,Low
+39,Dakshina Kannada,High
+39,Davangere,Medium
+39,Dharwad,High
+39,Gadag,High
+39,Hassan,Low
+39,Haveri,High
+39,Kalaburagi,High
+39,Kodagu,Low
+39,Kolar,Low
+39,Koppal,Medium
+39,Mandya,High
+39,Mysuru,Low
+39,Raichur,Medium
+39,Ramanagara,High
+39,Shivamogga,Medium
+39,Tumakuru,Medium
+39,Udupi,Low
+39,Uttara Kannada,Medium
+39,Vijayapura,High
+39,Yadgir,High
+40,Bagalkote,High
+40,Ballari,Medium
+40,Belagavi,Medium
+40,Bengaluru Rural,Low
+40,Bengaluru Urban,Medium
+40,Bidar,High
+40,Chamarajanagara,Low
+40,Chikkaballapura,High
+40,Chikkamagaluru,High
+40,Chitradurga,Medium
+40,Dakshina Kannada,High
+40,Davangere,Low
+40,Dharwad,High
+40,Gadag,Low
+40,Hassan,Medium
+40,Haveri,Low
+40,Kalaburagi,Medium
+40,Kodagu,Medium
+40,Kolar,High
+40,Koppal,Medium
+40,Mandya,Low
+40,Mysuru,Medium
+40,Raichur,Low
+40,Ramanagara,Medium
+40,Shivamogga,Low
+40,Tumakuru,Medium
+40,Udupi,High
+40,Uttara Kannada,High
+40,Vijayapura,Medium
+40,Yadgir,High
+41,Bagalkote,Medium
+41,Ballari,Low
+41,Belagavi,Low
+41,Bengaluru Rural,Low
+41,Bengaluru Urban,Medium
+41,Bidar,High
+41,Chamarajanagara,Medium
+41,Chikkaballapura,Low
+41,Chikkamagaluru,High
+41,Chitradurga,High
+41,Dakshina Kannada,Medium
+41,Davangere,Medium
+41,Dharwad,Low
+41,Gadag,Low
+41,Hassan,High
+41,Haveri,High
+41,Kalaburagi,Low
+41,Kodagu,Medium
+41,Kolar,Medium
+41,Koppal,High
+41,Mandya,High
+41,Mysuru,Low
+41,Raichur,Low
+41,Ramanagara,Low
+41,Shivamogga,High
+41,Tumakuru,Medium
+41,Udupi,High
+41,Uttara Kannada,Low
+41,Vijayapura,Medium
+41,Yadgir,Medium
+42,Bagalkote,Low
+42,Ballari,Low
+42,Belagavi,Medium
+42,Bengaluru Rural,Medium
+42,Bengaluru Urban,Medium
+42,Bidar,Medium
+42,Chamarajanagara,Medium
+42,Chikkaballapura,High
+42,Chikkamagaluru,Medium
+42,Chitradurga,Medium
+42,Dakshina Kannada,Medium
+42,Davangere,Medium
+42,Dharwad,Medium
+42,Gadag,Medium
+42,Hassan,Medium
+42,Haveri,Low
+42,Kalaburagi,High
+42,Kodagu,Low
+42,Kolar,High
+42,Koppal,Medium
+42,Mandya,High
+42,Mysuru,Medium
+42,Raichur,Medium
+42,Ramanagara,Medium
+42,Shivamogga,Medium
+42,Tumakuru,Medium
+42,Udupi,Medium
+42,Uttara Kannada,Medium
+42,Vijayapura,Medium
+42,Yadgir,Medium
+43,Bagalkote,Medium
+43,Ballari,Medium
+43,Belagavi,Low
+43,Bengaluru Rural,Medium
+43,Bengaluru Urban,Low
+43,Bidar,High
+43,Chamarajanagara,High
+43,Chikkaballapura,Low
+43,Chikkamagaluru,High
+43,Chitradurga,High
+43,Dakshina Kannada,Medium
+43,Davangere,Low
+43,Dharwad,High
+43,Gadag,Low
+43,Hassan,Medium
+43,Haveri,Low
+43,Kalaburagi,Low
+43,Kodagu,Low
+43,Kolar,Low
+43,Koppal,Low
+43,Mandya,Medium
+43,Mysuru,Low
+43,Raichur,High
+43,Ramanagara,Low
+43,Shivamogga,Low
+43,Tumakuru,High
+43,Udupi,Low
+43,Uttara Kannada,High
+43,Vijayapura,Low
+43,Yadgir,Medium
+44,Bagalkote,Medium
+44,Ballari,High
+44,Belagavi,High
+44,Bengaluru Rural,Low
+44,Bengaluru Urban,High
+44,Bidar,Low
+44,Chamarajanagara,Medium
+44,Chikkaballapura,High
+44,Chikkamagaluru,High
+44,Chitradurga,Low
+44,Dakshina Kannada,Low
+44,Davangere,Low
+44,Dharwad,Low
+44,Gadag,High
+44,Hassan,Medium
+44,Haveri,High
+44,Kalaburagi,Low
+44,Kodagu,Low
+44,Kolar,Medium
+44,Koppal,Medium
+44,Mandya,Low
+44,Mysuru,Low
+44,Raichur,High
+44,Ramanagara,Low
+44,Shivamogga,Medium
+44,Tumakuru,Medium
+44,Udupi,Low
+44,Uttara Kannada,Medium
+44,Vijayapura,Medium
+44,Yadgir,Low
+45,Bagalkote,Low
+45,Ballari,Medium
+45,Belagavi,Medium
+45,Bengaluru Rural,High
+45,Bengaluru Urban,Medium
+45,Bidar,Medium
+45,Chamarajanagara,Medium
+45,Chikkaballapura,Medium
+45,Chikkamagaluru,Low
+45,Chitradurga,Low
+45,Dakshina Kannada,Medium
+45,Davangere,Low
+45,Dharwad,Low
+45,Gadag,Medium
+45,Hassan,Low
+45,Haveri,Medium
+45,Kalaburagi,Medium
+45,Kodagu,Medium
+45,Kolar,Low
+45,Koppal,Medium
+45,Mandya,High
+45,Mysuru,Medium
+45,Raichur,Medium
+45,Ramanagara,High
+45,Shivamogga,Low
+45,Tumakuru,Medium
+45,Udupi,Medium
+45,Uttara Kannada,High
+45,Vijayapura,Medium
+45,Yadgir,Medium
+46,Bagalkote,Medium
+46,Ballari,Medium
+46,Belagavi,Medium
+46,Bengaluru Rural,High
+46,Bengaluru Urban,Medium
+46,Bidar,Medium
+46,Chamarajanagara,Low
+46,Chikkaballapura,Medium
+46,Chikkamagaluru,High
+46,Chitradurga,Medium
+46,Dakshina Kannada,Low
+46,Davangere,Low
+46,Dharwad,Medium
+46,Gadag,Low
+46,Hassan,Medium
+46,Haveri,High
+46,Kalaburagi,High
+46,Kodagu,Low
+46,Kolar,Low
+46,Koppal,Medium
+46,Mandya,Medium
+46,Mysuru,Low
+46,Raichur,Medium
+46,Ramanagara,Medium
+46,Shivamogga,Medium
+46,Tumakuru,Low
+46,Udupi,High
+46,Uttara Kannada,Low
+46,Vijayapura,Medium
+46,Yadgir,High
+47,Bagalkote,Medium
+47,Ballari,Medium
+47,Belagavi,Low
+47,Bengaluru Rural,Low
+47,Bengaluru Urban,Medium
+47,Bidar,Low
+47,Chamarajanagara,High
+47,Chikkaballapura,Low
+47,Chikkamagaluru,Low
+47,Chitradurga,High
+47,Dakshina Kannada,Medium
+47,Davangere,Low
+47,Dharwad,Medium
+47,Gadag,High
+47,Hassan,High
+47,Haveri,Medium
+47,Kalaburagi,Medium
+47,Kodagu,Low
+47,Kolar,Low
+47,Koppal,Low
+47,Mandya,Medium
+47,Mysuru,Low
+47,Raichur,Low
+47,Ramanagara,Medium
+47,Shivamogga,High
+47,Tumakuru,Medium
+47,Udupi,Low
+47,Uttara Kannada,Medium
+47,Vijayapura,Low
+47,Yadgir,High
+48,Bagalkote,Low
+48,Ballari,Medium
+48,Belagavi,Low
+48,Bengaluru Rural,Low
+48,Bengaluru Urban,High
+48,Bidar,High
+48,Chamarajanagara,Low
+48,Chikkaballapura,Low
+48,Chikkamagaluru,High
+48,Chitradurga,High
+48,Dakshina Kannada,Low
+48,Davangere,Medium
+48,Dharwad,Low
+48,Gadag,Medium
+48,Hassan,Medium
+48,Haveri,Medium
+48,Kalaburagi,Low
+48,Kodagu,Medium
+48,Kolar,Medium
+48,Koppal,Medium
+48,Mandya,High
+48,Mysuru,Low
+48,Raichur,Low
+48,Ramanagara,Medium
+48,Shivamogga,Low
+48,Tumakuru,Low
+48,Udupi,Medium
+48,Uttara Kannada,Medium
+48,Vijayapura,High
+48,Yadgir,Medium
+49,Bagalkote,Medium
+49,Ballari,High
+49,Belagavi,Low
+49,Bengaluru Rural,Medium
+49,Bengaluru Urban,Low
+49,Bidar,High
+49,Chamarajanagara,Low
+49,Chikkaballapura,Medium
+49,Chikkamagaluru,High
+49,Chitradurga,Low
+49,Dakshina Kannada,Medium
+49,Davangere,Medium
+49,Dharwad,Low
+49,Gadag,Low
+49,Hassan,Low
+49,Haveri,High
+49,Kalaburagi,Low
+49,Kodagu,Low
+49,Kolar,Medium
+49,Koppal,Low
+49,Mandya,Medium
+49,Mysuru,Low
+49,Raichur,Medium
+49,Ramanagara,Medium
+49,Shivamogga,High
+49,Tumakuru,Low
+49,Udupi,High
+49,Uttara Kannada,High
+49,Vijayapura,High
+49,Yadgir,High
+50,Bagalkote,Medium
+50,Ballari,Medium
+50,Belagavi,Medium
+50,Bengaluru Rural,High
+50,Bengaluru Urban,High
+50,Bidar,Medium
+50,Chamarajanagara,Low
+50,Chikkaballapura,Low
+50,Chikkamagaluru,Low
+50,Chitradurga,High
+50,Dakshina Kannada,Low
+50,Davangere,High
+50,Dharwad,Low
+50,Gadag,High
+50,Hassan,High
+50,Haveri,High
+50,Kalaburagi,Medium
+50,Kodagu,Medium
+50,Kolar,Low
+50,Koppal,Medium
+50,Mandya,High
+50,Mysuru,High
+50,Raichur,High
+50,Ramanagara,Low
+50,Shivamogga,High
+50,Tumakuru,High
+50,Udupi,Low
+50,Uttara Kannada,Low
+50,Vijayapura,Low
+50,Yadgir,High
+51,Bagalkote,Medium
+51,Ballari,Low
+51,Belagavi,Medium
+51,Bengaluru Rural,Low
+51,Bengaluru Urban,Medium
+51,Bidar,Medium
+51,Chamarajanagara,Low
+51,Chikkaballapura,Medium
+51,Chikkamagaluru,Low
+51,Chitradurga,High
+51,Dakshina Kannada,Medium
+51,Davangere,Low
+51,Dharwad,Low
+51,Gadag,Low
+51,Hassan,Low
+51,Haveri,High
+51,Kalaburagi,High
+51,Kodagu,Medium
+51,Kolar,High
+51,Koppal,High
+51,Mandya,Medium
+51,Mysuru,Medium
+51,Raichur,Medium
+51,Ramanagara,High
+51,Shivamogga,High
+51,Tumakuru,High
+51,Udupi,Medium
+51,Uttara Kannada,High
+51,Vijayapura,Low
+51,Yadgir,High
+52,Bagalkote,Low
+52,Ballari,Low
+52,Belagavi,Low
+52,Bengaluru Rural,Medium
+52,Bengaluru Urban,Medium
+52,Bidar,High
+52,Chamarajanagara,High
+52,Chikkaballapura,Medium
+52,Chikkamagaluru,Low
+52,Chitradurga,Low
+52,Dakshina Kannada,Medium
+52,Davangere,Low
+52,Dharwad,Medium
+52,Gadag,Medium
+52,Hassan,Medium
+52,Haveri,Medium
+52,Kalaburagi,High
+52,Kodagu,Low
+52,Kolar,Medium
+52,Koppal,Medium
+52,Mandya,Medium
+52,Mysuru,High
+52,Raichur,Low
+52,Ramanagara,Medium
+52,Shivamogga,Low
+52,Tumakuru,Medium
+52,Udupi,Medium
+52,Uttara Kannada,Medium
+52,Vijayapura,High
+52,Yadgir,Medium
+53,Bagalkote,Low
+53,Ballari,Low
+53,Belagavi,Medium
+53,Bengaluru Rural,Medium
+53,Bengaluru Urban,Medium
+53,Bidar,High
+53,Chamarajanagara,Medium
+53,Chikkaballapura,High
+53,Chikkamagaluru,Medium
+53,Chitradurga,Medium
+53,Dakshina Kannada,Medium
+53,Davangere,Medium
+53,Dharwad,Medium
+53,Gadag,High
+53,Hassan,Low
+53,Haveri,Low
+53,Kalaburagi,Low
+53,Kodagu,Low
+53,Kolar,Medium
+53,Koppal,Medium
+53,Mandya,Low
+53,Mysuru,Low
+53,Raichur,Medium
+53,Ramanagara,High
+53,Shivamogga,Medium
+53,Tumakuru,Low
+53,Udupi,Medium
+53,Uttara Kannada,Low
+53,Vijayapura,Medium
+53,Yadgir,Medium
+54,Bagalkote,Medium
+54,Ballari,Medium
+54,Belagavi,Low
+54,Bengaluru Rural,Low
+54,Bengaluru Urban,Medium
+54,Bidar,Medium
+54,Chamarajanagara,High
+54,Chikkaballapura,High
+54,Chikkamagaluru,Medium
+54,Chitradurga,Medium
+54,Dakshina Kannada,Medium
+54,Davangere,Low
+54,Dharwad,Medium
+54,Gadag,High
+54,Hassan,Low
+54,Haveri,Medium
+54,Kalaburagi,Medium
+54,Kodagu,Medium
+54,Kolar,Medium
+54,Koppal,Medium
+54,Mandya,Low
+54,Mysuru,Medium
+54,Raichur,Medium
+54,Ramanagara,Low
+54,Shivamogga,High
+54,Tumakuru,Medium
+54,Udupi,Medium
+54,Uttara Kannada,Medium
+54,Vijayapura,Low
+54,Yadgir,High
+55,Bagalkote,High
+55,Ballari,Medium
+55,Belagavi,Low
+55,Bengaluru Rural,Low
+55,Bengaluru Urban,Medium
+55,Bidar,Medium
+55,Chamarajanagara,High
+55,Chikkaballapura,Medium
+55,Chikkamagaluru,High
+55,Chitradurga,Medium
+55,Dakshina Kannada,Medium
+55,Davangere,High
+55,Dharwad,High
+55,Gadag,Low
+55,Hassan,Medium
+55,Haveri,Medium
+55,Kalaburagi,Medium
+55,Kodagu,Medium
+55,Kolar,Low
+55,Koppal,Medium
+55,Mandya,Low
+55,Mysuru,Low
+55,Raichur,Medium
+55,Ramanagara,Medium
+55,Shivamogga,Medium
+55,Tumakuru,Low
+55,Udupi,High
+55,Uttara Kannada,Medium
+55,Vijayapura,Low
+55,Yadgir,High
+56,Bagalkote,High
+56,Ballari,Low
+56,Belagavi,Low
+56,Bengaluru Rural,High
+56,Bengaluru Urban,Medium
+56,Bidar,Medium
+56,Chamarajanagara,Medium
+56,Chikkaballapura,High
+56,Chikkamagaluru,High
+56,Chitradurga,High
+56,Dakshina Kannada,Medium
+56,Davangere,High
+56,Dharwad,High
+56,Gadag,Medium
+56,Hassan,High
+56,Haveri,Medium
+56,Kalaburagi,Low
+56,Kodagu,High
+56,Kolar,Medium
+56,Koppal,Medium
+56,Mandya,Low
+56,Mysuru,High
+56,Raichur,Low
+56,Ramanagara,High
+56,Shivamogga,Medium
+56,Tumakuru,Low
+56,Udupi,Low
+56,Uttara Kannada,Low
+56,Vijayapura,Low
+56,Yadgir,Low
+57,Bagalkote,High
+57,Ballari,Medium
+57,Belagavi,Medium
+57,Bengaluru Rural,Medium
+57,Bengaluru Urban,Medium
+57,Bidar,Medium
+57,Chamarajanagara,Medium
+57,Chikkaballapura,Low
+57,Chikkamagaluru,Medium
+57,Chitradurga,High
+57,Dakshina Kannada,Medium
+57,Davangere,High
+57,Dharwad,Low
+57,Gadag,Low
+57,Hassan,Medium
+57,Haveri,Medium
+57,Kalaburagi,Medium
+57,Kodagu,Low
+57,Kolar,Medium
+57,Koppal,Medium
+57,Mandya,High
+57,Mysuru,Medium
+57,Raichur,Medium
+57,Ramanagara,Low
+57,Shivamogga,Medium
+57,Tumakuru,Low
+57,Udupi,Medium
+57,Uttara Kannada,Medium
+57,Vijayapura,Low
+57,Yadgir,Medium
+58,Bagalkote,Low
+58,Ballari,Medium
+58,Belagavi,Medium
+58,Bengaluru Rural,Medium
+58,Bengaluru Urban,Low
+58,Bidar,Medium
+58,Chamarajanagara,High
+58,Chikkaballapura,Medium
+58,Chikkamagaluru,Medium
+58,Chitradurga,Medium
+58,Dakshina Kannada,Medium
+58,Davangere,Medium
+58,Dharwad,Medium
+58,Gadag,High
+58,Hassan,Medium
+58,Haveri,Medium
+58,Kalaburagi,High
+58,Kodagu,High
+58,Kolar,Low
+58,Koppal,Medium
+58,Mandya,High
+58,Mysuru,Low
+58,Raichur,Medium
+58,Ramanagara,Medium
+58,Shivamogga,Low
+58,Tumakuru,Medium
+58,Udupi,Medium
+58,Uttara Kannada,Low
+58,Vijayapura,Low
+58,Yadgir,Medium
+59,Bagalkote,Low
+59,Ballari,Low
+59,Belagavi,Low
+59,Bengaluru Rural,Low
+59,Bengaluru Urban,Low
+59,Bidar,Low
+59,Chamarajanagara,Low
+59,Chikkaballapura,Medium
+59,Chikkamagaluru,Medium
+59,Chitradurga,Low
+59,Dakshina Kannada,Medium
+59,Davangere,High
+59,Dharwad,High
+59,Gadag,Medium
+59,Hassan,Medium
+59,Haveri,Low
+59,Kalaburagi,High
+59,Kodagu,Medium
+59,Kolar,Low
+59,Koppal,Medium
+59,Mandya,Low
+59,Mysuru,High
+59,Raichur,Medium
+59,Ramanagara,High
+59,Shivamogga,High
+59,Tumakuru,Low
+59,Udupi,Medium
+59,Uttara Kannada,Low
+59,Vijayapura,High
+59,Yadgir,High
+60,Bagalkote,Medium
+60,Ballari,Medium
+60,Belagavi,Medium
+60,Bengaluru Rural,Low
+60,Bengaluru Urban,High
+60,Bidar,Low
+60,Chamarajanagara,High
+60,Chikkaballapura,Medium
+60,Chikkamagaluru,Medium
+60,Chitradurga,Low
+60,Dakshina Kannada,High
+60,Davangere,Medium
+60,Dharwad,High
+60,Gadag,High
+60,Hassan,Low
+60,Haveri,Medium
+60,Kalaburagi,Low
+60,Kodagu,Medium
+60,Kolar,Low
+60,Koppal,Medium
+60,Mandya,Low
+60,Mysuru,Low
+60,Raichur,Low
+60,Ramanagara,High
+60,Shivamogga,High
+60,Tumakuru,High
+60,Udupi,Low
+60,Uttara Kannada,Medium
+60,Vijayapura,Low
+60,Yadgir,Medium
+61,Bagalkote,Medium
+61,Ballari,High
+61,Belagavi,Low
+61,Bengaluru Rural,High
+61,Bengaluru Urban,Low
+61,Bidar,High
+61,Chamarajanagara,Low
+61,Chikkaballapura,Low
+61,Chikkamagaluru,Medium
+61,Chitradurga,High
+61,Dakshina Kannada,Low
+61,Davangere,Low
+61,Dharwad,Low
+61,Gadag,Low
+61,Hassan,High
+61,Haveri,Low
+61,Kalaburagi,Low
+61,Kodagu,Low
+61,Kolar,High
+61,Koppal,High
+61,Mandya,Medium
+61,Mysuru,Medium
+61,Raichur,Medium
+61,Ramanagara,High
+61,Shivamogga,High
+61,Tumakuru,Medium
+61,Udupi,High
+61,Uttara Kannada,Low
+61,Vijayapura,Medium
+61,Yadgir,Medium
+62,Bagalkote,Low
+62,Ballari,High
+62,Belagavi,Medium
+62,Bengaluru Rural,High
+62,Bengaluru Urban,High
+62,Bidar,Low
+62,Chamarajanagara,Medium
+62,Chikkaballapura,Medium
+62,Chikkamagaluru,Low
+62,Chitradurga,Medium
+62,Dakshina Kannada,Low
+62,Davangere,Medium
+62,Dharwad,High
+62,Gadag,High
+62,Hassan,Medium
+62,Haveri,High
+62,Kalaburagi,High
+62,Kodagu,High
+62,Kolar,Low
+62,Koppal,High
+62,Mandya,Medium
+62,Mysuru,Medium
+62,Raichur,Medium
+62,Ramanagara,Low
+62,Shivamogga,High
+62,Tumakuru,Low
+62,Udupi,Medium
+62,Uttara Kannada,Medium
+62,Vijayapura,High
+62,Yadgir,Low
+63,Bagalkote,Low
+63,Ballari,Medium
+63,Belagavi,High
+63,Bengaluru Rural,Medium
+63,Bengaluru Urban,Medium
+63,Bidar,Medium
+63,Chamarajanagara,High
+63,Chikkaballapura,Medium
+63,Chikkamagaluru,Medium
+63,Chitradurga,Low
+63,Dakshina Kannada,Medium
+63,Davangere,Low
+63,Dharwad,Low
+63,Gadag,Medium
+63,Hassan,Low
+63,Haveri,High
+63,Kalaburagi,Medium
+63,Kodagu,High
+63,Kolar,High
+63,Koppal,Medium
+63,Mandya,Medium
+63,Mysuru,Low
+63,Raichur,Medium
+63,Ramanagara,High
+63,Shivamogga,Low
+63,Tumakuru,Medium
+63,Udupi,High
+63,Uttara Kannada,Medium
+63,Vijayapura,Low
+63,Yadgir,High
+64,Bagalkote,Low
+64,Ballari,Medium
+64,Belagavi,Low
+64,Bengaluru Rural,Low
+64,Bengaluru Urban,Low
+64,Bidar,Low
+64,Chamarajanagara,Low
+64,Chikkaballapura,Medium
+64,Chikkamagaluru,Medium
+64,Chitradurga,Medium
+64,Dakshina Kannada,Low
+64,Davangere,High
+64,Dharwad,Medium
+64,Gadag,High
+64,Hassan,High
+64,Haveri,Medium
+64,Kalaburagi,Low
+64,Kodagu,Medium
+64,Kolar,Low
+64,Koppal,High
+64,Mandya,Low
+64,Mysuru,Medium
+64,Raichur,Medium
+64,Ramanagara,Low
+64,Shivamogga,Low
+64,Tumakuru,Medium
+64,Udupi,Medium
+64,Uttara Kannada,Medium
+64,Vijayapura,Medium
+64,Yadgir,Medium
+65,Bagalkote,Medium
+65,Ballari,Medium
+65,Belagavi,Medium
+65,Bengaluru Rural,Medium
+65,Bengaluru Urban,Medium
+65,Bidar,Medium
+65,Chamarajanagara,Medium
+65,Chikkaballapura,Medium
+65,Chikkamagaluru,High
+65,Chitradurga,Medium
+65,Dakshina Kannada,Low
+65,Davangere,Low
+65,Dharwad,Medium
+65,Gadag,Low
+65,Hassan,High
+65,Haveri,High
+65,Kalaburagi,Medium
+65,Kodagu,Medium
+65,Kolar,Low
+65,Koppal,Low
+65,Mandya,High
+65,Mysuru,Medium
+65,Raichur,Low
+65,Ramanagara,High
+65,Shivamogga,Low
+65,Tumakuru,Medium
+65,Udupi,Medium
+65,Uttara Kannada,Medium
+65,Vijayapura,Medium
+65,Yadgir,Low
+66,Bagalkote,Medium
+66,Ballari,High
+66,Belagavi,Medium
+66,Bengaluru Rural,Low
+66,Bengaluru Urban,Medium
+66,Bidar,High
+66,Chamarajanagara,High
+66,Chikkaballapura,Medium
+66,Chikkamagaluru,Medium
+66,Chitradurga,High
+66,Dakshina Kannada,Medium
+66,Davangere,High
+66,Dharwad,High
+66,Gadag,High
+66,Hassan,Medium
+66,Haveri,High
+66,Kalaburagi,Medium
+66,Kodagu,High
+66,Kolar,Low
+66,Koppal,High
+66,Mandya,Medium
+66,Mysuru,Medium
+66,Raichur,Medium
+66,Ramanagara,Medium
+66,Shivamogga,High
+66,Tumakuru,Low
+66,Udupi,Low
+66,Uttara Kannada,Low
+66,Vijayapura,High
+66,Yadgir,High
+67,Bagalkote,Low
+67,Ballari,Medium
+67,Belagavi,Low
+67,Bengaluru Rural,Medium
+67,Bengaluru Urban,Low
+67,Bidar,Medium
+67,Chamarajanagara,Low
+67,Chikkaballapura,Medium
+67,Chikkamagaluru,High
+67,Chitradurga,Medium
+67,Dakshina Kannada,Medium
+67,Davangere,Low
+67,Dharwad,High
+67,Gadag,Low
+67,Hassan,Low
+67,Haveri,Low
+67,Kalaburagi,High
+67,Kodagu,Medium
+67,Kolar,Low
+67,Koppal,Medium
+67,Mandya,Medium
+67,Mysuru,Low
+67,Raichur,High
+67,Ramanagara,Low
+67,Shivamogga,High
+67,Tumakuru,Low
+67,Udupi,Medium
+67,Uttara Kannada,High
+67,Vijayapura,High
+67,Yadgir,Medium
+68,Bagalkote,Low
+68,Ballari,Low
+68,Belagavi,Medium
+68,Bengaluru Rural,Low
+68,Bengaluru Urban,Low
+68,Bidar,Low
+68,Chamarajanagara,Medium
+68,Chikkaballapura,Low
+68,Chikkamagaluru,Medium
+68,Chitradurga,Low
+68,Dakshina Kannada,Medium
+68,Davangere,High
+68,Dharwad,Medium
+68,Gadag,Medium
+68,Hassan,Low
+68,Haveri,High
+68,Kalaburagi,Low
+68,Kodagu,High
+68,Kolar,Medium
+68,Koppal,High
+68,Mandya,High
+68,Mysuru,Medium
+68,Raichur,Medium
+68,Ramanagara,High
+68,Shivamogga,Low
+68,Tumakuru,Low
+68,Udupi,High
+68,Uttara Kannada,Low
+68,Vijayapura,High
+68,Yadgir,Medium
+69,Bagalkote,Low
+69,Ballari,Medium
+69,Belagavi,Low
+69,Bengaluru Rural,Low
+69,Bengaluru Urban,Low
+69,Bidar,Medium
+69,Chamarajanagara,Low
+69,Chikkaballapura,Medium
+69,Chikkamagaluru,Medium
+69,Chitradurga,Medium
+69,Dakshina Kannada,Medium
+69,Davangere,Low
+69,Dharwad,Medium
+69,Gadag,High
+69,Hassan,High
+69,Haveri,Medium
+69,Kalaburagi,High
+69,Kodagu,High
+69,Kolar,Medium
+69,Koppal,High
+69,Mandya,Medium
+69,Mysuru,Low
+69,Raichur,Medium
+69,Ramanagara,High
+69,Shivamogga,Medium
+69,Tumakuru,Medium
+69,Udupi,High
+69,Uttara Kannada,Medium
+69,Vijayapura,Low
+69,Yadgir,Low
+70,Bagalkote,Low
+70,Ballari,Medium
+70,Belagavi,Low
+70,Bengaluru Rural,Medium
+70,Bengaluru Urban,Medium
+70,Bidar,Medium
+70,Chamarajanagara,High
+70,Chikkaballapura,Medium
+70,Chikkamagaluru,Low
+70,Chitradurga,Low
+70,Dakshina Kannada,Low
+70,Davangere,High
+70,Dharwad,High
+70,Gadag,Medium
+70,Hassan,Medium
+70,Haveri,Low
+70,Kalaburagi,Low
+70,Kodagu,Medium
+70,Kolar,Medium
+70,Koppal,Medium
+70,Mandya,High
+70,Mysuru,Medium
+70,Raichur,High
+70,Ramanagara,Low
+70,Shivamogga,Low
+70,Tumakuru,Low
+70,Udupi,Medium
+70,Uttara Kannada,High
+70,Vijayapura,Medium
+70,Yadgir,Medium
+71,Bagalkote,High
+71,Ballari,Low
+71,Belagavi,Medium
+71,Bengaluru Rural,Medium
+71,Bengaluru Urban,High
+71,Bidar,Medium
+71,Chamarajanagara,Low
+71,Chikkaballapura,Medium
+71,Chikkamagaluru,High
+71,Chitradurga,Medium
+71,Dakshina Kannada,Medium
+71,Davangere,High
+71,Dharwad,Medium
+71,Gadag,Medium
+71,Hassan,Medium
+71,Haveri,Low
+71,Kalaburagi,Low
+71,Kodagu,Medium
+71,Kolar,High
+71,Koppal,Low
+71,Mandya,Medium
+71,Mysuru,High
+71,Raichur,Medium
+71,Ramanagara,Medium
+71,Shivamogga,Medium
+71,Tumakuru,Medium
+71,Udupi,Medium
+71,Uttara Kannada,Medium
+71,Vijayapura,Medium
+71,Yadgir,Medium
+72,Bagalkote,Medium
+72,Ballari,Low
+72,Belagavi,Medium
+72,Bengaluru Rural,High
+72,Bengaluru Urban,Low
+72,Bidar,Medium
+72,Chamarajanagara,Low
+72,Chikkaballapura,Low
+72,Chikkamagaluru,Medium
+72,Chitradurga,Medium
+72,Dakshina Kannada,High
+72,Davangere,Low
+72,Dharwad,Low
+72,Gadag,High
+72,Hassan,High
+72,Haveri,Medium
+72,Kalaburagi,Low
+72,Kodagu,High
+72,Kolar,High
+72,Koppal,Medium
+72,Mandya,Low
+72,Mysuru,Medium
+72,Raichur,Low
+72,Ramanagara,High
+72,Shivamogga,Medium
+72,Tumakuru,Low
+72,Udupi,Low
+72,Uttara Kannada,High
+72,Vijayapura,Medium
+72,Yadgir,Low
+73,Bagalkote,Medium
+73,Ballari,Medium
+73,Belagavi,High
+73,Bengaluru Rural,Low
+73,Bengaluru Urban,Low
+73,Bidar,Medium
+73,Chamarajanagara,Medium
+73,Chikkaballapura,Medium
+73,Chikkamagaluru,Medium
+73,Chitradurga,Low
+73,Dakshina Kannada,High
+73,Davangere,Medium
+73,Dharwad,Medium
+73,Gadag,Medium
+73,Hassan,Low
+73,Haveri,High
+73,Kalaburagi,High
+73,Kodagu,Medium
+73,Kolar,Medium
+73,Koppal,High
+73,Mandya,Low
+73,Mysuru,Medium
+73,Raichur,High
+73,Ramanagara,Medium
+73,Shivamogga,Medium
+73,Tumakuru,Medium
+73,Udupi,Medium
+73,Uttara Kannada,Low
+73,Vijayapura,Low
+73,Yadgir,Medium
+74,Bagalkote,Medium
+74,Ballari,High
+74,Belagavi,Medium
+74,Bengaluru Rural,Low
+74,Bengaluru Urban,Medium
+74,Bidar,Medium
+74,Chamarajanagara,Low
+74,Chikkaballapura,Low
+74,Chikkamagaluru,High
+74,Chitradurga,High
+74,Dakshina Kannada,Medium
+74,Davangere,Low
+74,Dharwad,High
+74,Gadag,High
+74,Hassan,Medium
+74,Haveri,High
+74,Kalaburagi,Low
+74,Kodagu,Low
+74,Kolar,Medium
+74,Koppal,Low
+74,Mandya,Low
+74,Mysuru,Low
+74,Raichur,Low
+74,Ramanagara,High
+74,Shivamogga,High
+74,Tumakuru,High
+74,Udupi,Medium
+74,Uttara Kannada,Low
+74,Vijayapura,Low
+74,Yadgir,Low
+75,Bagalkote,Medium
+75,Ballari,High
+75,Belagavi,Low
+75,Bengaluru Rural,Medium
+75,Bengaluru Urban,Medium
+75,Bidar,Low
+75,Chamarajanagara,Medium
+75,Chikkaballapura,Medium
+75,Chikkamagaluru,Low
+75,Chitradurga,Medium
+75,Dakshina Kannada,Low
+75,Davangere,Low
+75,Dharwad,Medium
+75,Gadag,Low
+75,Hassan,Low
+75,Haveri,High
+75,Kalaburagi,Low
+75,Kodagu,Medium
+75,Kolar,Medium
+75,Koppal,Medium
+75,Mandya,High
+75,Mysuru,Low
+75,Raichur,High
+75,Ramanagara,Medium
+75,Shivamogga,Medium
+75,Tumakuru,Low
+75,Udupi,High
+75,Uttara Kannada,High
+75,Vijayapura,High
+75,Yadgir,Medium
+76,Bagalkote,Medium
+76,Ballari,Low
+76,Belagavi,Low
+76,Bengaluru Rural,Low
+76,Bengaluru Urban,Low
+76,Bidar,Medium
+76,Chamarajanagara,High
+76,Chikkaballapura,High
+76,Chikkamagaluru,Low
+76,Chitradurga,Medium
+76,Dakshina Kannada,High
+76,Davangere,Medium
+76,Dharwad,Medium
+76,Gadag,Medium
+76,Hassan,Low
+76,Haveri,Low
+76,Kalaburagi,High
+76,Kodagu,Low
+76,Kolar,Medium
+76,Koppal,Low
+76,Mandya,High
+76,Mysuru,Medium
+76,Raichur,High
+76,Ramanagara,Low
+76,Shivamogga,Low
+76,Tumakuru,Medium
+76,Udupi,Medium
+76,Uttara Kannada,High
+76,Vijayapura,Low
+76,Yadgir,Medium
+77,Bagalkote,Medium
+77,Ballari,Medium
+77,Belagavi,Medium
+77,Bengaluru Rural,Low
+77,Bengaluru Urban,High
+77,Bidar,Low
+77,Chamarajanagara,Low
+77,Chikkaballapura,Low
+77,Chikkamagaluru,High
+77,Chitradurga,Medium
+77,Dakshina Kannada,Low
+77,Davangere,High
+77,Dharwad,Medium
+77,Gadag,Medium
+77,Hassan,High
+77,Haveri,Medium
+77,Kalaburagi,Low
+77,Kodagu,Low
+77,Kolar,Low
+77,Koppal,Medium
+77,Mandya,High
+77,Mysuru,Medium
+77,Raichur,Medium
+77,Ramanagara,High
+77,Shivamogga,Low
+77,Tumakuru,Medium
+77,Udupi,High
+77,Uttara Kannada,Medium
+77,Vijayapura,Medium
+77,Yadgir,Medium
+78,Bagalkote,Low
+78,Ballari,Medium
+78,Belagavi,Low
+78,Bengaluru Rural,Medium
+78,Bengaluru Urban,Medium
+78,Bidar,Medium
+78,Chamarajanagara,High
+78,Chikkaballapura,Low
+78,Chikkamagaluru,Medium
+78,Chitradurga,Low
+78,Dakshina Kannada,Medium
+78,Davangere,Medium
+78,Dharwad,High
+78,Gadag,Low
+78,Hassan,Medium
+78,Haveri,Low
+78,Kalaburagi,Medium
+78,Kodagu,Medium
+78,Kolar,Medium
+78,Koppal,Medium
+78,Mandya,Medium
+78,Mysuru,Low
+78,Raichur,Low
+78,Ramanagara,High
+78,Shivamogga,Medium
+78,Tumakuru,Medium
+78,Udupi,Medium
+78,Uttara Kannada,Medium
+78,Vijayapura,Low
+78,Yadgir,Low
+79,Bagalkote,Medium
+79,Ballari,High
+79,Belagavi,Low
+79,Bengaluru Rural,Low
+79,Bengaluru Urban,Low
+79,Bidar,Medium
+79,Chamarajanagara,High
+79,Chikkaballapura,High
+79,Chikkamagaluru,Low
+79,Chitradurga,Medium
+79,Dakshina Kannada,Medium
+79,Davangere,High
+79,Dharwad,High
+79,Gadag,High
+79,Hassan,Medium
+79,Haveri,Medium
+79,Kalaburagi,Medium
+79,Kodagu,Medium
+79,Kolar,High
+79,Koppal,High
+79,Mandya,Low
+79,Mysuru,High
+79,Raichur,Low
+79,Ramanagara,Medium
+79,Shivamogga,Low
+79,Tumakuru,Medium
+79,Udupi,Medium
+79,Uttara Kannada,Medium
+79,Vijayapura,High
+79,Yadgir,Medium
+80,Bagalkote,High
+80,Ballari,Low
+80,Belagavi,Medium
+80,Bengaluru Rural,Medium
+80,Bengaluru Urban,Low
+80,Bidar,Low
+80,Chamarajanagara,Medium
+80,Chikkaballapura,Medium
+80,Chikkamagaluru,High
+80,Chitradurga,Low
+80,Dakshina Kannada,Medium
+80,Davangere,Low
+80,Dharwad,High
+80,Gadag,High
+80,Hassan,Low
+80,Haveri,Medium
+80,Kalaburagi,Medium
+80,Kodagu,High
+80,Kolar,High
+80,Koppal,Medium
+80,Mandya,High
+80,Mysuru,Medium
+80,Raichur,Medium
+80,Ramanagara,Medium
+80,Shivamogga,Low
+80,Tumakuru,High
+80,Udupi,Medium
+80,Uttara Kannada,Medium
+80,Vijayapura,High
+80,Yadgir,Medium
+81,Bagalkote,Medium
+81,Ballari,Medium
+81,Belagavi,Low
+81,Bengaluru Rural,High
+81,Bengaluru Urban,Medium
+81,Bidar,Low
+81,Chamarajanagara,Medium
+81,Chikkaballapura,High
+81,Chikkamagaluru,High
+81,Chitradurga,Low
+81,Dakshina Kannada,Medium
+81,Davangere,Low
+81,Dharwad,Low
+81,Gadag,High
+81,Hassan,Low
+81,Haveri,Low
+81,Kalaburagi,Medium
+81,Kodagu,Medium
+81,Kolar,High
+81,Koppal,High
+81,Mandya,High
+81,Mysuru,Low
+81,Raichur,Medium
+81,Ramanagara,Low
+81,Shivamogga,High
+81,Tumakuru,Low
+81,Udupi,Medium
+81,Uttara Kannada,High
+81,Vijayapura,Medium
+81,Yadgir,High
+82,Bagalkote,Low
+82,Ballari,Low
+82,Belagavi,High
+82,Bengaluru Rural,Medium
+82,Bengaluru Urban,High
+82,Bidar,Medium
+82,Chamarajanagara,Medium
+82,Chikkaballapura,High
+82,Chikkamagaluru,High
+82,Chitradurga,Medium
+82,Dakshina Kannada,Medium
+82,Davangere,Medium
+82,Dharwad,Medium
+82,Gadag,Medium
+82,Hassan,High
+82,Haveri,High
+82,Kalaburagi,High
+82,Kodagu,Low
+82,Kolar,Medium
+82,Koppal,High
+82,Mandya,Medium
+82,Mysuru,Low
+82,Raichur,Medium
+82,Ramanagara,Medium
+82,Shivamogga,Medium
+82,Tumakuru,Low
+82,Udupi,Medium
+82,Uttara Kannada,Medium
+82,Vijayapura,High
+82,Yadgir,Medium
+83,Bagalkote,Medium
+83,Ballari,Medium
+83,Belagavi,Low
+83,Bengaluru Rural,Medium
+83,Bengaluru Urban,Low
+83,Bidar,Medium
+83,Chamarajanagara,High
+83,Chikkaballapura,Medium
+83,Chikkamagaluru,Low
+83,Chitradurga,Medium
+83,Dakshina Kannada,Medium
+83,Davangere,Low
+83,Dharwad,Low
+83,Gadag,Low
+83,Hassan,Medium
+83,Haveri,High
+83,Kalaburagi,Medium
+83,Kodagu,High
+83,Kolar,Low
+83,Koppal,Low
+83,Mandya,Low
+83,Mysuru,Low
+83,Raichur,High
+83,Ramanagara,High
+83,Shivamogga,Medium
+83,Tumakuru,Medium
+83,Udupi,Low
+83,Uttara Kannada,Medium
+83,Vijayapura,Medium
+83,Yadgir,Low
+84,Bagalkote,High
+84,Ballari,Medium
+84,Belagavi,Medium
+84,Bengaluru Rural,Medium
+84,Bengaluru Urban,Medium
+84,Bidar,High
+84,Chamarajanagara,High
+84,Chikkaballapura,Low
+84,Chikkamagaluru,High
+84,Chitradurga,High
+84,Dakshina Kannada,Medium
+84,Davangere,High
+84,Dharwad,Low
+84,Gadag,Medium
+84,Hassan,Medium
+84,Haveri,Medium
+84,Kalaburagi,Medium
+84,Kodagu,Medium
+84,Kolar,Medium
+84,Koppal,High
+84,Mandya,Medium
+84,Mysuru,Medium
+84,Raichur,High
+84,Ramanagara,High
+84,Shivamogga,Low
+84,Tumakuru,Medium
+84,Udupi,Medium
+84,Uttara Kannada,Medium
+84,Vijayapura,Low
+84,Yadgir,Medium
+85,Bagalkote,Medium
+85,Ballari,High
+85,Belagavi,Medium
+85,Bengaluru Rural,Low
+85,Bengaluru Urban,Medium
+85,Bidar,Medium
+85,Chamarajanagara,Medium
+85,Chikkaballapura,Medium
+85,Chikkamagaluru,Medium
+85,Chitradurga,Low
+85,Dakshina Kannada,Medium
+85,Davangere,High
+85,Dharwad,Medium
+85,Gadag,Medium
+85,Hassan,Low
+85,Haveri,Medium
+85,Kalaburagi,Medium
+85,Kodagu,Medium
+85,Kolar,Low
+85,Koppal,Medium
+85,Mandya,Medium
+85,Mysuru,Medium
+85,Raichur,Medium
+85,Ramanagara,Medium
+85,Shivamogga,Low
+85,Tumakuru,Medium
+85,Udupi,Low
+85,Uttara Kannada,Low
+85,Vijayapura,Low
+85,Yadgir,High
+86,Bagalkote,Medium
+86,Ballari,High
+86,Belagavi,Medium
+86,Bengaluru Rural,Low
+86,Bengaluru Urban,Medium
+86,Bidar,Medium
+86,Chamarajanagara,High
+86,Chikkaballapura,Medium
+86,Chikkamagaluru,Medium
+86,Chitradurga,Low
+86,Dakshina Kannada,Low
+86,Davangere,Low
+86,Dharwad,High
+86,Gadag,Medium
+86,Hassan,Low
+86,Haveri,High
+86,Kalaburagi,Medium
+86,Kodagu,Low
+86,Kolar,Medium
+86,Koppal,Medium
+86,Mandya,Medium
+86,Mysuru,High
+86,Raichur,High
+86,Ramanagara,Medium
+86,Shivamogga,Low
+86,Tumakuru,High
+86,Udupi,High
+86,Uttara Kannada,High
+86,Vijayapura,Medium
+86,Yadgir,High
+87,Bagalkote,Medium
+87,Ballari,Medium
+87,Belagavi,High
+87,Bengaluru Rural,Medium
+87,Bengaluru Urban,Medium
+87,Bidar,Low
+87,Chamarajanagara,High
+87,Chikkaballapura,Medium
+87,Chikkamagaluru,High
+87,Chitradurga,Medium
+87,Dakshina Kannada,High
+87,Davangere,Medium
+87,Dharwad,Medium
+87,Gadag,High
+87,Hassan,Low
+87,Haveri,Medium
+87,Kalaburagi,Low
+87,Kodagu,Low
+87,Kolar,Medium
+87,Koppal,Medium
+87,Mandya,High
+87,Mysuru,High
+87,Raichur,Low
+87,Ramanagara,Medium
+87,Shivamogga,Low
+87,Tumakuru,High
+87,Udupi,High
+87,Uttara Kannada,Medium
+87,Vijayapura,Medium
+87,Yadgir,Low
+88,Bagalkote,High
+88,Ballari,Medium
+88,Belagavi,Medium
+88,Bengaluru Rural,High
+88,Bengaluru Urban,High
+88,Bidar,High
+88,Chamarajanagara,Medium
+88,Chikkaballapura,High
+88,Chikkamagaluru,Medium
+88,Chitradurga,Low
+88,Dakshina Kannada,Medium
+88,Davangere,High
+88,Dharwad,Medium
+88,Gadag,Low
+88,Hassan,Low
+88,Haveri,Low
+88,Kalaburagi,Medium
+88,Kodagu,High
+88,Kolar,Medium
+88,Koppal,High
+88,Mandya,High
+88,Mysuru,Low
+88,Raichur,Low
+88,Ramanagara,High
+88,Shivamogga,Medium
+88,Tumakuru,Medium
+88,Udupi,Medium
+88,Uttara Kannada,Medium
+88,Vijayapura,Low
+88,Yadgir,Low
+89,Bagalkote,Medium
+89,Ballari,Medium
+89,Belagavi,Low
+89,Bengaluru Rural,Low
+89,Bengaluru Urban,High
+89,Bidar,Low
+89,Chamarajanagara,Medium
+89,Chikkaballapura,Low
+89,Chikkamagaluru,Low
+89,Chitradurga,High
+89,Dakshina Kannada,Low
+89,Davangere,Medium
+89,Dharwad,Medium
+89,Gadag,High
+89,Hassan,Low
+89,Haveri,Medium
+89,Kalaburagi,Medium
+89,Kodagu,Low
+89,Kolar,Medium
+89,Koppal,Medium
+89,Mandya,Medium
+89,Mysuru,Medium
+89,Raichur,High
+89,Ramanagara,Medium
+89,Shivamogga,Medium
+89,Tumakuru,Low
+89,Udupi,Low
+89,Uttara Kannada,High
+89,Vijayapura,Medium
+89,Yadgir,Low
+90,Bagalkote,Medium
+90,Ballari,Medium
+90,Belagavi,High
+90,Bengaluru Rural,Medium
+90,Bengaluru Urban,High
+90,Bidar,Low
+90,Chamarajanagara,High
+90,Chikkaballapura,Medium
+90,Chikkamagaluru,Medium
+90,Chitradurga,Medium
+90,Dakshina Kannada,Medium
+90,Davangere,High
+90,Dharwad,High
+90,Gadag,High
+90,Hassan,Low
+90,Haveri,Low
+90,Kalaburagi,Low
+90,Kodagu,Low
+90,Kolar,Low
+90,Koppal,Low
+90,Mandya,Medium
+90,Mysuru,Medium
+90,Raichur,High
+90,Ramanagara,Low
+90,Shivamogga,Medium
+90,Tumakuru,Low
+90,Udupi,Medium
+90,Uttara Kannada,High
+90,Vijayapura,High
+90,Yadgir,Medium
+91,Bagalkote,Low
+91,Ballari,Low
+91,Belagavi,High
+91,Bengaluru Rural,Medium
+91,Bengaluru Urban,High
+91,Bidar,Medium
+91,Chamarajanagara,High
+91,Chikkaballapura,High
+91,Chikkamagaluru,High
+91,Chitradurga,Medium
+91,Dakshina Kannada,High
+91,Davangere,Low
+91,Dharwad,Low
+91,Gadag,Medium
+91,Hassan,Low
+91,Haveri,Medium
+91,Kalaburagi,Medium
+91,Kodagu,High
+91,Kolar,Medium
+91,Koppal,Low
+91,Mandya,High
+91,Mysuru,High
+91,Raichur,High
+91,Ramanagara,Medium
+91,Shivamogga,High
+91,Tumakuru,Medium
+91,Udupi,Low
+91,Uttara Kannada,High
+91,Vijayapura,Medium
+91,Yadgir,High
+92,Bagalkote,Low
+92,Ballari,Medium
+92,Belagavi,Low
+92,Bengaluru Rural,Medium
+92,Bengaluru Urban,Medium
+92,Bidar,Medium
+92,Chamarajanagara,Medium
+92,Chikkaballapura,Medium
+92,Chikkamagaluru,Medium
+92,Chitradurga,Low
+92,Dakshina Kannada,Medium
+92,Davangere,Low
+92,Dharwad,Low
+92,Gadag,Medium
+92,Hassan,Medium
+92,Haveri,Medium
+92,Kalaburagi,Medium
+92,Kodagu,Medium
+92,Kolar,Medium
+92,Koppal,Medium
+92,Mandya,Medium
+92,Mysuru,High
+92,Raichur,High
+92,Ramanagara,High
+92,Shivamogga,Medium
+92,Tumakuru,High
+92,Udupi,Medium
+92,Uttara Kannada,Low
+92,Vijayapura,Low
+92,Yadgir,Medium
+93,Bagalkote,Medium
+93,Ballari,Low
+93,Belagavi,Medium
+93,Bengaluru Rural,High
+93,Bengaluru Urban,High
+93,Bidar,Low
+93,Chamarajanagara,Medium
+93,Chikkaballapura,Medium
+93,Chikkamagaluru,High
+93,Chitradurga,Low
+93,Dakshina Kannada,Low
+93,Davangere,Low
+93,Dharwad,High
+93,Gadag,Medium
+93,Hassan,Medium
+93,Haveri,Low
+93,Kalaburagi,Low
+93,Kodagu,Medium
+93,Kolar,Medium
+93,Koppal,Medium
+93,Mandya,Medium
+93,Mysuru,Medium
+93,Raichur,Medium
+93,Ramanagara,Low
+93,Shivamogga,Medium
+93,Tumakuru,High
+93,Udupi,High
+93,Uttara Kannada,Medium
+93,Vijayapura,Medium
+93,Yadgir,Medium
+94,Bagalkote,Low
+94,Ballari,Low
+94,Belagavi,Medium
+94,Bengaluru Rural,High
+94,Bengaluru Urban,Low
+94,Bidar,Medium
+94,Chamarajanagara,Low
+94,Chikkaballapura,Medium
+94,Chikkamagaluru,Medium
+94,Chitradurga,Medium
+94,Dakshina Kannada,Medium
+94,Davangere,High
+94,Dharwad,Low
+94,Gadag,Low
+94,Hassan,Low
+94,Haveri,Medium
+94,Kalaburagi,Medium
+94,Kodagu,Medium
+94,Kolar,Medium
+94,Koppal,Medium
+94,Mandya,Medium
+94,Mysuru,High
+94,Raichur,High
+94,Ramanagara,Medium
+94,Shivamogga,High
+94,Tumakuru,High
+94,Udupi,Low
+94,Uttara Kannada,Medium
+94,Vijayapura,Low
+94,Yadgir,Medium
+95,Bagalkote,Medium
+95,Ballari,Medium
+95,Belagavi,Medium
+95,Bengaluru Rural,High
+95,Bengaluru Urban,Low
+95,Bidar,Medium
+95,Chamarajanagara,Medium
+95,Chikkaballapura,High
+95,Chikkamagaluru,Low
+95,Chitradurga,Medium
+95,Dakshina Kannada,Low
+95,Davangere,Medium
+95,Dharwad,High
+95,Gadag,Medium
+95,Hassan,High
+95,Haveri,Medium
+95,Kalaburagi,Low
+95,Kodagu,Low
+95,Kolar,Medium
+95,Koppal,Low
+95,Mandya,Medium
+95,Mysuru,Low
+95,Raichur,Medium
+95,Ramanagara,Low
+95,Shivamogga,Medium
+95,Tumakuru,Medium
+95,Udupi,Medium
+95,Uttara Kannada,High
+95,Vijayapura,Low
+95,Yadgir,Medium
+96,Bagalkote,Low
+96,Ballari,Medium
+96,Belagavi,Low
+96,Bengaluru Rural,High
+96,Bengaluru Urban,Low
+96,Bidar,Medium
+96,Chamarajanagara,Medium
+96,Chikkaballapura,Medium
+96,Chikkamagaluru,High
+96,Chitradurga,Low
+96,Dakshina Kannada,High
+96,Davangere,Medium
+96,Dharwad,High
+96,Gadag,High
+96,Hassan,Medium
+96,Haveri,High
+96,Kalaburagi,Medium
+96,Kodagu,Low
+96,Kolar,Medium
+96,Koppal,Medium
+96,Mandya,Medium
+96,Mysuru,High
+96,Raichur,Medium
+96,Ramanagara,Medium
+96,Shivamogga,Low
+96,Tumakuru,Medium
+96,Udupi,High
+96,Uttara Kannada,Medium
+96,Vijayapura,High
+96,Yadgir,Low
+97,Bagalkote,Medium
+97,Ballari,Medium
+97,Belagavi,Low
+97,Bengaluru Rural,Low
+97,Bengaluru Urban,Low
+97,Bidar,Medium
+97,Chamarajanagara,High
+97,Chikkaballapura,Low
+97,Chikkamagaluru,High
+97,Chitradurga,Medium
+97,Dakshina Kannada,Medium
+97,Davangere,High
+97,Dharwad,Low
+97,Gadag,Low
+97,Hassan,High
+97,Haveri,Medium
+97,Kalaburagi,High
+97,Kodagu,Medium
+97,Kolar,High
+97,Koppal,Low
+97,Mandya,High
+97,Mysuru,Medium
+97,Raichur,Low
+97,Ramanagara,Low
+97,Shivamogga,Low
+97,Tumakuru,High
+97,Udupi,Low
+97,Uttara Kannada,Low
+97,Vijayapura,Medium
+97,Yadgir,Low
+98,Bagalkote,Medium
+98,Ballari,High
+98,Belagavi,Medium
+98,Bengaluru Rural,Medium
+98,Bengaluru Urban,Low
+98,Bidar,Low
+98,Chamarajanagara,High
+98,Chikkaballapura,Medium
+98,Chikkamagaluru,Medium
+98,Chitradurga,Medium
+98,Dakshina Kannada,Low
+98,Davangere,Low
+98,Dharwad,Medium
+98,Gadag,Medium
+98,Hassan,High
+98,Haveri,Medium
+98,Kalaburagi,Low
+98,Kodagu,High
+98,Kolar,Medium
+98,Koppal,Low
+98,Mandya,Low
+98,Mysuru,Low
+98,Raichur,Medium
+98,Ramanagara,Medium
+98,Shivamogga,Low
+98,Tumakuru,Medium
+98,Udupi,Low
+98,Uttara Kannada,Medium
+98,Vijayapura,Medium
+98,Yadgir,High
+99,Bagalkote,High
+99,Ballari,High
+99,Belagavi,High
+99,Bengaluru Rural,Low
+99,Bengaluru Urban,Low
+99,Bidar,Medium
+99,Chamarajanagara,High
+99,Chikkaballapura,High
+99,Chikkamagaluru,Low
+99,Chitradurga,Low
+99,Dakshina Kannada,High
+99,Davangere,Medium
+99,Dharwad,High
+99,Gadag,Medium
+99,Hassan,Medium
+99,Haveri,Medium
+99,Kalaburagi,Medium
+99,Kodagu,Medium
+99,Kolar,Medium
+99,Koppal,Medium
+99,Mandya,High
+99,Mysuru,Medium
+99,Raichur,Medium
+99,Ramanagara,Medium
+99,Shivamogga,Medium
+99,Tumakuru,High
+99,Udupi,Medium
+99,Uttara Kannada,Medium
+99,Vijayapura,Low
+99,Yadgir,Medium
+100,Bagalkote,High
+100,Ballari,High
+100,Belagavi,Low
+100,Bengaluru Rural,Low
+100,Bengaluru Urban,Medium
+100,Bidar,Medium
+100,Chamarajanagara,Low
+100,Chikkaballapura,Low
+100,Chikkamagaluru,Low
+100,Chitradurga,Medium
+100,Dakshina Kannada,Medium
+100,Davangere,Low
+100,Dharwad,Low
+100,Gadag,High
+100,Hassan,Low
+100,Haveri,Low
+100,Kalaburagi,High
+100,Kodagu,Low
+100,Kolar,Medium
+100,Koppal,Low
+100,Mandya,Medium
+100,Mysuru,Low
+100,Raichur,High
+100,Ramanagara,Medium
+100,Shivamogga,Low
+100,Tumakuru,High
+100,Udupi,Medium
+100,Uttara Kannada,High
+100,Vijayapura,Medium
+100,Yadgir,High
+101,Bagalkote,Medium
+101,Ballari,Low
+101,Belagavi,Low
+101,Bengaluru Rural,Medium
+101,Bengaluru Urban,High
+101,Bidar,Low
+101,Chamarajanagara,Medium
+101,Chikkaballapura,Low
+101,Chikkamagaluru,Low
+101,Chitradurga,High
+101,Dakshina Kannada,High
+101,Davangere,High
+101,Dharwad,Low
+101,Gadag,High
+101,Hassan,Medium
+101,Haveri,Medium
+101,Kalaburagi,Medium
+101,Kodagu,Low
+101,Kolar,Low
+101,Koppal,Medium
+101,Mandya,High
+101,Mysuru,Low
+101,Raichur,Low
+101,Ramanagara,Low
+101,Shivamogga,Medium
+101,Tumakuru,Medium
+101,Udupi,Medium
+101,Uttara Kannada,High
+101,Vijayapura,High
+101,Yadgir,Medium
+102,Bagalkote,Medium
+102,Ballari,Low
+102,Belagavi,High
+102,Bengaluru Rural,High
+102,Bengaluru Urban,Low
+102,Bidar,Medium
+102,Chamarajanagara,Low
+102,Chikkaballapura,High
+102,Chikkamagaluru,High
+102,Chitradurga,Medium
+102,Dakshina Kannada,High
+102,Davangere,Low
+102,Dharwad,Medium
+102,Gadag,High
+102,Hassan,High
+102,Haveri,Low
+102,Kalaburagi,Medium
+102,Kodagu,Low
+102,Kolar,Low
+102,Koppal,Low
+102,Mandya,High
+102,Mysuru,Low
+102,Raichur,Low
+102,Ramanagara,High
+102,Shivamogga,Low
+102,Tumakuru,Medium
+102,Udupi,Low
+102,Uttara Kannada,Low
+102,Vijayapura,High
+102,Yadgir,Medium
+103,Bagalkote,Medium
+103,Ballari,Medium
+103,Belagavi,Low
+103,Bengaluru Rural,Medium
+103,Bengaluru Urban,Medium
+103,Bidar,Low
+103,Chamarajanagara,High
+103,Chikkaballapura,High
+103,Chikkamagaluru,Low
+103,Chitradurga,High
+103,Dakshina Kannada,Medium
+103,Davangere,Medium
+103,Dharwad,Low
+103,Gadag,Medium
+103,Hassan,Medium
+103,Haveri,Medium
+103,Kalaburagi,Medium
+103,Kodagu,Medium
+103,Kolar,Low
+103,Koppal,High
+103,Mandya,Low
+103,Mysuru,Low
+103,Raichur,Medium
+103,Ramanagara,High
+103,Shivamogga,Low
+103,Tumakuru,Medium
+103,Udupi,High
+103,Uttara Kannada,Medium
+103,Vijayapura,Medium
+103,Yadgir,Low
+104,Bagalkote,Low
+104,Ballari,High
+104,Belagavi,Medium
+104,Bengaluru Rural,Medium
+104,Bengaluru Urban,Medium
+104,Bidar,Low
+104,Chamarajanagara,Low
+104,Chikkaballapura,High
+104,Chikkamagaluru,Medium
+104,Chitradurga,Low
+104,Dakshina Kannada,Low
+104,Davangere,Low
+104,Dharwad,Low
+104,Gadag,Medium
+104,Hassan,Low
+104,Haveri,High
+104,Kalaburagi,Medium
+104,Kodagu,High
+104,Kolar,Low
+104,Koppal,Low
+104,Mandya,Low
+104,Mysuru,Medium
+104,Raichur,High
+104,Ramanagara,Medium
+104,Shivamogga,High
+104,Tumakuru,Medium
+104,Udupi,Low
+104,Uttara Kannada,High
+104,Vijayapura,Medium
+104,Yadgir,Medium
+105,Bagalkote,High
+105,Ballari,High
+105,Belagavi,Medium
+105,Bengaluru Rural,Medium
+105,Bengaluru Urban,High
+105,Bidar,Low
+105,Chamarajanagara,Medium
+105,Chikkaballapura,Medium
+105,Chikkamagaluru,Medium
+105,Chitradurga,Medium
+105,Dakshina Kannada,Low
+105,Davangere,Medium
+105,Dharwad,Medium
+105,Gadag,Medium
+105,Hassan,Medium
+105,Haveri,Low
+105,Kalaburagi,High
+105,Kodagu,Low
+105,Kolar,Low
+105,Koppal,Medium
+105,Mandya,Low
+105,Mysuru,Medium
+105,Raichur,Medium
+105,Ramanagara,Low
+105,Shivamogga,Medium
+105,Tumakuru,Medium
+105,Udupi,Low
+105,Uttara Kannada,High
+105,Vijayapura,Low
+105,Yadgir,Medium
+106,Bagalkote,Low
+106,Ballari,Low
+106,Belagavi,Low
+106,Bengaluru Rural,Medium
+106,Bengaluru Urban,Low
+106,Bidar,Medium
+106,Chamarajanagara,Medium
+106,Chikkaballapura,Low
+106,Chikkamagaluru,Low
+106,Chitradurga,Medium
+106,Dakshina Kannada,Low
+106,Davangere,High
+106,Dharwad,Medium
+106,Gadag,Medium
+106,Hassan,High
+106,Haveri,Low
+106,Kalaburagi,Medium
+106,Kodagu,High
+106,Kolar,Low
+106,Koppal,Medium
+106,Mandya,Medium
+106,Mysuru,Low
+106,Raichur,Medium
+106,Ramanagara,High
+106,Shivamogga,Low
+106,Tumakuru,Medium
+106,Udupi,Medium
+106,Uttara Kannada,High
+106,Vijayapura,Medium
+106,Yadgir,High
+107,Bagalkote,Low
+107,Ballari,Medium
+107,Belagavi,Low
+107,Bengaluru Rural,High
+107,Bengaluru Urban,Medium
+107,Bidar,Medium
+107,Chamarajanagara,Low
+107,Chikkaballapura,Low
+107,Chikkamagaluru,Medium
+107,Chitradurga,Medium
+107,Dakshina Kannada,High
+107,Davangere,Medium
+107,Dharwad,Low
+107,Gadag,High
+107,Hassan,Low
+107,Haveri,High
+107,Kalaburagi,Low
+107,Kodagu,High
+107,Kolar,Low
+107,Koppal,Medium
+107,Mandya,Medium
+107,Mysuru,High
+107,Raichur,High
+107,Ramanagara,Medium
+107,Shivamogga,Medium
+107,Tumakuru,Low
+107,Udupi,Medium
+107,Uttara Kannada,High
+107,Vijayapura,Low
+107,Yadgir,Medium
+108,Bagalkote,Medium
+108,Ballari,Low
+108,Belagavi,Medium
+108,Bengaluru Rural,High
+108,Bengaluru Urban,Low
+108,Bidar,High
+108,Chamarajanagara,Medium
+108,Chikkaballapura,High
+108,Chikkamagaluru,Medium
+108,Chitradurga,Medium
+108,Dakshina Kannada,Low
+108,Davangere,Medium
+108,Dharwad,Medium
+108,Gadag,Medium
+108,Hassan,Low
+108,Haveri,Low
+108,Kalaburagi,High
+108,Kodagu,Low
+108,Kolar,High
+108,Koppal,High
+108,Mandya,Low
+108,Mysuru,Medium
+108,Raichur,Medium
+108,Ramanagara,High
+108,Shivamogga,High
+108,Tumakuru,Medium
+108,Udupi,Medium
+108,Uttara Kannada,Low
+108,Vijayapura,Medium
+108,Yadgir,Medium
+109,Bagalkote,Medium
+109,Ballari,Low
+109,Belagavi,Medium
+109,Bengaluru Rural,Medium
+109,Bengaluru Urban,High
+109,Bidar,Medium
+109,Chamarajanagara,Medium
+109,Chikkaballapura,Low
+109,Chikkamagaluru,Medium
+109,Chitradurga,High
+109,Dakshina Kannada,Medium
+109,Davangere,Low
+109,Dharwad,Medium
+109,Gadag,Low
+109,Hassan,High
+109,Haveri,Low
+109,Kalaburagi,Medium
+109,Kodagu,Medium
+109,Kolar,Medium
+109,Koppal,Medium
+109,Mandya,High
+109,Mysuru,Low
+109,Raichur,Medium
+109,Ramanagara,Low
+109,Shivamogga,Low
+109,Tumakuru,Medium
+109,Udupi,Low
+109,Uttara Kannada,High
+109,Vijayapura,Low
+109,Yadgir,Medium
+110,Bagalkote,Low
+110,Ballari,High
+110,Belagavi,Low
+110,Bengaluru Rural,Medium
+110,Bengaluru Urban,Low
+110,Bidar,High
+110,Chamarajanagara,Low
+110,Chikkaballapura,High
+110,Chikkamagaluru,Low
+110,Chitradurga,High
+110,Dakshina Kannada,Medium
+110,Davangere,Medium
+110,Dharwad,Low
+110,Gadag,High
+110,Hassan,Medium
+110,Haveri,Low
+110,Kalaburagi,Medium
+110,Kodagu,Low
+110,Kolar,Medium
+110,Koppal,Medium
+110,Mandya,Low
+110,Mysuru,Medium
+110,Raichur,Medium
+110,Ramanagara,Medium
+110,Shivamogga,High
+110,Tumakuru,High
+110,Udupi,Medium
+110,Uttara Kannada,Low
+110,Vijayapura,Medium
+110,Yadgir,Medium
+111,Bagalkote,High
+111,Ballari,High
+111,Belagavi,Low
+111,Bengaluru Rural,Medium
+111,Bengaluru Urban,Low
+111,Bidar,Low
+111,Chamarajanagara,Low
+111,Chikkaballapura,Low
+111,Chikkamagaluru,High
+111,Chitradurga,Medium
+111,Dakshina Kannada,Medium
+111,Davangere,High
+111,Dharwad,High
+111,Gadag,Low
+111,Hassan,High
+111,Haveri,Low
+111,Kalaburagi,High
+111,Kodagu,High
+111,Kolar,Low
+111,Koppal,Medium
+111,Mandya,High
+111,Mysuru,Medium
+111,Raichur,Low
+111,Ramanagara,High
+111,Shivamogga,High
+111,Tumakuru,High
+111,Udupi,Low
+111,Uttara Kannada,High
+111,Vijayapura,Low
+111,Yadgir,Low
+112,Bagalkote,High
+112,Ballari,Medium
+112,Belagavi,High
+112,Bengaluru Rural,Medium
+112,Bengaluru Urban,High
+112,Bidar,Medium
+112,Chamarajanagara,High
+112,Chikkaballapura,Medium
+112,Chikkamagaluru,Low
+112,Chitradurga,High
+112,Dakshina Kannada,Medium
+112,Davangere,Medium
+112,Dharwad,Medium
+112,Gadag,Low
+112,Hassan,Low
+112,Haveri,Medium
+112,Kalaburagi,Medium
+112,Kodagu,High
+112,Kolar,Low
+112,Koppal,Medium
+112,Mandya,Low
+112,Mysuru,High
+112,Raichur,High
+112,Ramanagara,Medium
+112,Shivamogga,Medium
+112,Tumakuru,High
+112,Udupi,High
+112,Uttara Kannada,Low
+112,Vijayapura,Medium
+112,Yadgir,Low
+113,Bagalkote,Low
+113,Ballari,Low
+113,Belagavi,Medium
+113,Bengaluru Rural,Low
+113,Bengaluru Urban,High
+113,Bidar,Medium
+113,Chamarajanagara,Medium
+113,Chikkaballapura,High
+113,Chikkamagaluru,Medium
+113,Chitradurga,Medium
+113,Dakshina Kannada,Medium
+113,Davangere,Medium
+113,Dharwad,Medium
+113,Gadag,Medium
+113,Hassan,Medium
+113,Haveri,Low
+113,Kalaburagi,Medium
+113,Kodagu,Medium
+113,Kolar,High
+113,Koppal,Low
+113,Mandya,Medium
+113,Mysuru,Low
+113,Raichur,Low
+113,Ramanagara,Low
+113,Shivamogga,Medium
+113,Tumakuru,Low
+113,Udupi,Low
+113,Uttara Kannada,Low
+113,Vijayapura,Low
+113,Yadgir,High
+114,Bagalkote,High
+114,Ballari,Medium
+114,Belagavi,Medium
+114,Bengaluru Rural,Medium
+114,Bengaluru Urban,Low
+114,Bidar,Medium
+114,Chamarajanagara,Medium
+114,Chikkaballapura,Medium
+114,Chikkamagaluru,Low
+114,Chitradurga,Medium
+114,Dakshina Kannada,Medium
+114,Davangere,High
+114,Dharwad,Low
+114,Gadag,Low
+114,Hassan,High
+114,Haveri,Low
+114,Kalaburagi,Medium
+114,Kodagu,Low
+114,Kolar,Medium
+114,Koppal,Medium
+114,Mandya,Low
+114,Mysuru,Medium
+114,Raichur,Medium
+114,Ramanagara,High
+114,Shivamogga,Medium
+114,Tumakuru,Low
+114,Udupi,Low
+114,Uttara Kannada,Medium
+114,Vijayapura,Medium
+114,Yadgir,Low
+115,Bagalkote,Low
+115,Ballari,Low
+115,Belagavi,Medium
+115,Bengaluru Rural,Medium
+115,Bengaluru Urban,High
+115,Bidar,Low
+115,Chamarajanagara,Low
+115,Chikkaballapura,High
+115,Chikkamagaluru,Medium
+115,Chitradurga,Low
+115,Dakshina Kannada,Medium
+115,Davangere,High
+115,Dharwad,High
+115,Gadag,High
+115,Hassan,Medium
+115,Haveri,Medium
+115,Kalaburagi,Medium
+115,Kodagu,Medium
+115,Kolar,Medium
+115,Koppal,Low
+115,Mandya,Medium
+115,Mysuru,High
+115,Raichur,Low
+115,Ramanagara,High
+115,Shivamogga,Medium
+115,Tumakuru,Low
+115,Udupi,High
+115,Uttara Kannada,Low
+115,Vijayapura,Medium
+115,Yadgir,Medium
+116,Bagalkote,Medium
+116,Ballari,High
+116,Belagavi,Low
+116,Bengaluru Rural,Medium
+116,Bengaluru Urban,High
+116,Bidar,Medium
+116,Chamarajanagara,Medium
+116,Chikkaballapura,High
+116,Chikkamagaluru,Medium
+116,Chitradurga,Medium
+116,Dakshina Kannada,Medium
+116,Davangere,High
+116,Dharwad,Low
+116,Gadag,Low
+116,Hassan,Low
+116,Haveri,Medium
+116,Kalaburagi,Low
+116,Kodagu,Low
+116,Kolar,Low
+116,Koppal,High
+116,Mandya,Medium
+116,Mysuru,Low
+116,Raichur,Medium
+116,Ramanagara,Low
+116,Shivamogga,Medium
+116,Tumakuru,Low
+116,Udupi,High
+116,Uttara Kannada,Low
+116,Vijayapura,High
+116,Yadgir,Medium
+117,Bagalkote,Low
+117,Ballari,Low
+117,Belagavi,High
+117,Bengaluru Rural,Low
+117,Bengaluru Urban,Low
+117,Bidar,Medium
+117,Chamarajanagara,High
+117,Chikkaballapura,Medium
+117,Chikkamagaluru,High
+117,Chitradurga,Medium
+117,Dakshina Kannada,Medium
+117,Davangere,Medium
+117,Dharwad,Medium
+117,Gadag,High
+117,Hassan,High
+117,Haveri,High
+117,Kalaburagi,Medium
+117,Kodagu,Medium
+117,Kolar,High
+117,Koppal,Low
+117,Mandya,Low
+117,Mysuru,Low
+117,Raichur,Medium
+117,Ramanagara,Medium
+117,Shivamogga,Medium
+117,Tumakuru,Low
+117,Udupi,Low
+117,Uttara Kannada,High
+117,Vijayapura,Medium
+117,Yadgir,Low
+118,Bagalkote,High
+118,Ballari,High
+118,Belagavi,Medium
+118,Bengaluru Rural,Low
+118,Bengaluru Urban,Medium
+118,Bidar,Medium
+118,Chamarajanagara,Low
+118,Chikkaballapura,High
+118,Chikkamagaluru,Medium
+118,Chitradurga,Medium
+118,Dakshina Kannada,Medium
+118,Davangere,Medium
+118,Dharwad,Medium
+118,Gadag,Medium
+118,Hassan,Medium
+118,Haveri,Low
+118,Kalaburagi,Low
+118,Kodagu,Low
+118,Kolar,Low
+118,Koppal,Medium
+118,Mandya,High
+118,Mysuru,Low
+118,Raichur,Low
+118,Ramanagara,Low
+118,Shivamogga,Low
+118,Tumakuru,Low
+118,Udupi,Medium
+118,Uttara Kannada,Medium
+118,Vijayapura,Medium
+118,Yadgir,High
+119,Bagalkote,Low
+119,Ballari,High
+119,Belagavi,Medium
+119,Bengaluru Rural,Low
+119,Bengaluru Urban,Medium
+119,Bidar,Medium
+119,Chamarajanagara,Low
+119,Chikkaballapura,Low
+119,Chikkamagaluru,High
+119,Chitradurga,Low
+119,Dakshina Kannada,Medium
+119,Davangere,Low
+119,Dharwad,Medium
+119,Gadag,High
+119,Hassan,Low
+119,Haveri,Medium
+119,Kalaburagi,Medium
+119,Kodagu,Medium
+119,Kolar,Medium
+119,Koppal,Low
+119,Mandya,Medium
+119,Mysuru,High
+119,Raichur,Medium
+119,Ramanagara,Low
+119,Shivamogga,Low
+119,Tumakuru,Low
+119,Udupi,Medium
+119,Uttara Kannada,Low
+119,Vijayapura,Medium
+119,Yadgir,High
+120,Bagalkote,Medium
+120,Ballari,Low
+120,Belagavi,Medium
+120,Bengaluru Rural,Medium
+120,Bengaluru Urban,Medium
+120,Bidar,Medium
+120,Chamarajanagara,Medium
+120,Chikkaballapura,High
+120,Chikkamagaluru,Medium
+120,Chitradurga,Medium
+120,Dakshina Kannada,Medium
+120,Davangere,Low
+120,Dharwad,Medium
+120,Gadag,High
+120,Hassan,Low
+120,Haveri,Low
+120,Kalaburagi,High
+120,Kodagu,Medium
+120,Kolar,High
+120,Koppal,Medium
+120,Mandya,Medium
+120,Mysuru,Medium
+120,Raichur,High
+120,Ramanagara,Medium
+120,Shivamogga,Medium
+120,Tumakuru,Low
+120,Udupi,Low
+120,Uttara Kannada,Medium
+120,Vijayapura,High
+120,Yadgir,High
+121,Bagalkote,Medium
+121,Ballari,Medium
+121,Belagavi,Medium
+121,Bengaluru Rural,Medium
+121,Bengaluru Urban,Medium
+121,Bidar,Low
+121,Chamarajanagara,Medium
+121,Chikkaballapura,High
+121,Chikkamagaluru,Medium
+121,Chitradurga,Medium
+121,Dakshina Kannada,Medium
+121,Davangere,Medium
+121,Dharwad,High
+121,Gadag,Medium
+121,Hassan,Medium
+121,Haveri,Medium
+121,Kalaburagi,Low
+121,Kodagu,Low
+121,Kolar,Medium
+121,Koppal,Medium
+121,Mandya,Medium
+121,Mysuru,Low
+121,Raichur,Medium
+121,Ramanagara,High
+121,Shivamogga,Medium
+121,Tumakuru,Low
+121,Udupi,Medium
+121,Uttara Kannada,High
+121,Vijayapura,High
+121,Yadgir,Medium
+122,Bagalkote,Medium
+122,Ballari,Medium
+122,Belagavi,Medium
+122,Bengaluru Rural,Medium
+122,Bengaluru Urban,High
+122,Bidar,Low
+122,Chamarajanagara,Low
+122,Chikkaballapura,High
+122,Chikkamagaluru,High
+122,Chitradurga,Medium
+122,Dakshina Kannada,Medium
+122,Davangere,Medium
+122,Dharwad,Low
+122,Gadag,Medium
+122,Hassan,Medium
+122,Haveri,Low
+122,Kalaburagi,High
+122,Kodagu,High
+122,Kolar,High
+122,Koppal,Medium
+122,Mandya,Medium
+122,Mysuru,Medium
+122,Raichur,Medium
+122,Ramanagara,Medium
+122,Shivamogga,Medium
+122,Tumakuru,Medium
+122,Udupi,Medium
+122,Uttara Kannada,Medium
+122,Vijayapura,Medium
+122,Yadgir,High
+123,Bagalkote,Low
+123,Ballari,Medium
+123,Belagavi,Low
+123,Bengaluru Rural,High
+123,Bengaluru Urban,Medium
+123,Bidar,Low
+123,Chamarajanagara,Medium
+123,Chikkaballapura,Low
+123,Chikkamagaluru,Low
+123,Chitradurga,High
+123,Dakshina Kannada,Low
+123,Davangere,Medium
+123,Dharwad,Low
+123,Gadag,High
+123,Hassan,High
+123,Haveri,Low
+123,Kalaburagi,Medium
+123,Kodagu,High
+123,Kolar,High
+123,Koppal,High
+123,Mandya,Low
+123,Mysuru,High
+123,Raichur,High
+123,Ramanagara,High
+123,Shivamogga,High
+123,Tumakuru,Low
+123,Udupi,Low
+123,Uttara Kannada,Medium
+123,Vijayapura,High
+123,Yadgir,Medium
+124,Bagalkote,Medium
+124,Ballari,Low
+124,Belagavi,Medium
+124,Bengaluru Rural,Medium
+124,Bengaluru Urban,High
+124,Bidar,Medium
+124,Chamarajanagara,Medium
+124,Chikkaballapura,High
+124,Chikkamagaluru,Low
+124,Chitradurga,Low
+124,Dakshina Kannada,Medium
+124,Davangere,Medium
+124,Dharwad,Low
+124,Gadag,Medium
+124,Hassan,Low
+124,Haveri,Low
+124,Kalaburagi,High
+124,Kodagu,Low
+124,Kolar,Medium
+124,Koppal,Medium
+124,Mandya,Low
+124,Mysuru,Low
+124,Raichur,Medium
+124,Ramanagara,Medium
+124,Shivamogga,High
+124,Tumakuru,Medium
+124,Udupi,Low
+124,Uttara Kannada,Medium
+124,Vijayapura,Medium
+124,Yadgir,Low
+125,Bagalkote,Medium
+125,Ballari,Medium
+125,Belagavi,Medium
+125,Bengaluru Rural,Low
+125,Bengaluru Urban,Low
+125,Bidar,Low
+125,Chamarajanagara,Low
+125,Chikkaballapura,Low
+125,Chikkamagaluru,High
+125,Chitradurga,High
+125,Dakshina Kannada,Medium
+125,Davangere,Low
+125,Dharwad,Medium
+125,Gadag,Medium
+125,Hassan,Medium
+125,Haveri,High
+125,Kalaburagi,Medium
+125,Kodagu,Medium
+125,Kolar,Low
+125,Koppal,Low
+125,Mandya,Low
+125,Mysuru,Medium
+125,Raichur,High
+125,Ramanagara,Medium
+125,Shivamogga,Medium
+125,Tumakuru,Low
+125,Udupi,Medium
+125,Uttara Kannada,High
+125,Vijayapura,Medium
+125,Yadgir,Low
+126,Bagalkote,Low
+126,Ballari,Medium
+126,Belagavi,Medium
+126,Bengaluru Rural,High
+126,Bengaluru Urban,Low
+126,Bidar,Low
+126,Chamarajanagara,Medium
+126,Chikkaballapura,High
+126,Chikkamagaluru,Low
+126,Chitradurga,High
+126,Dakshina Kannada,Medium
+126,Davangere,Medium
+126,Dharwad,Low
+126,Gadag,Low
+126,Hassan,Low
+126,Haveri,High
+126,Kalaburagi,Low
+126,Kodagu,Medium
+126,Kolar,Low
+126,Koppal,Medium
+126,Mandya,High
+126,Mysuru,Low
+126,Raichur,High
+126,Ramanagara,High
+126,Shivamogga,Medium
+126,Tumakuru,Medium
+126,Udupi,Low
+126,Uttara Kannada,Low
+126,Vijayapura,High
+126,Yadgir,Medium
+127,Bagalkote,Low
+127,Ballari,Low
+127,Belagavi,High
+127,Bengaluru Rural,Low
+127,Bengaluru Urban,Medium
+127,Bidar,High
+127,Chamarajanagara,Medium
+127,Chikkaballapura,Low
+127,Chikkamagaluru,Medium
+127,Chitradurga,High
+127,Dakshina Kannada,Low
+127,Davangere,Low
+127,Dharwad,High
+127,Gadag,Medium
+127,Hassan,High
+127,Haveri,Low
+127,Kalaburagi,High
+127,Kodagu,Low
+127,Kolar,Low
+127,Koppal,Low
+127,Mandya,Medium
+127,Mysuru,Medium
+127,Raichur,Medium
+127,Ramanagara,Low
+127,Shivamogga,High
+127,Tumakuru,Low
+127,Udupi,Low
+127,Uttara Kannada,Medium
+127,Vijayapura,Medium
+127,Yadgir,Medium
+128,Bagalkote,Low
+128,Ballari,Medium
+128,Belagavi,High
+128,Bengaluru Rural,High
+128,Bengaluru Urban,Low
+128,Bidar,Medium
+128,Chamarajanagara,High
+128,Chikkaballapura,Medium
+128,Chikkamagaluru,High
+128,Chitradurga,Low
+128,Dakshina Kannada,Low
+128,Davangere,High
+128,Dharwad,Low
+128,Gadag,Medium
+128,Hassan,High
+128,Haveri,High
+128,Kalaburagi,Medium
+128,Kodagu,High
+128,Kolar,Low
+128,Koppal,Medium
+128,Mandya,Medium
+128,Mysuru,High
+128,Raichur,Low
+128,Ramanagara,Low
+128,Shivamogga,Medium
+128,Tumakuru,Medium
+128,Udupi,Low
+128,Uttara Kannada,Low
+128,Vijayapura,High
+128,Yadgir,Low
+129,Bagalkote,Low
+129,Ballari,Medium
+129,Belagavi,Medium
+129,Bengaluru Rural,High
+129,Bengaluru Urban,Low
+129,Bidar,Medium
+129,Chamarajanagara,Medium
+129,Chikkaballapura,Low
+129,Chikkamagaluru,Low
+129,Chitradurga,Medium
+129,Dakshina Kannada,Low
+129,Davangere,High
+129,Dharwad,High
+129,Gadag,Medium
+129,Hassan,High
+129,Haveri,High
+129,Kalaburagi,Medium
+129,Kodagu,Low
+129,Kolar,High
+129,Koppal,High
+129,Mandya,Medium
+129,Mysuru,High
+129,Raichur,Medium
+129,Ramanagara,Medium
+129,Shivamogga,Low
+129,Tumakuru,High
+129,Udupi,High
+129,Uttara Kannada,Medium
+129,Vijayapura,Medium
+129,Yadgir,Low
+130,Bagalkote,Medium
+130,Ballari,Medium
+130,Belagavi,High
+130,Bengaluru Rural,Low
+130,Bengaluru Urban,High
+130,Bidar,Medium
+130,Chamarajanagara,Medium
+130,Chikkaballapura,Medium
+130,Chikkamagaluru,High
+130,Chitradurga,Low
+130,Dakshina Kannada,Low
+130,Davangere,Low
+130,Dharwad,Low
+130,Gadag,Low
+130,Hassan,High
+130,Haveri,Medium
+130,Kalaburagi,Medium
+130,Kodagu,Low
+130,Kolar,Low
+130,Koppal,Low
+130,Mandya,Low
+130,Mysuru,Low
+130,Raichur,Medium
+130,Ramanagara,Medium
+130,Shivamogga,Low
+130,Tumakuru,High
+130,Udupi,Low
+130,Uttara Kannada,Medium
+130,Vijayapura,Medium
+130,Yadgir,Medium
+131,Bagalkote,Low
+131,Ballari,Low
+131,Belagavi,Medium
+131,Bengaluru Rural,Low
+131,Bengaluru Urban,Medium
+131,Bidar,Medium
+131,Chamarajanagara,Low
+131,Chikkaballapura,Medium
+131,Chikkamagaluru,Low
+131,Chitradurga,High
+131,Dakshina Kannada,Low
+131,Davangere,Medium
+131,Dharwad,Medium
+131,Gadag,Medium
+131,Hassan,Medium
+131,Haveri,Medium
+131,Kalaburagi,Medium
+131,Kodagu,Medium
+131,Kolar,Low
+131,Koppal,Medium
+131,Mandya,Medium
+131,Mysuru,Medium
+131,Raichur,Low
+131,Ramanagara,Low
+131,Shivamogga,Medium
+131,Tumakuru,High
+131,Udupi,High
+131,Uttara Kannada,Low
+131,Vijayapura,High
+131,Yadgir,Low
+132,Bagalkote,Low
+132,Ballari,Medium
+132,Belagavi,Medium
+132,Bengaluru Rural,High
+132,Bengaluru Urban,Low
+132,Bidar,Medium
+132,Chamarajanagara,Low
+132,Chikkaballapura,High
+132,Chikkamagaluru,Low
+132,Chitradurga,High
+132,Dakshina Kannada,High
+132,Davangere,High
+132,Dharwad,Low
+132,Gadag,Low
+132,Hassan,High
+132,Haveri,High
+132,Kalaburagi,Medium
+132,Kodagu,Low
+132,Kolar,High
+132,Koppal,High
+132,Mandya,Medium
+132,Mysuru,Low
+132,Raichur,High
+132,Ramanagara,Medium
+132,Shivamogga,Low
+132,Tumakuru,Low
+132,Udupi,High
+132,Uttara Kannada,Medium
+132,Vijayapura,Medium
+132,Yadgir,Medium
+133,Bagalkote,Medium
+133,Ballari,Low
+133,Belagavi,Medium
+133,Bengaluru Rural,Low
+133,Bengaluru Urban,Low
+133,Bidar,High
+133,Chamarajanagara,Medium
+133,Chikkaballapura,Medium
+133,Chikkamagaluru,Low
+133,Chitradurga,High
+133,Dakshina Kannada,Medium
+133,Davangere,High
+133,Dharwad,Low
+133,Gadag,Low
+133,Hassan,Medium
+133,Haveri,High
+133,Kalaburagi,Medium
+133,Kodagu,High
+133,Kolar,Medium
+133,Koppal,Low
+133,Mandya,Low
+133,Mysuru,Medium
+133,Raichur,Medium
+133,Ramanagara,Low
+133,Shivamogga,Low
+133,Tumakuru,Medium
+133,Udupi,Low
+133,Uttara Kannada,High
+133,Vijayapura,Medium
+133,Yadgir,Medium
+134,Bagalkote,Low
+134,Ballari,High
+134,Belagavi,High
+134,Bengaluru Rural,Medium
+134,Bengaluru Urban,High
+134,Bidar,Medium
+134,Chamarajanagara,Medium
+134,Chikkaballapura,Medium
+134,Chikkamagaluru,Medium
+134,Chitradurga,Medium
+134,Dakshina Kannada,Medium
+134,Davangere,Low
+134,Dharwad,Medium
+134,Gadag,High
+134,Hassan,Medium
+134,Haveri,Medium
+134,Kalaburagi,Medium
+134,Kodagu,Medium
+134,Kolar,Medium
+134,Koppal,Medium
+134,Mandya,Medium
+134,Mysuru,High
+134,Raichur,Low
+134,Ramanagara,Medium
+134,Shivamogga,Low
+134,Tumakuru,Low
+134,Udupi,High
+134,Uttara Kannada,Low
+134,Vijayapura,Medium
+134,Yadgir,Low
+135,Bagalkote,Medium
+135,Ballari,Medium
+135,Belagavi,Low
+135,Bengaluru Rural,Medium
+135,Bengaluru Urban,Low
+135,Bidar,High
+135,Chamarajanagara,Low
+135,Chikkaballapura,Low
+135,Chikkamagaluru,Low
+135,Chitradurga,Low
+135,Dakshina Kannada,Medium
+135,Davangere,Medium
+135,Dharwad,Medium
+135,Gadag,Low
+135,Hassan,Low
+135,Haveri,Low
+135,Kalaburagi,High
+135,Kodagu,Medium
+135,Kolar,Low
+135,Koppal,Medium
+135,Mandya,Medium
+135,Mysuru,High
+135,Raichur,Medium
+135,Ramanagara,High
+135,Shivamogga,Medium
+135,Tumakuru,High
+135,Udupi,High
+135,Uttara Kannada,Low
+135,Vijayapura,Medium
+135,Yadgir,Medium
+136,Bagalkote,High
+136,Ballari,High
+136,Belagavi,Medium
+136,Bengaluru Rural,Medium
+136,Bengaluru Urban,Medium
+136,Bidar,High
+136,Chamarajanagara,Medium
+136,Chikkaballapura,Medium
+136,Chikkamagaluru,Medium
+136,Chitradurga,Medium
+136,Dakshina Kannada,Low
+136,Davangere,Low
+136,Dharwad,Medium
+136,Gadag,Medium
+136,Hassan,High
+136,Haveri,Low
+136,Kalaburagi,Low
+136,Kodagu,Low
+136,Kolar,High
+136,Koppal,High
+136,Mandya,Low
+136,Mysuru,Medium
+136,Raichur,High
+136,Ramanagara,Low
+136,Shivamogga,Medium
+136,Tumakuru,Medium
+136,Udupi,High
+136,Uttara Kannada,Medium
+136,Vijayapura,Low
+136,Yadgir,High
+137,Bagalkote,Low
+137,Ballari,High
+137,Belagavi,High
+137,Bengaluru Rural,Medium
+137,Bengaluru Urban,Low
+137,Bidar,Low
+137,Chamarajanagara,Medium
+137,Chikkaballapura,Low
+137,Chikkamagaluru,High
+137,Chitradurga,Medium
+137,Dakshina Kannada,Medium
+137,Davangere,High
+137,Dharwad,Medium
+137,Gadag,Low
+137,Hassan,Medium
+137,Haveri,Medium
+137,Kalaburagi,Low
+137,Kodagu,Medium
+137,Kolar,Medium
+137,Koppal,High
+137,Mandya,Medium
+137,Mysuru,Medium
+137,Raichur,Low
+137,Ramanagara,Low
+137,Shivamogga,Medium
+137,Tumakuru,Low
+137,Udupi,Low
+137,Uttara Kannada,Medium
+137,Vijayapura,Medium
+137,Yadgir,Low
+138,Bagalkote,Medium
+138,Ballari,Low
+138,Belagavi,Low
+138,Bengaluru Rural,Medium
+138,Bengaluru Urban,Medium
+138,Bidar,Medium
+138,Chamarajanagara,Medium
+138,Chikkaballapura,Medium
+138,Chikkamagaluru,Low
+138,Chitradurga,Medium
+138,Dakshina Kannada,Medium
+138,Davangere,Medium
+138,Dharwad,Medium
+138,Gadag,Medium
+138,Hassan,Low
+138,Haveri,Medium
+138,Kalaburagi,Low
+138,Kodagu,Medium
+138,Kolar,Medium
+138,Koppal,High
+138,Mandya,Medium
+138,Mysuru,High
+138,Raichur,High
+138,Ramanagara,Low
+138,Shivamogga,Medium
+138,Tumakuru,Low
+138,Udupi,High
+138,Uttara Kannada,Low
+138,Vijayapura,Low
+138,Yadgir,Low
+139,Bagalkote,Low
+139,Ballari,Medium
+139,Belagavi,High
+139,Bengaluru Rural,Medium
+139,Bengaluru Urban,Medium
+139,Bidar,Medium
+139,Chamarajanagara,High
+139,Chikkaballapura,Medium
+139,Chikkamagaluru,Low
+139,Chitradurga,Low
+139,Dakshina Kannada,Medium
+139,Davangere,Low
+139,Dharwad,Medium
+139,Gadag,Low
+139,Hassan,High
+139,Haveri,Low
+139,Kalaburagi,Low
+139,Kodagu,High
+139,Kolar,Medium
+139,Koppal,Medium
+139,Mandya,Medium
+139,Mysuru,High
+139,Raichur,Medium
+139,Ramanagara,Medium
+139,Shivamogga,Medium
+139,Tumakuru,Low
+139,Udupi,Low
+139,Uttara Kannada,Medium
+139,Vijayapura,Low
+139,Yadgir,High
+140,Bagalkote,Medium
+140,Ballari,Low
+140,Belagavi,High
+140,Bengaluru Rural,Medium
+140,Bengaluru Urban,Medium
+140,Bidar,High
+140,Chamarajanagara,Medium
+140,Chikkaballapura,High
+140,Chikkamagaluru,Low
+140,Chitradurga,Medium
+140,Dakshina Kannada,Low
+140,Davangere,Medium
+140,Dharwad,Low
+140,Gadag,Medium
+140,Hassan,Medium
+140,Haveri,High
+140,Kalaburagi,High
+140,Kodagu,Medium
+140,Kolar,High
+140,Koppal,Medium
+140,Mandya,High
+140,Mysuru,Medium
+140,Raichur,High
+140,Ramanagara,Medium
+140,Shivamogga,Medium
+140,Tumakuru,Low
+140,Udupi,High
+140,Uttara Kannada,High
+140,Vijayapura,Medium
+140,Yadgir,High
+141,Bagalkote,High
+141,Ballari,Low
+141,Belagavi,Low
+141,Bengaluru Rural,High
+141,Bengaluru Urban,High
+141,Bidar,Low
+141,Chamarajanagara,Low
+141,Chikkaballapura,Medium
+141,Chikkamagaluru,Medium
+141,Chitradurga,Low
+141,Dakshina Kannada,Low
+141,Davangere,Medium
+141,Dharwad,Medium
+141,Gadag,Low
+141,Hassan,High
+141,Haveri,Low
+141,Kalaburagi,Medium
+141,Kodagu,Low
+141,Kolar,Medium
+141,Koppal,Medium
+141,Mandya,Low
+141,Mysuru,Medium
+141,Raichur,Medium
+141,Ramanagara,Low
+141,Shivamogga,Medium
+141,Tumakuru,High
+141,Udupi,Low
+141,Uttara Kannada,High
+141,Vijayapura,Low
+141,Yadgir,Low
+142,Bagalkote,Medium
+142,Ballari,High
+142,Belagavi,Medium
+142,Bengaluru Rural,Medium
+142,Bengaluru Urban,Low
+142,Bidar,Low
+142,Chamarajanagara,Low
+142,Chikkaballapura,Medium
+142,Chikkamagaluru,High
+142,Chitradurga,Medium
+142,Dakshina Kannada,Low
+142,Davangere,High
+142,Dharwad,High
+142,Gadag,Medium
+142,Hassan,Medium
+142,Haveri,Low
+142,Kalaburagi,Low
+142,Kodagu,Low
+142,Kolar,Low
+142,Koppal,Medium
+142,Mandya,Low
+142,Mysuru,Low
+142,Raichur,Low
+142,Ramanagara,High
+142,Shivamogga,Medium
+142,Tumakuru,High
+142,Udupi,Low
+142,Uttara Kannada,Medium
+142,Vijayapura,Medium
+142,Yadgir,High
+143,Bagalkote,Medium
+143,Ballari,Low
+143,Belagavi,Medium
+143,Bengaluru Rural,Low
+143,Bengaluru Urban,Medium
+143,Bidar,Low
+143,Chamarajanagara,Low
+143,Chikkaballapura,Low
+143,Chikkamagaluru,Low
+143,Chitradurga,High
+143,Dakshina Kannada,Medium
+143,Davangere,Medium
+143,Dharwad,Low
+143,Gadag,Medium
+143,Hassan,High
+143,Haveri,Medium
+143,Kalaburagi,Medium
+143,Kodagu,Medium
+143,Kolar,Low
+143,Koppal,High
+143,Mandya,High
+143,Mysuru,Low
+143,Raichur,Low
+143,Ramanagara,Medium
+143,Shivamogga,Medium
+143,Tumakuru,High
+143,Udupi,Medium
+143,Uttara Kannada,Medium
+143,Vijayapura,Medium
+143,Yadgir,High
+144,Bagalkote,High
+144,Ballari,Low
+144,Belagavi,Medium
+144,Bengaluru Rural,Low
+144,Bengaluru Urban,Medium
+144,Bidar,Medium
+144,Chamarajanagara,High
+144,Chikkaballapura,High
+144,Chikkamagaluru,Low
+144,Chitradurga,Low
+144,Dakshina Kannada,Medium
+144,Davangere,High
+144,Dharwad,Medium
+144,Gadag,Medium
+144,Hassan,Medium
+144,Haveri,Medium
+144,Kalaburagi,Medium
+144,Kodagu,Medium
+144,Kolar,Medium
+144,Koppal,Medium
+144,Mandya,Medium
+144,Mysuru,Medium
+144,Raichur,Low
+144,Ramanagara,Medium
+144,Shivamogga,Low
+144,Tumakuru,Low
+144,Udupi,Medium
+144,Uttara Kannada,High
+144,Vijayapura,High
+144,Yadgir,Low
+145,Bagalkote,Low
+145,Ballari,Low
+145,Belagavi,Low
+145,Bengaluru Rural,High
+145,Bengaluru Urban,Medium
+145,Bidar,Low
+145,Chamarajanagara,Medium
+145,Chikkaballapura,Low
+145,Chikkamagaluru,Medium
+145,Chitradurga,Medium
+145,Dakshina Kannada,High
+145,Davangere,Low
+145,Dharwad,Medium
+145,Gadag,High
+145,Hassan,Low
+145,Haveri,Low
+145,Kalaburagi,Medium
+145,Kodagu,Medium
+145,Kolar,Low
+145,Koppal,Low
+145,Mandya,Medium
+145,Mysuru,Medium
+145,Raichur,Low
+145,Ramanagara,Medium
+145,Shivamogga,Low
+145,Tumakuru,Medium
+145,Udupi,Medium
+145,Uttara Kannada,Low
+145,Vijayapura,High
+145,Yadgir,Medium
+146,Bagalkote,Medium
+146,Ballari,Medium
+146,Belagavi,High
+146,Bengaluru Rural,Low
+146,Bengaluru Urban,High
+146,Bidar,Medium
+146,Chamarajanagara,High
+146,Chikkaballapura,Medium
+146,Chikkamagaluru,High
+146,Chitradurga,Low
+146,Dakshina Kannada,High
+146,Davangere,Low
+146,Dharwad,High
+146,Gadag,Low
+146,Hassan,Low
+146,Haveri,High
+146,Kalaburagi,Medium
+146,Kodagu,High
+146,Kolar,High
+146,Koppal,Medium
+146,Mandya,Medium
+146,Mysuru,Low
+146,Raichur,Medium
+146,Ramanagara,High
+146,Shivamogga,Medium
+146,Tumakuru,Medium
+146,Udupi,High
+146,Uttara Kannada,Medium
+146,Vijayapura,Medium
+146,Yadgir,Low
+147,Bagalkote,Medium
+147,Ballari,Medium
+147,Belagavi,Medium
+147,Bengaluru Rural,Low
+147,Bengaluru Urban,Medium
+147,Bidar,Low
+147,Chamarajanagara,Medium
+147,Chikkaballapura,Medium
+147,Chikkamagaluru,Medium
+147,Chitradurga,High
+147,Dakshina Kannada,Medium
+147,Davangere,Low
+147,Dharwad,Medium
+147,Gadag,Medium
+147,Hassan,Medium
+147,Haveri,Low
+147,Kalaburagi,Medium
+147,Kodagu,High
+147,Kolar,Low
+147,Koppal,Low
+147,Mandya,Low
+147,Mysuru,High
+147,Raichur,High
+147,Ramanagara,Low
+147,Shivamogga,High
+147,Tumakuru,Low
+147,Udupi,High
+147,Uttara Kannada,Medium
+147,Vijayapura,High
+147,Yadgir,High
+148,Bagalkote,Medium
+148,Ballari,High
+148,Belagavi,Medium
+148,Bengaluru Rural,Medium
+148,Bengaluru Urban,Medium
+148,Bidar,Medium
+148,Chamarajanagara,Medium
+148,Chikkaballapura,Low
+148,Chikkamagaluru,Low
+148,Chitradurga,Low
+148,Dakshina Kannada,Medium
+148,Davangere,Low
+148,Dharwad,High
+148,Gadag,Low
+148,Hassan,Medium
+148,Haveri,Low
+148,Kalaburagi,Low
+148,Kodagu,Medium
+148,Kolar,High
+148,Koppal,Low
+148,Mandya,High
+148,Mysuru,Low
+148,Raichur,Low
+148,Ramanagara,Medium
+148,Shivamogga,High
+148,Tumakuru,Medium
+148,Udupi,Medium
+148,Uttara Kannada,Medium
+148,Vijayapura,Medium
+148,Yadgir,Low
+149,Bagalkote,Medium
+149,Ballari,Medium
+149,Belagavi,Medium
+149,Bengaluru Rural,Low
+149,Bengaluru Urban,Medium
+149,Bidar,Medium
+149,Chamarajanagara,Medium
+149,Chikkaballapura,Low
+149,Chikkamagaluru,Low
+149,Chitradurga,Low
+149,Dakshina Kannada,Medium
+149,Davangere,Low
+149,Dharwad,Medium
+149,Gadag,Medium
+149,Hassan,High
+149,Haveri,Low
+149,Kalaburagi,High
+149,Kodagu,Low
+149,Kolar,Low
+149,Koppal,Low
+149,Mandya,Medium
+149,Mysuru,Medium
+149,Raichur,Low
+149,Ramanagara,Low
+149,Shivamogga,Low
+149,Tumakuru,High
+149,Udupi,Low
+149,Uttara Kannada,Medium
+149,Vijayapura,Medium
+149,Yadgir,High
+150,Bagalkote,High
+150,Ballari,Medium
+150,Belagavi,Medium
+150,Bengaluru Rural,Medium
+150,Bengaluru Urban,Low
+150,Bidar,Medium
+150,Chamarajanagara,Low
+150,Chikkaballapura,High
+150,Chikkamagaluru,High
+150,Chitradurga,High
+150,Dakshina Kannada,High
+150,Davangere,High
+150,Dharwad,Medium
+150,Gadag,Low
+150,Hassan,Low
+150,Haveri,Medium
+150,Kalaburagi,Medium
+150,Kodagu,Low
+150,Kolar,Low
+150,Koppal,Medium
+150,Mandya,Low
+150,Mysuru,Medium
+150,Raichur,High
+150,Ramanagara,High
+150,Shivamogga,Low
+150,Tumakuru,Low
+150,Udupi,High
+150,Uttara Kannada,Medium
+150,Vijayapura,Low
+150,Yadgir,Medium
+151,Bagalkote,High
+151,Ballari,Low
+151,Belagavi,High
+151,Bengaluru Rural,Medium
+151,Bengaluru Urban,Low
+151,Bidar,Medium
+151,Chamarajanagara,High
+151,Chikkaballapura,Low
+151,Chikkamagaluru,Medium
+151,Chitradurga,Medium
+151,Dakshina Kannada,Low
+151,Davangere,Medium
+151,Dharwad,Medium
+151,Gadag,Low
+151,Hassan,High
+151,Haveri,Medium
+151,Kalaburagi,Low
+151,Kodagu,High
+151,Kolar,High
+151,Koppal,Low
+151,Mandya,Medium
+151,Mysuru,Medium
+151,Raichur,Medium
+151,Ramanagara,Medium
+151,Shivamogga,Low
+151,Tumakuru,Low
+151,Udupi,Medium
+151,Uttara Kannada,Low
+151,Vijayapura,Medium
+151,Yadgir,Low
+152,Bagalkote,Low
+152,Ballari,Medium
+152,Belagavi,Medium
+152,Bengaluru Rural,Medium
+152,Bengaluru Urban,Medium
+152,Bidar,Low
+152,Chamarajanagara,Medium
+152,Chikkaballapura,Medium
+152,Chikkamagaluru,Low
+152,Chitradurga,High
+152,Dakshina Kannada,Medium
+152,Davangere,Medium
+152,Dharwad,Medium
+152,Gadag,Medium
+152,Hassan,Medium
+152,Haveri,Medium
+152,Kalaburagi,Medium
+152,Kodagu,High
+152,Kolar,High
+152,Koppal,Medium
+152,Mandya,Low
+152,Mysuru,Low
+152,Raichur,Medium
+152,Ramanagara,Low
+152,Shivamogga,Low
+152,Tumakuru,Medium
+152,Udupi,Low
+152,Uttara Kannada,Medium
+152,Vijayapura,High
+152,Yadgir,Low
+153,Bagalkote,Medium
+153,Ballari,Medium
+153,Belagavi,High
+153,Bengaluru Rural,Medium
+153,Bengaluru Urban,Medium
+153,Bidar,High
+153,Chamarajanagara,Medium
+153,Chikkaballapura,Low
+153,Chikkamagaluru,Medium
+153,Chitradurga,Medium
+153,Dakshina Kannada,Low
+153,Davangere,Medium
+153,Dharwad,Low
+153,Gadag,Medium
+153,Hassan,Low
+153,Haveri,Low
+153,Kalaburagi,Medium
+153,Kodagu,High
+153,Kolar,Low
+153,Koppal,Medium
+153,Mandya,High
+153,Mysuru,Medium
+153,Raichur,Medium
+153,Ramanagara,Medium
+153,Shivamogga,Medium
+153,Tumakuru,High
+153,Udupi,Medium
+153,Uttara Kannada,High
+153,Vijayapura,High
+153,Yadgir,Low
+154,Bagalkote,Medium
+154,Ballari,Low
+154,Belagavi,Low
+154,Bengaluru Rural,High
+154,Bengaluru Urban,Medium
+154,Bidar,Low
+154,Chamarajanagara,High
+154,Chikkaballapura,Low
+154,Chikkamagaluru,Low
+154,Chitradurga,Low
+154,Dakshina Kannada,Low
+154,Davangere,High
+154,Dharwad,Low
+154,Gadag,High
+154,Hassan,Low
+154,Haveri,High
+154,Kalaburagi,Low
+154,Kodagu,Low
+154,Kolar,Low
+154,Koppal,Low
+154,Mandya,High
+154,Mysuru,Medium
+154,Raichur,Low
+154,Ramanagara,Medium
+154,Shivamogga,Medium
+154,Tumakuru,High
+154,Udupi,Medium
+154,Uttara Kannada,Medium
+154,Vijayapura,Medium
+154,Yadgir,High
+155,Bagalkote,High
+155,Ballari,Medium
+155,Belagavi,Medium
+155,Bengaluru Rural,High
+155,Bengaluru Urban,Medium
+155,Bidar,Medium
+155,Chamarajanagara,Low
+155,Chikkaballapura,Medium
+155,Chikkamagaluru,High
+155,Chitradurga,High
+155,Dakshina Kannada,Medium
+155,Davangere,Low
+155,Dharwad,Medium
+155,Gadag,Low
+155,Hassan,Low
+155,Haveri,Medium
+155,Kalaburagi,High
+155,Kodagu,Low
+155,Kolar,Low
+155,Koppal,Medium
+155,Mandya,Low
+155,Mysuru,High
+155,Raichur,Low
+155,Ramanagara,Medium
+155,Shivamogga,Low
+155,Tumakuru,Medium
+155,Udupi,High
+155,Uttara Kannada,Medium
+155,Vijayapura,Low
+155,Yadgir,Low
+156,Bagalkote,High
+156,Ballari,Medium
+156,Belagavi,Low
+156,Bengaluru Rural,Medium
+156,Bengaluru Urban,Medium
+156,Bidar,Low
+156,Chamarajanagara,High
+156,Chikkaballapura,Medium
+156,Chikkamagaluru,Low
+156,Chitradurga,Low
+156,Dakshina Kannada,High
+156,Davangere,High
+156,Dharwad,High
+156,Gadag,Medium
+156,Hassan,Medium
+156,Haveri,Low
+156,Kalaburagi,High
+156,Kodagu,Medium
+156,Kolar,High
+156,Koppal,Medium
+156,Mandya,Low
+156,Mysuru,Low
+156,Raichur,High
+156,Ramanagara,Low
+156,Shivamogga,High
+156,Tumakuru,High
+156,Udupi,Low
+156,Uttara Kannada,Medium
+156,Vijayapura,Low
+156,Yadgir,High
+157,Bagalkote,Low
+157,Ballari,High
+157,Belagavi,Medium
+157,Bengaluru Rural,Medium
+157,Bengaluru Urban,Low
+157,Bidar,Low
+157,Chamarajanagara,Low
+157,Chikkaballapura,Low
+157,Chikkamagaluru,Low
+157,Chitradurga,High
+157,Dakshina Kannada,High
+157,Davangere,Low
+157,Dharwad,Low
+157,Gadag,High
+157,Hassan,Low
+157,Haveri,Medium
+157,Kalaburagi,Medium
+157,Kodagu,Low
+157,Kolar,Medium
+157,Koppal,Low
+157,Mandya,High
+157,Mysuru,Medium
+157,Raichur,Medium
+157,Ramanagara,Medium
+157,Shivamogga,Medium
+157,Tumakuru,Medium
+157,Udupi,Low
+157,Uttara Kannada,High
+157,Vijayapura,Low
+157,Yadgir,High
+158,Bagalkote,Medium
+158,Ballari,Low
+158,Belagavi,High
+158,Bengaluru Rural,Low
+158,Bengaluru Urban,Low
+158,Bidar,Medium
+158,Chamarajanagara,Low
+158,Chikkaballapura,Low
+158,Chikkamagaluru,Medium
+158,Chitradurga,Medium
+158,Dakshina Kannada,High
+158,Davangere,High
+158,Dharwad,Medium
+158,Gadag,Low
+158,Hassan,High
+158,Haveri,Low
+158,Kalaburagi,Medium
+158,Kodagu,Low
+158,Kolar,Medium
+158,Koppal,Low
+158,Mandya,Low
+158,Mysuru,Low
+158,Raichur,High
+158,Ramanagara,High
+158,Shivamogga,Low
+158,Tumakuru,High
+158,Udupi,Medium
+158,Uttara Kannada,High
+158,Vijayapura,Medium
+158,Yadgir,Medium
+159,Bagalkote,Medium
+159,Ballari,Medium
+159,Belagavi,Medium
+159,Bengaluru Rural,Medium
+159,Bengaluru Urban,High
+159,Bidar,Low
+159,Chamarajanagara,Low
+159,Chikkaballapura,Medium
+159,Chikkamagaluru,Medium
+159,Chitradurga,Medium
+159,Dakshina Kannada,High
+159,Davangere,High
+159,Dharwad,Low
+159,Gadag,Low
+159,Hassan,Medium
+159,Haveri,High
+159,Kalaburagi,High
+159,Kodagu,Low
+159,Kolar,Low
+159,Koppal,Low
+159,Mandya,Medium
+159,Mysuru,Medium
+159,Raichur,Medium
+159,Ramanagara,High
+159,Shivamogga,Low
+159,Tumakuru,Medium
+159,Udupi,Low
+159,Uttara Kannada,Low
+159,Vijayapura,Medium
+159,Yadgir,Medium
+160,Bagalkote,Medium
+160,Ballari,Medium
+160,Belagavi,Low
+160,Bengaluru Rural,Medium
+160,Bengaluru Urban,Low
+160,Bidar,Medium
+160,Chamarajanagara,High
+160,Chikkaballapura,Medium
+160,Chikkamagaluru,Medium
+160,Chitradurga,Medium
+160,Dakshina Kannada,Medium
+160,Davangere,Medium
+160,Dharwad,Low
+160,Gadag,Low
+160,Hassan,High
+160,Haveri,Medium
+160,Kalaburagi,High
+160,Kodagu,Low
+160,Kolar,High
+160,Koppal,Medium
+160,Mandya,Medium
+160,Mysuru,Low
+160,Raichur,Medium
+160,Ramanagara,Medium
+160,Shivamogga,Low
+160,Tumakuru,Medium
+160,Udupi,Low
+160,Uttara Kannada,Medium
+160,Vijayapura,Low
+160,Yadgir,Low
+161,Bagalkote,Low
+161,Ballari,Low
+161,Belagavi,High
+161,Bengaluru Rural,Medium
+161,Bengaluru Urban,High
+161,Bidar,Medium
+161,Chamarajanagara,Medium
+161,Chikkaballapura,Low
+161,Chikkamagaluru,High
+161,Chitradurga,Low
+161,Dakshina Kannada,High
+161,Davangere,Low
+161,Dharwad,Low
+161,Gadag,High
+161,Hassan,Medium
+161,Haveri,Low
+161,Kalaburagi,Low
+161,Kodagu,Low
+161,Kolar,Low
+161,Koppal,High
+161,Mandya,High
+161,Mysuru,Medium
+161,Raichur,Medium
+161,Ramanagara,Low
+161,Shivamogga,Low
+161,Tumakuru,Low
+161,Udupi,Medium
+161,Uttara Kannada,Low
+161,Vijayapura,High
+161,Yadgir,Low
+162,Bagalkote,Medium
+162,Ballari,Medium
+162,Belagavi,High
+162,Bengaluru Rural,Low
+162,Bengaluru Urban,Low
+162,Bidar,Low
+162,Chamarajanagara,Low
+162,Chikkaballapura,Medium
+162,Chikkamagaluru,Medium
+162,Chitradurga,Medium
+162,Dakshina Kannada,Medium
+162,Davangere,Medium
+162,Dharwad,Medium
+162,Gadag,Low
+162,Hassan,Medium
+162,Haveri,Low
+162,Kalaburagi,Medium
+162,Kodagu,Medium
+162,Kolar,Low
+162,Koppal,Low
+162,Mandya,Medium
+162,Mysuru,Low
+162,Raichur,High
+162,Ramanagara,Medium
+162,Shivamogga,Medium
+162,Tumakuru,Low
+162,Udupi,Low
+162,Uttara Kannada,Medium
+162,Vijayapura,Low
+162,Yadgir,Low
+163,Bagalkote,Low
+163,Ballari,Medium
+163,Belagavi,Medium
+163,Bengaluru Rural,Medium
+163,Bengaluru Urban,High
+163,Bidar,Medium
+163,Chamarajanagara,Medium
+163,Chikkaballapura,Medium
+163,Chikkamagaluru,Medium
+163,Chitradurga,High
+163,Dakshina Kannada,High
+163,Davangere,Low
+163,Dharwad,Medium
+163,Gadag,High
+163,Hassan,Low
+163,Haveri,High
+163,Kalaburagi,High
+163,Kodagu,Low
+163,Kolar,Medium
+163,Koppal,Medium
+163,Mandya,Low
+163,Mysuru,Medium
+163,Raichur,High
+163,Ramanagara,High
+163,Shivamogga,Medium
+163,Tumakuru,Medium
+163,Udupi,High
+163,Uttara Kannada,Low
+163,Vijayapura,Medium
+163,Yadgir,Medium
+164,Bagalkote,Medium
+164,Ballari,Medium
+164,Belagavi,Low
+164,Bengaluru Rural,Low
+164,Bengaluru Urban,Medium
+164,Bidar,High
+164,Chamarajanagara,Low
+164,Chikkaballapura,Low
+164,Chikkamagaluru,Medium
+164,Chitradurga,Medium
+164,Dakshina Kannada,Medium
+164,Davangere,Medium
+164,Dharwad,Low
+164,Gadag,Low
+164,Hassan,Medium
+164,Haveri,Low
+164,Kalaburagi,Low
+164,Kodagu,Low
+164,Kolar,Medium
+164,Koppal,Medium
+164,Mandya,Medium
+164,Mysuru,Medium
+164,Raichur,High
+164,Ramanagara,Medium
+164,Shivamogga,High
+164,Tumakuru,Low
+164,Udupi,High
+164,Uttara Kannada,High
+164,Vijayapura,Low
+164,Yadgir,High
+165,Bagalkote,High
+165,Ballari,Medium
+165,Belagavi,Medium
+165,Bengaluru Rural,High
+165,Bengaluru Urban,Medium
+165,Bidar,Low
+165,Chamarajanagara,High
+165,Chikkaballapura,Low
+165,Chikkamagaluru,High
+165,Chitradurga,Medium
+165,Dakshina Kannada,Low
+165,Davangere,High
+165,Dharwad,Medium
+165,Gadag,Medium
+165,Hassan,Medium
+165,Haveri,Low
+165,Kalaburagi,High
+165,Kodagu,High
+165,Kolar,Low
+165,Koppal,Medium
+165,Mandya,Low
+165,Mysuru,Medium
+165,Raichur,Medium
+165,Ramanagara,Medium
+165,Shivamogga,Medium
+165,Tumakuru,Medium
+165,Udupi,Medium
+165,Uttara Kannada,Medium
+165,Vijayapura,Medium
+165,Yadgir,Medium
+166,Bagalkote,Medium
+166,Ballari,Low
+166,Belagavi,High
+166,Bengaluru Rural,Medium
+166,Bengaluru Urban,High
+166,Bidar,Medium
+166,Chamarajanagara,Medium
+166,Chikkaballapura,Medium
+166,Chikkamagaluru,Low
+166,Chitradurga,Low
+166,Dakshina Kannada,Low
+166,Davangere,Medium
+166,Dharwad,Medium
+166,Gadag,Low
+166,Hassan,Low
+166,Haveri,Medium
+166,Kalaburagi,High
+166,Kodagu,Medium
+166,Kolar,Medium
+166,Koppal,High
+166,Mandya,Medium
+166,Mysuru,Medium
+166,Raichur,Low
+166,Ramanagara,Low
+166,Shivamogga,Medium
+166,Tumakuru,High
+166,Udupi,High
+166,Uttara Kannada,High
+166,Vijayapura,Medium
+166,Yadgir,Medium
+167,Bagalkote,High
+167,Ballari,Low
+167,Belagavi,Low
+167,Bengaluru Rural,Low
+167,Bengaluru Urban,Medium
+167,Bidar,Low
+167,Chamarajanagara,Medium
+167,Chikkaballapura,Medium
+167,Chikkamagaluru,High
+167,Chitradurga,Medium
+167,Dakshina Kannada,Medium
+167,Davangere,Medium
+167,Dharwad,High
+167,Gadag,High
+167,Hassan,Low
+167,Haveri,Medium
+167,Kalaburagi,Low
+167,Kodagu,Medium
+167,Kolar,Medium
+167,Koppal,Low
+167,Mandya,Low
+167,Mysuru,Low
+167,Raichur,High
+167,Ramanagara,High
+167,Shivamogga,Medium
+167,Tumakuru,Medium
+167,Udupi,High
+167,Uttara Kannada,High
+167,Vijayapura,Medium
+167,Yadgir,High
+168,Bagalkote,Medium
+168,Ballari,High
+168,Belagavi,Medium
+168,Bengaluru Rural,Medium
+168,Bengaluru Urban,High
+168,Bidar,Low
+168,Chamarajanagara,Medium
+168,Chikkaballapura,High
+168,Chikkamagaluru,Low
+168,Chitradurga,Low
+168,Dakshina Kannada,Medium
+168,Davangere,Low
+168,Dharwad,Low
+168,Gadag,Low
+168,Hassan,Medium
+168,Haveri,Low
+168,Kalaburagi,Low
+168,Kodagu,Medium
+168,Kolar,Medium
+168,Koppal,Medium
+168,Mandya,Low
+168,Mysuru,Medium
+168,Raichur,Low
+168,Ramanagara,Low
+168,Shivamogga,High
+168,Tumakuru,Low
+168,Udupi,Medium
+168,Uttara Kannada,Medium
+168,Vijayapura,Low
+168,Yadgir,Low
+169,Bagalkote,High
+169,Ballari,Medium
+169,Belagavi,High
+169,Bengaluru Rural,High
+169,Bengaluru Urban,High
+169,Bidar,Medium
+169,Chamarajanagara,Medium
+169,Chikkaballapura,Medium
+169,Chikkamagaluru,Medium
+169,Chitradurga,Low
+169,Dakshina Kannada,High
+169,Davangere,Medium
+169,Dharwad,Medium
+169,Gadag,Medium
+169,Hassan,Medium
+169,Haveri,High
+169,Kalaburagi,High
+169,Kodagu,Low
+169,Kolar,Low
+169,Koppal,Low
+169,Mandya,Medium
+169,Mysuru,Medium
+169,Raichur,High
+169,Ramanagara,Low
+169,Shivamogga,Medium
+169,Tumakuru,Medium
+169,Udupi,Low
+169,Uttara Kannada,Medium
+169,Vijayapura,Low
+169,Yadgir,Low
+170,Bagalkote,Medium
+170,Ballari,Low
+170,Belagavi,Medium
+170,Bengaluru Rural,High
+170,Bengaluru Urban,Medium
+170,Bidar,High
+170,Chamarajanagara,High
+170,Chikkaballapura,Low
+170,Chikkamagaluru,High
+170,Chitradurga,Low
+170,Dakshina Kannada,Medium
+170,Davangere,High
+170,Dharwad,Low
+170,Gadag,High
+170,Hassan,Medium
+170,Haveri,Medium
+170,Kalaburagi,Low
+170,Kodagu,High
+170,Kolar,Low
+170,Koppal,Medium
+170,Mandya,Medium
+170,Mysuru,Low
+170,Raichur,High
+170,Ramanagara,Low
+170,Shivamogga,Medium
+170,Tumakuru,High
+170,Udupi,High
+170,Uttara Kannada,High
+170,Vijayapura,Low
+170,Yadgir,High
+171,Bagalkote,Low
+171,Ballari,Low
+171,Belagavi,Medium
+171,Bengaluru Rural,Medium
+171,Bengaluru Urban,High
+171,Bidar,High
+171,Chamarajanagara,Low
+171,Chikkaballapura,High
+171,Chikkamagaluru,Low
+171,Chitradurga,Medium
+171,Dakshina Kannada,Medium
+171,Davangere,Medium
+171,Dharwad,Medium
+171,Gadag,Low
+171,Hassan,Low
+171,Haveri,Low
+171,Kalaburagi,High
+171,Kodagu,Low
+171,Kolar,Low
+171,Koppal,Low
+171,Mandya,High
+171,Mysuru,Medium
+171,Raichur,High
+171,Ramanagara,High
+171,Shivamogga,High
+171,Tumakuru,High
+171,Udupi,Medium
+171,Uttara Kannada,Low
+171,Vijayapura,High
+171,Yadgir,Medium
+172,Bagalkote,Low
+172,Ballari,Low
+172,Belagavi,Medium
+172,Bengaluru Rural,Medium
+172,Bengaluru Urban,High
+172,Bidar,Medium
+172,Chamarajanagara,Medium
+172,Chikkaballapura,Low
+172,Chikkamagaluru,Medium
+172,Chitradurga,Medium
+172,Dakshina Kannada,Medium
+172,Davangere,High
+172,Dharwad,Medium
+172,Gadag,Medium
+172,Hassan,Medium
+172,Haveri,Medium
+172,Kalaburagi,Low
+172,Kodagu,High
+172,Kolar,Medium
+172,Koppal,Medium
+172,Mandya,Medium
+172,Mysuru,High
+172,Raichur,Medium
+172,Ramanagara,High
+172,Shivamogga,Low
+172,Tumakuru,Medium
+172,Udupi,Medium
+172,Uttara Kannada,Medium
+172,Vijayapura,High
+172,Yadgir,High
+173,Bagalkote,Medium
+173,Ballari,High
+173,Belagavi,Medium
+173,Bengaluru Rural,Low
+173,Bengaluru Urban,Medium
+173,Bidar,Medium
+173,Chamarajanagara,Medium
+173,Chikkaballapura,Medium
+173,Chikkamagaluru,Medium
+173,Chitradurga,Low
+173,Dakshina Kannada,Low
+173,Davangere,Medium
+173,Dharwad,Medium
+173,Gadag,High
+173,Hassan,Low
+173,Haveri,Medium
+173,Kalaburagi,Medium
+173,Kodagu,High
+173,Kolar,High
+173,Koppal,Medium
+173,Mandya,Low
+173,Mysuru,Low
+173,Raichur,Low
+173,Ramanagara,High
+173,Shivamogga,Low
+173,Tumakuru,Low
+173,Udupi,Medium
+173,Uttara Kannada,Low
+173,Vijayapura,Medium
+173,Yadgir,High
+174,Bagalkote,Medium
+174,Ballari,Medium
+174,Belagavi,Low
+174,Bengaluru Rural,Medium
+174,Bengaluru Urban,Low
+174,Bidar,Low
+174,Chamarajanagara,Low
+174,Chikkaballapura,High
+174,Chikkamagaluru,Medium
+174,Chitradurga,Medium
+174,Dakshina Kannada,Medium
+174,Davangere,Medium
+174,Dharwad,Low
+174,Gadag,Medium
+174,Hassan,Medium
+174,Haveri,Low
+174,Kalaburagi,High
+174,Kodagu,Medium
+174,Kolar,Medium
+174,Koppal,Medium
+174,Mandya,Low
+174,Mysuru,Low
+174,Raichur,High
+174,Ramanagara,Low
+174,Shivamogga,Medium
+174,Tumakuru,Medium
+174,Udupi,Low
+174,Uttara Kannada,Low
+174,Vijayapura,Low
+174,Yadgir,Low
+175,Bagalkote,Low
+175,Ballari,High
+175,Belagavi,Medium
+175,Bengaluru Rural,Medium
+175,Bengaluru Urban,Medium
+175,Bidar,Low
+175,Chamarajanagara,Low
+175,Chikkaballapura,Low
+175,Chikkamagaluru,Medium
+175,Chitradurga,High
+175,Dakshina Kannada,Low
+175,Davangere,High
+175,Dharwad,High
+175,Gadag,High
+175,Hassan,Low
+175,Haveri,Low
+175,Kalaburagi,Low
+175,Kodagu,Medium
+175,Kolar,Medium
+175,Koppal,High
+175,Mandya,Low
+175,Mysuru,Medium
+175,Raichur,Medium
+175,Ramanagara,Medium
+175,Shivamogga,Medium
+175,Tumakuru,Low
+175,Udupi,Low
+175,Uttara Kannada,Medium
+175,Vijayapura,Low
+175,Yadgir,High
+176,Bagalkote,High
+176,Ballari,Medium
+176,Belagavi,Low
+176,Bengaluru Rural,Medium
+176,Bengaluru Urban,Medium
+176,Bidar,Medium
+176,Chamarajanagara,Medium
+176,Chikkaballapura,Low
+176,Chikkamagaluru,Medium
+176,Chitradurga,Medium
+176,Dakshina Kannada,High
+176,Davangere,Medium
+176,Dharwad,High
+176,Gadag,Low
+176,Hassan,High
+176,Haveri,High
+176,Kalaburagi,Medium
+176,Kodagu,High
+176,Kolar,Medium
+176,Koppal,High
+176,Mandya,Low
+176,Mysuru,High
+176,Raichur,High
+176,Ramanagara,Medium
+176,Shivamogga,Medium
+176,Tumakuru,High
+176,Udupi,Low
+176,Uttara Kannada,Medium
+176,Vijayapura,Medium
+176,Yadgir,Medium
+177,Bagalkote,Low
+177,Ballari,Medium
+177,Belagavi,Low
+177,Bengaluru Rural,Medium
+177,Bengaluru Urban,Low
+177,Bidar,High
+177,Chamarajanagara,Medium
+177,Chikkaballapura,Medium
+177,Chikkamagaluru,Low
+177,Chitradurga,Low
+177,Dakshina Kannada,High
+177,Davangere,Medium
+177,Dharwad,High
+177,Gadag,Medium
+177,Hassan,High
+177,Haveri,Medium
+177,Kalaburagi,Low
+177,Kodagu,Low
+177,Kolar,Medium
+177,Koppal,Low
+177,Mandya,Medium
+177,Mysuru,Medium
+177,Raichur,Medium
+177,Ramanagara,Low
+177,Shivamogga,Low
+177,Tumakuru,Low
+177,Udupi,Low
+177,Uttara Kannada,Low
+177,Vijayapura,High
+177,Yadgir,Medium
+178,Bagalkote,Medium
+178,Ballari,High
+178,Belagavi,Medium
+178,Bengaluru Rural,High
+178,Bengaluru Urban,Low
+178,Bidar,Medium
+178,Chamarajanagara,Low
+178,Chikkaballapura,Medium
+178,Chikkamagaluru,Medium
+178,Chitradurga,Medium
+178,Dakshina Kannada,High
+178,Davangere,Low
+178,Dharwad,Low
+178,Gadag,Low
+178,Hassan,Low
+178,Haveri,Medium
+178,Kalaburagi,Medium
+178,Kodagu,High
+178,Kolar,High
+178,Koppal,High
+178,Mandya,High
+178,Mysuru,Medium
+178,Raichur,Low
+178,Ramanagara,High
+178,Shivamogga,Low
+178,Tumakuru,Low
+178,Udupi,Low
+178,Uttara Kannada,High
+178,Vijayapura,Low
+178,Yadgir,Low
+179,Bagalkote,Medium
+179,Ballari,Low
+179,Belagavi,Medium
+179,Bengaluru Rural,Medium
+179,Bengaluru Urban,Low
+179,Bidar,Medium
+179,Chamarajanagara,Medium
+179,Chikkaballapura,Medium
+179,Chikkamagaluru,High
+179,Chitradurga,Low
+179,Dakshina Kannada,Medium
+179,Davangere,Low
+179,Dharwad,Low
+179,Gadag,Low
+179,Hassan,Low
+179,Haveri,Low
+179,Kalaburagi,Low
+179,Kodagu,Low
+179,Kolar,Medium
+179,Koppal,High
+179,Mandya,High
+179,Mysuru,Medium
+179,Raichur,High
+179,Ramanagara,Low
+179,Shivamogga,Medium
+179,Tumakuru,Medium
+179,Udupi,High
+179,Uttara Kannada,Medium
+179,Vijayapura,Low
+179,Yadgir,High
+180,Bagalkote,Medium
+180,Ballari,Medium
+180,Belagavi,Low
+180,Bengaluru Rural,High
+180,Bengaluru Urban,Medium
+180,Bidar,Medium
+180,Chamarajanagara,Medium
+180,Chikkaballapura,Medium
+180,Chikkamagaluru,Medium
+180,Chitradurga,Low
+180,Dakshina Kannada,Low
+180,Davangere,High
+180,Dharwad,Medium
+180,Gadag,High
+180,Hassan,Low
+180,Haveri,Medium
+180,Kalaburagi,High
+180,Kodagu,High
+180,Kolar,Medium
+180,Koppal,Medium
+180,Mandya,Medium
+180,Mysuru,Medium
+180,Raichur,Medium
+180,Ramanagara,Medium
+180,Shivamogga,Medium
+180,Tumakuru,Medium
+180,Udupi,Medium
+180,Uttara Kannada,Medium
+180,Vijayapura,Low
+180,Yadgir,Low
+181,Bagalkote,High
+181,Ballari,Low
+181,Belagavi,Medium
+181,Bengaluru Rural,Medium
+181,Bengaluru Urban,Low
+181,Bidar,Low
+181,Chamarajanagara,High
+181,Chikkaballapura,Medium
+181,Chikkamagaluru,Medium
+181,Chitradurga,High
+181,Dakshina Kannada,Low
+181,Davangere,Medium
+181,Dharwad,Medium
+181,Gadag,Medium
+181,Hassan,Low
+181,Haveri,High
+181,Kalaburagi,Medium
+181,Kodagu,High
+181,Kolar,Medium
+181,Koppal,Medium
+181,Mandya,High
+181,Mysuru,Low
+181,Raichur,Low
+181,Ramanagara,Low
+181,Shivamogga,Low
+181,Tumakuru,High
+181,Udupi,Low
+181,Uttara Kannada,High
+181,Vijayapura,Medium
+181,Yadgir,High
+182,Bagalkote,Medium
+182,Ballari,High
+182,Belagavi,Medium
+182,Bengaluru Rural,High
+182,Bengaluru Urban,Low
+182,Bidar,Low
+182,Chamarajanagara,Medium
+182,Chikkaballapura,High
+182,Chikkamagaluru,Medium
+182,Chitradurga,High
+182,Dakshina Kannada,Medium
+182,Davangere,Medium
+182,Dharwad,High
+182,Gadag,Medium
+182,Hassan,Low
+182,Haveri,Medium
+182,Kalaburagi,High
+182,Kodagu,Medium
+182,Kolar,Medium
+182,Koppal,High
+182,Mandya,Low
+182,Mysuru,Low
+182,Raichur,Low
+182,Ramanagara,Medium
+182,Shivamogga,Low
+182,Tumakuru,Medium
+182,Udupi,Low
+182,Uttara Kannada,Medium
+182,Vijayapura,High
+182,Yadgir,High
+183,Bagalkote,Low
+183,Ballari,Low
+183,Belagavi,Low
+183,Bengaluru Rural,Low
+183,Bengaluru Urban,Medium
+183,Bidar,Medium
+183,Chamarajanagara,Low
+183,Chikkaballapura,Medium
+183,Chikkamagaluru,Medium
+183,Chitradurga,Medium
+183,Dakshina Kannada,Medium
+183,Davangere,Medium
+183,Dharwad,High
+183,Gadag,Low
+183,Hassan,High
+183,Haveri,Medium
+183,Kalaburagi,Medium
+183,Kodagu,Medium
+183,Kolar,Medium
+183,Koppal,High
+183,Mandya,Medium
+183,Mysuru,High
+183,Raichur,Low
+183,Ramanagara,Medium
+183,Shivamogga,Medium
+183,Tumakuru,Medium
+183,Udupi,Medium
+183,Uttara Kannada,High
+183,Vijayapura,Medium
+183,Yadgir,Low
+184,Bagalkote,Low
+184,Ballari,Low
+184,Belagavi,High
+184,Bengaluru Rural,Low
+184,Bengaluru Urban,Low
+184,Bidar,Low
+184,Chamarajanagara,High
+184,Chikkaballapura,Low
+184,Chikkamagaluru,High
+184,Chitradurga,Medium
+184,Dakshina Kannada,Medium
+184,Davangere,High
+184,Dharwad,Medium
+184,Gadag,High
+184,Hassan,Low
+184,Haveri,Medium
+184,Kalaburagi,High
+184,Kodagu,High
+184,Kolar,High
+184,Koppal,Low
+184,Mandya,Medium
+184,Mysuru,Medium
+184,Raichur,Low
+184,Ramanagara,Medium
+184,Shivamogga,Low
+184,Tumakuru,Medium
+184,Udupi,Low
+184,Uttara Kannada,Low
+184,Vijayapura,Medium
+184,Yadgir,Low
+185,Bagalkote,Medium
+185,Ballari,Low
+185,Belagavi,High
+185,Bengaluru Rural,Medium
+185,Bengaluru Urban,High
+185,Bidar,Medium
+185,Chamarajanagara,Medium
+185,Chikkaballapura,Medium
+185,Chikkamagaluru,Medium
+185,Chitradurga,Low
+185,Dakshina Kannada,Medium
+185,Davangere,Low
+185,Dharwad,High
+185,Gadag,Low
+185,Hassan,High
+185,Haveri,Medium
+185,Kalaburagi,Low
+185,Kodagu,Medium
+185,Kolar,Medium
+185,Koppal,Medium
+185,Mandya,High
+185,Mysuru,Medium
+185,Raichur,Low
+185,Ramanagara,Medium
+185,Shivamogga,Medium
+185,Tumakuru,Low
+185,Udupi,Medium
+185,Uttara Kannada,Medium
+185,Vijayapura,Medium
+185,Yadgir,High
+186,Bagalkote,Medium
+186,Ballari,High
+186,Belagavi,Medium
+186,Bengaluru Rural,High
+186,Bengaluru Urban,Medium
+186,Bidar,Low
+186,Chamarajanagara,Medium
+186,Chikkaballapura,High
+186,Chikkamagaluru,Low
+186,Chitradurga,Low
+186,Dakshina Kannada,High
+186,Davangere,Low
+186,Dharwad,Low
+186,Gadag,Medium
+186,Hassan,Medium
+186,Haveri,Medium
+186,Kalaburagi,Low
+186,Kodagu,Medium
+186,Kolar,Medium
+186,Koppal,Low
+186,Mandya,High
+186,Mysuru,High
+186,Raichur,High
+186,Ramanagara,Medium
+186,Shivamogga,Medium
+186,Tumakuru,High
+186,Udupi,Low
+186,Uttara Kannada,Medium
+186,Vijayapura,Low
+186,Yadgir,Low
+187,Bagalkote,Low
+187,Ballari,Medium
+187,Belagavi,Medium
+187,Bengaluru Rural,Low
+187,Bengaluru Urban,High
+187,Bidar,Medium
+187,Chamarajanagara,High
+187,Chikkaballapura,Low
+187,Chikkamagaluru,Low
+187,Chitradurga,Medium
+187,Dakshina Kannada,Medium
+187,Davangere,Medium
+187,Dharwad,Medium
+187,Gadag,Medium
+187,Hassan,Medium
+187,Haveri,Low
+187,Kalaburagi,Low
+187,Kodagu,High
+187,Kolar,Medium
+187,Koppal,Low
+187,Mandya,Low
+187,Mysuru,Medium
+187,Raichur,Low
+187,Ramanagara,Medium
+187,Shivamogga,Medium
+187,Tumakuru,High
+187,Udupi,Low
+187,Uttara Kannada,Low
+187,Vijayapura,Low
+187,Yadgir,Medium
+188,Bagalkote,High
+188,Ballari,Medium
+188,Belagavi,Low
+188,Bengaluru Rural,Low
+188,Bengaluru Urban,Medium
+188,Bidar,High
+188,Chamarajanagara,High
+188,Chikkaballapura,High
+188,Chikkamagaluru,Medium
+188,Chitradurga,Low
+188,Dakshina Kannada,Medium
+188,Davangere,High
+188,Dharwad,Low
+188,Gadag,Low
+188,Hassan,Low
+188,Haveri,High
+188,Kalaburagi,High
+188,Kodagu,High
+188,Kolar,High
+188,Koppal,Low
+188,Mandya,Low
+188,Mysuru,Medium
+188,Raichur,Medium
+188,Ramanagara,Low
+188,Shivamogga,Low
+188,Tumakuru,Medium
+188,Udupi,Medium
+188,Uttara Kannada,Low
+188,Vijayapura,Medium
+188,Yadgir,Medium
+189,Bagalkote,High
+189,Ballari,Low
+189,Belagavi,High
+189,Bengaluru Rural,High
+189,Bengaluru Urban,High
+189,Bidar,Medium
+189,Chamarajanagara,Low
+189,Chikkaballapura,Medium
+189,Chikkamagaluru,Medium
+189,Chitradurga,Low
+189,Dakshina Kannada,High
+189,Davangere,Medium
+189,Dharwad,High
+189,Gadag,Low
+189,Hassan,Medium
+189,Haveri,Low
+189,Kalaburagi,Medium
+189,Kodagu,High
+189,Kolar,Medium
+189,Koppal,High
+189,Mandya,Low
+189,Mysuru,Low
+189,Raichur,Low
+189,Ramanagara,Medium
+189,Shivamogga,High
+189,Tumakuru,High
+189,Udupi,Low
+189,Uttara Kannada,Medium
+189,Vijayapura,Low
+189,Yadgir,Medium
+190,Bagalkote,Low
+190,Ballari,High
+190,Belagavi,High
+190,Bengaluru Rural,Low
+190,Bengaluru Urban,Low
+190,Bidar,Medium
+190,Chamarajanagara,Low
+190,Chikkaballapura,High
+190,Chikkamagaluru,Medium
+190,Chitradurga,Medium
+190,Dakshina Kannada,Medium
+190,Davangere,Medium
+190,Dharwad,High
+190,Gadag,Low
+190,Hassan,Medium
+190,Haveri,Medium
+190,Kalaburagi,Low
+190,Kodagu,High
+190,Kolar,High
+190,Koppal,High
+190,Mandya,Medium
+190,Mysuru,Low
+190,Raichur,Low
+190,Ramanagara,High
+190,Shivamogga,Medium
+190,Tumakuru,Medium
+190,Udupi,Medium
+190,Uttara Kannada,Low
+190,Vijayapura,Medium
+190,Yadgir,Low
+191,Bagalkote,Medium
+191,Ballari,Low
+191,Belagavi,High
+191,Bengaluru Rural,High
+191,Bengaluru Urban,Medium
+191,Bidar,High
+191,Chamarajanagara,High
+191,Chikkaballapura,High
+191,Chikkamagaluru,Medium
+191,Chitradurga,Low
+191,Dakshina Kannada,High
+191,Davangere,Medium
+191,Dharwad,Medium
+191,Gadag,Low
+191,Hassan,Low
+191,Haveri,High
+191,Kalaburagi,Low
+191,Kodagu,Low
+191,Kolar,Low
+191,Koppal,High
+191,Mandya,High
+191,Mysuru,High
+191,Raichur,Low
+191,Ramanagara,Low
+191,Shivamogga,Low
+191,Tumakuru,High
+191,Udupi,Low
+191,Uttara Kannada,Low
+191,Vijayapura,Medium
+191,Yadgir,Medium
+192,Bagalkote,Medium
+192,Ballari,Medium
+192,Belagavi,High
+192,Bengaluru Rural,High
+192,Bengaluru Urban,Low
+192,Bidar,Medium
+192,Chamarajanagara,Low
+192,Chikkaballapura,Low
+192,Chikkamagaluru,High
+192,Chitradurga,High
+192,Dakshina Kannada,Medium
+192,Davangere,Medium
+192,Dharwad,Low
+192,Gadag,Medium
+192,Hassan,Medium
+192,Haveri,Low
+192,Kalaburagi,Medium
+192,Kodagu,Low
+192,Kolar,High
+192,Koppal,Low
+192,Mandya,High
+192,Mysuru,Medium
+192,Raichur,Medium
+192,Ramanagara,Medium
+192,Shivamogga,Medium
+192,Tumakuru,Medium
+192,Udupi,Medium
+192,Uttara Kannada,High
+192,Vijayapura,Medium
+192,Yadgir,Low
+193,Bagalkote,Medium
+193,Ballari,High
+193,Belagavi,Low
+193,Bengaluru Rural,Medium
+193,Bengaluru Urban,Medium
+193,Bidar,High
+193,Chamarajanagara,Low
+193,Chikkaballapura,Low
+193,Chikkamagaluru,Low
+193,Chitradurga,Medium
+193,Dakshina Kannada,Medium
+193,Davangere,Low
+193,Dharwad,High
+193,Gadag,Medium
+193,Hassan,High
+193,Haveri,Medium
+193,Kalaburagi,Low
+193,Kodagu,High
+193,Kolar,Medium
+193,Koppal,Low
+193,Mandya,Low
+193,Mysuru,High
+193,Raichur,Medium
+193,Ramanagara,High
+193,Shivamogga,Low
+193,Tumakuru,High
+193,Udupi,Low
+193,Uttara Kannada,Medium
+193,Vijayapura,Medium
+193,Yadgir,Low
+194,Bagalkote,Medium
+194,Ballari,High
+194,Belagavi,High
+194,Bengaluru Rural,High
+194,Bengaluru Urban,High
+194,Bidar,High
+194,Chamarajanagara,Low
+194,Chikkaballapura,Medium
+194,Chikkamagaluru,High
+194,Chitradurga,High
+194,Dakshina Kannada,High
+194,Davangere,High
+194,Dharwad,Medium
+194,Gadag,Medium
+194,Hassan,Medium
+194,Haveri,High
+194,Kalaburagi,Medium
+194,Kodagu,Low
+194,Kolar,Medium
+194,Koppal,High
+194,Mandya,Medium
+194,Mysuru,Medium
+194,Raichur,High
+194,Ramanagara,High
+194,Shivamogga,High
+194,Tumakuru,Medium
+194,Udupi,Low
+194,Uttara Kannada,Low
+194,Vijayapura,Low
+194,Yadgir,High
+195,Bagalkote,Low
+195,Ballari,Low
+195,Belagavi,High
+195,Bengaluru Rural,High
+195,Bengaluru Urban,High
+195,Bidar,Medium
+195,Chamarajanagara,Low
+195,Chikkaballapura,Low
+195,Chikkamagaluru,Medium
+195,Chitradurga,Medium
+195,Dakshina Kannada,High
+195,Davangere,Medium
+195,Dharwad,High
+195,Gadag,Medium
+195,Hassan,High
+195,Haveri,Medium
+195,Kalaburagi,High
+195,Kodagu,Medium
+195,Kolar,High
+195,Koppal,Medium
+195,Mandya,Medium
+195,Mysuru,Medium
+195,Raichur,High
+195,Ramanagara,Medium
+195,Shivamogga,Low
+195,Tumakuru,Medium
+195,Udupi,Low
+195,Uttara Kannada,Medium
+195,Vijayapura,Low
+195,Yadgir,High
+196,Bagalkote,Medium
+196,Ballari,High
+196,Belagavi,Medium
+196,Bengaluru Rural,Medium
+196,Bengaluru Urban,Medium
+196,Bidar,Medium
+196,Chamarajanagara,Low
+196,Chikkaballapura,Low
+196,Chikkamagaluru,High
+196,Chitradurga,Medium
+196,Dakshina Kannada,Medium
+196,Davangere,Medium
+196,Dharwad,High
+196,Gadag,High
+196,Hassan,Low
+196,Haveri,High
+196,Kalaburagi,High
+196,Kodagu,Low
+196,Kolar,Medium
+196,Koppal,Low
+196,Mandya,High
+196,Mysuru,Low
+196,Raichur,Low
+196,Ramanagara,Low
+196,Shivamogga,Medium
+196,Tumakuru,Medium
+196,Udupi,Low
+196,Uttara Kannada,High
+196,Vijayapura,Medium
+196,Yadgir,High
+197,Bagalkote,High
+197,Ballari,High
+197,Belagavi,High
+197,Bengaluru Rural,Medium
+197,Bengaluru Urban,Low
+197,Bidar,Low
+197,Chamarajanagara,Medium
+197,Chikkaballapura,Low
+197,Chikkamagaluru,Low
+197,Chitradurga,Low
+197,Dakshina Kannada,Medium
+197,Davangere,High
+197,Dharwad,Low
+197,Gadag,High
+197,Hassan,High
+197,Haveri,High
+197,Kalaburagi,Low
+197,Kodagu,Low
+197,Kolar,High
+197,Koppal,Medium
+197,Mandya,Low
+197,Mysuru,Low
+197,Raichur,Low
+197,Ramanagara,High
+197,Shivamogga,High
+197,Tumakuru,Low
+197,Udupi,Low
+197,Uttara Kannada,High
+197,Vijayapura,Low
+197,Yadgir,High
+198,Bagalkote,Low
+198,Ballari,Low
+198,Belagavi,Medium
+198,Bengaluru Rural,Medium
+198,Bengaluru Urban,High
+198,Bidar,Low
+198,Chamarajanagara,Low
+198,Chikkaballapura,Low
+198,Chikkamagaluru,Medium
+198,Chitradurga,Medium
+198,Dakshina Kannada,Low
+198,Davangere,Medium
+198,Dharwad,Medium
+198,Gadag,Medium
+198,Hassan,Medium
+198,Haveri,High
+198,Kalaburagi,High
+198,Kodagu,Low
+198,Kolar,Low
+198,Koppal,Low
+198,Mandya,Medium
+198,Mysuru,Medium
+198,Raichur,Medium
+198,Ramanagara,Low
+198,Shivamogga,High
+198,Tumakuru,High
+198,Udupi,Low
+198,Uttara Kannada,Medium
+198,Vijayapura,High
+198,Yadgir,Medium
+199,Bagalkote,Low
+199,Ballari,Low
+199,Belagavi,High
+199,Bengaluru Rural,Medium
+199,Bengaluru Urban,High
+199,Bidar,Medium
+199,Chamarajanagara,Medium
+199,Chikkaballapura,Medium
+199,Chikkamagaluru,Medium
+199,Chitradurga,Low
+199,Dakshina Kannada,Low
+199,Davangere,Low
+199,Dharwad,Medium
+199,Gadag,Low
+199,Hassan,Medium
+199,Haveri,High
+199,Kalaburagi,Low
+199,Kodagu,Medium
+199,Kolar,High
+199,Koppal,Medium
+199,Mandya,High
+199,Mysuru,Medium
+199,Raichur,High
+199,Ramanagara,Low
+199,Shivamogga,Medium
+199,Tumakuru,Low
+199,Udupi,Low
+199,Uttara Kannada,Medium
+199,Vijayapura,Medium
+199,Yadgir,Low
